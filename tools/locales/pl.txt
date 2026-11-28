@@ -1,0 +1,224 @@
+Carmaintro
+Przegląd
+Konserwacja
+Wydatki
+Garaż
+Więcej
+Historia pojazdu do sprzedaży
+TWÓJ POJAZD. JEGO ZAPISANA HISTORIA.
+Utworzono
+Przegląd pojazdu
+Okres posiadania
+Numer rejestracyjny
+VIN
+Cena zakupu
+Zapisy w skrócie
+Źródło: dane właściciela zapisane w Carmaintro. Kompletność i poprawność nie zostały niezależnie zweryfikowane.
+Prywatne notatki, dane kontaktowe warsztatu, adresy, dane ubezpieczenia i treść dokumentów są pomijane. Sprawdź tytuły przed udostępnieniem.
+Raport zawiera dane wprowadzone lub zaimportowane przez właściciela. Nie jest niezależnie zweryfikowaną historią pojazdu, badaniem technicznym ani świadectwem dopuszczenia do ruchu.
+Chronologiczna historia pojazdu
+Brak zapisów w tym wyborze. Dodaj dane swojego pojazdu.
+Licznik przebiegu
+DANE WŁAŚCICIELA · BEZ NIEZALEŻNEJ WERYFIKACJI
+Podsumowanie planów konserwacji
+Nie ustawiono interwału
+Zapisane koszty eksploatacji
+Liczone są tylko uwzględnione wydatki. Oferty, gwarancje i wskazania licznika są pomijane. Waluty pozostają oddzielne.
+Dokumenty potwierdzające
+Treść dokumentów nie jest dołączana. Nazwy plików podaje właściciel i nie potwierdzają one autentyczności.
+Serwis
+Naprawa
+Paliwo
+Ładowanie elektryczne
+Ubezpieczenie
+Podatek od pojazdu
+Inny wydatek
+Badanie techniczne
+Opona
+Gwarancja
+Oferta naprawy
+Każdy kilometr lepiej udokumentowany.
+Połącz serwis, koszty i historię pojazdu. Dane pozostają na urządzeniu. Konto nie jest wymagane.
+Dodaj pojazd
+Edytuj pojazd
+Nazwa pojazdu
+Producent
+Model
+Rok modelowy
+Kod waluty (GBP, EUR, USD…)
+Data zakupu (RRRR-MM-DD, opcjonalnie)
+Zapisz
+Anuluj
+Usuń
+Archiwizuj pojazd / przywróć
+Zarchiwizowany
+Dodaj zapis
+Edytuj zapis
+Wykonane prace / opis
+Data (RRRR-MM-DD)
+Kwota (opcjonalnie)
+Litry / kWh
+Pełny zbiornik
+Prywatne notatki (nigdy nieeksportowane)
+Powód niższego wskazania / wymiany licznika
+Sprawdź datę, walutę, kwotę, licznik i ilość. Wyjaśnij niższe wskazania.
+Ostatni zapisany przebieg
+Nie zapisano
+Status wynika tylko z zapisanych planów. Nie potwierdza stanu technicznego ani bezpieczeństwa pojazdu.
+Termin lub zaległość
+Zaplanowano
+Zapisane koszty eksploatacji
+Cała zapisana historia
+Szacunek roczny
+Koszt na zapisaną odległość
+Dodaj dwa rosnące wskazania licznika, aby obliczyć koszt na odległość.
+Zamień zapisy w przejrzystą, profesjonalną historię.
+Przygotuj raport sprzedażowy
+Wybierz dane do udostępnienia
+Pola wrażliwe są domyślnie wyłączone. Tytuły i opisy są udostępniane bez zmian: sprawdź dane osobowe. Eksport tworzy niezaszyfrowany PDF poza chronionym sejfem.
+Uwzględnij kwoty i koszty eksploatacji
+Uwzględnij numer rejestracyjny
+Uwzględnij VIN
+Uwzględnij cenę zakupu
+Uwzględnij indeks dokumentów (nazwy plików)
+Uwzględnij plany konserwacji
+Utwórz podgląd
+Podgląd raportu
+Zapisz PDF
+Udostępnij PDF
+Zamknij
+Nie można utworzyć lub zapisać raportu. Zapisy nie uległy zmianie.
+Zapisano
+Dodaj plan
+Zadanie konserwacji
+Termin (RRRR-MM-DD, opcjonalnie)
+Docelowe wskazanie licznika (opcjonalnie)
+Źródło interwału (instrukcja / mechanik / własny plan)
+Podaj własny interwał. Carmaintro nie wymyśla zaleceń producenta.
+Wprowadzanie głosowe jest niedostępne na urządzeniu. Użyj formularza.
+Usługa głosowa urządzenia może przetwarzać dźwięk online. Dyktowanie wypełnia tylko opis; sprawdź go przed zapisaniem.
+Ustawienia i prywatność
+Język aplikacji
+Język urządzenia
+Ciemny wygląd
+Odczytaj podsumowanie raportu
+Odczyt jest niedostępny dla tego języka na urządzeniu.
+Dane pozostają na urządzeniu. Bez reklam, analityki i wysyłania do chmury. Kopia Androida jest wyłączona. Zapisane i udostępnione PDF-y opuszczają pamięć aplikacji.
+Usuń wszystkie dane lokalne
+Trwale usunąć ten element?
+Usunąć wszystkie pojazdy, zapisy i zaszyfrowane dokumenty? Wyeksportowane PDF-y nie zostaną usunięte.
+Carmaintro Premium
+Zakupy Premium nie są skonfigurowane w wersji rozwojowej. Cena, SKU i limity są wstępne. Nie pobiera się opłat.
+Wersja rozwojowa · niegotowa do publikacji
+Wersje robocze tłumaczeń. Wymagane są przegląd językowy i testy urządzeń.
+Zaszyfrowane dokumenty
+Importuj dokument (do 20 MB)
+Dokument zaimportowano do zaszyfrowanej pamięci lokalnej.
+Import nie powiódł się. Sprawdź plik i jego rozmiar.
+Koszt jest liczony raz z oryginalnego zapisu. Bez automatycznego przeliczania walut.
+Zużycie między pełnymi tankowaniami (L/100 km)
+Brak pełnego okresu między tankowaniami do pełna.
+Koszt ładowania na kWh
+Porównaj zakres prac i gwarancję, nie tylko cenę. Najtańsza oferta nie musi być najlepsza.
+Oferty naprawy
+Nie ustawiono planu
+Zapisana historia
+Raport jest gotowy do sprawdzenia.
+Poprzednia
+Następna
+Strona %1$d z %2$d
+Od (RRRR-MM-DD, opcjonalnie)
+Do (RRRR-MM-DD, opcjonalnie)
+Istniejące zapisy pozostają dostępne niezależnie od przyszłej dostępności Premium.
+Usuń zaszyfrowany dokument
+Podyktuj opis zapisu
+Sprawdź każdą stronę przed udostępnieniem. Raport opiera się na zapisanych danych.
+Pokrycie wskazań licznika: %1$d / %2$d. Brak danych nie dowodzi braku serwisu.
+Zapis ma udokumentowany wyjątek wskazania licznika. Ciągłość nie została zweryfikowana.
+Włącz przypomnienia o konserwacji
+Sprawdź zapisane plany konserwacji.
+Sprawdzanie mniej więcej codziennie, zależnie od oszczędzania energii. Przypomnienia przebiegu używają zapisanych wskazań. Powiadomienia ukrywają dane pojazdu.
+Ten miesiąc
+Poprzedni miesiąc
+Ten rok
+Wymiana części
+Wybierz zdjęcie pojazdu
+Uwzględnij wybrane zdjęcie pojazdu
+Zdjęcie właściciela. Data i tożsamość pojazdu nie zostały zweryfikowane.
+Zapisz wybrane rekordy jako CSV
+Dopasuj stronę
+Dopasuj do szerokości
+Ładowanie strony
+Wykonane prace / zakres
+Nazwa warsztatu / usługodawcy
+Numer faktury
+Części i materiały
+Koszt robocizny
+Koszt części
+Podatki / opłaty dodatkowe
+Przy rozbiciu kosztów suma jest obliczana ze składników. Wpisana suma musi się zgadzać.
+Wygaśnięcie / odnowienie (RRRR-MM-DD)
+Wynik badania zapisany przez właściciela
+Zapisano wynik pozytywny
+Zapisano wynik negatywny
+Nie zapisano wyniku
+Zapisane zalecenia / usterki
+Pozycja opony
+Zapisana głębokość bieżnika (mm)
+Zapisane ciśnienie opony (kPa)
+To obserwacje właściciela, nie ocena bezpieczeństwa opon. Stosuj ciśnienie zalecane przez producenta.
+Zakres / wyłączenia gwarancji / warunki oferty
+Różnica między najwyższą i najniższą ofertą
+Nie zapisano zakresu prac
+Nie zapisano warunków gwarancji
+Szacunkowy ekonomiczny koszt posiadania
+Utrata / wzrost wartości szacowany przez właściciela
+Łączne odsetki finansowania (okres posiadania)
+Spłacony kapitał (tylko przepływ środków)
+Koszty eksploatacji + odsetki + szacowana utrata wartości
+Wartość jest Twoim szacunkiem. Cena zakupu i spłata kapitału są wyłączone, aby uniknąć podwójnego liczenia. Odsetki zapisuj tylko tutaj. Inne waluty pozostają oddzielne.
+Zapisz wykonanie
+Zapisz sprzedaż pojazdu
+Kategoria (samochód, dostawczy, motocykl…)
+Paliwo / rodzaj napędu
+Skrzynia biegów
+Kraj / jurysdykcja rejestracji
+Twoja szacowana wartość obecna
+Powtarzaj co N miesięcy (opcjonalnie)
+Powtarzaj co N mil / km (jednostka pojazdu)
+Zapis tworzy wpis serwisowy. Plan cykliczny przesuwa się od faktycznej daty i wskazania licznika. Plan jednorazowy jest usuwany; historia pozostaje.
+Data sprzedaży (RRRR-MM-DD)
+Pojazd zostanie zarchiwizowany. Zapisy i raporty pozostaną dostępne. Sama archiwizacja nie oznacza sprzedaży.
+Galony amerykańskie
+Galony imperialne
+Litry
+Odnośniki do dokumentów
+Uwzględnij nazwy warsztatów / usługodawców
+Uwzględnij numery faktur
+Zmień nazwę dokumentu
+Nazwa dokumentu
+Powiąż z zapisem
+Niepowiązany z zapisem
+Szukaj dokumentów
+Przenośna zaszyfrowana kopia
+Zapisz zaszyfrowaną kopię zapisów i dokumentów (do 64 MB). Bez chmury. Przechowuj hasło osobno; nie można go odzyskać.
+Utwórz zaszyfrowaną kopię
+Przywróć zaszyfrowaną kopię
+Hasło (12–256 znaków)
+Użyj silnego, unikalnego hasła. Jest tylko w pamięci, nigdy zapisywane ani wysyłane na serwer.
+Przywrócenie zastąpi wszystkie lokalne pojazdy, zapisy i dokumenty po uwierzytelnieniu i walidacji. Nie zmieni PDF-ów. Najpierw skopiuj obecne dane.
+Operacja kopii zakończona.
+Nie można zapisać lub przywrócić kopii. Sprawdź hasło, plik i wolne miejsce. Nieudana walidacja nie zmienia istniejących zapisów.
+Szczegóły dokumentu / powiązanie
+Powiązany dokument pojawia się tylko przy uwzględnionym zapisie i włączonym indeksie. Nazwy plików i numery faktur mogą zawierać dane prywatne.
+Zakupy nie są skonfigurowane. Nie można pobrać opłaty.
+Sprawdzanie zakupów Amazon…
+Nie potwierdzono zakupu. Premium nie zostało aktywowane. Spróbuj ponownie przywrócić zakupy.
+Premium jest niedostępne w obecnym katalogu Amazon.
+Oczekiwanie na zgodę Amazon. Premium wymaga zatwierdzenia i weryfikacji.
+Zakup Premium zweryfikowano dla bieżącego konta Amazon.
+Nie znaleziono aktywnego zakupu Premium dla tego konta Amazon.
+Jednorazowy zakup Premium. Cena Amazon jest widoczna przed zakupem. Bez subskrypcji.
+Ulepsz — %1$s
+Przywróć zakupy
+Weryfikacja wysyła tylko identyfikatory konta i paragonu Amazon do usługi sprawdzającej. Dane pojazdu zostają na urządzeniu. Wymagany jest internet.

@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="other">기록 %1$d개</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="other">기기에 저장된 증빙 문서 %1$d개</item></plurals>
+</resources>

@@ -223,4 +223,7 @@
     <string name="upgrade_price">Upgrade — %1$s</string>
     <string name="restore_purchases">Restore purchases</string>
     <string name="purchase_privacy">Purchase verification sends only Amazon account and receipt identifiers to the verification service. Vehicle records stay on this device. An internet connection is required to verify access.</string>
+    <string name="save_report_settings">Save sharing choices</string>
+    <string name="load_report_settings">Load saved sharing choices</string>
+    <string name="replace_document">Replace document</string>
 </resources>

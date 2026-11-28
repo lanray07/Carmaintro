@@ -46,8 +46,11 @@ class ReportPdf(private val context: Context, private val locale: Locale = Local
     }
     private fun finishPage() {
         canvas.drawLine(52f,759f,543f,759f,Paint().apply { color = Color.LTGRAY; strokeWidth = 0.5f })
-        drawAt(label(R.string.report_disclosure),52f,768f,7.5f,muted,width=440)
-        drawAt(number.toString(),515f,810f,9f,muted,width=28)
+        var footerSize=7.5f
+        while(layout(label(R.string.report_disclosure),footerSize,width=440).height>58 && footerSize>6f) footerSize-=0.25f
+        require(layout(label(R.string.report_disclosure),footerSize,width=440).height<=58)
+        drawAt(label(R.string.report_disclosure),52f,768f,footerSize,muted,width=440)
+        drawAt(NumberFormat.getIntegerInstance(locale).format(number),515f,810f,9f,muted,width=28)
         pdf.finishPage(page!!); page = null
     }
     private fun text(value: String, size: Float = 11f, color: Int = navy, bold: Boolean = false, gap: Float = 10f) {
@@ -79,12 +82,7 @@ class ReportPdf(private val context: Context, private val locale: Locale = Local
             if (snapshot.year.isNotBlank()) text(snapshot.year,14f,muted)
             text(label(R.string.generated) + " " + date(snapshot.generated),10f,muted)
             snapshot.photoBytes?.let { bytes ->
-                val options=BitmapFactory.Options().apply {inJustDecodeBounds=true}
-                BitmapFactory.decodeByteArray(bytes,0,bytes.size,options)
-                options.inSampleSize=1
-                while(options.outWidth/options.inSampleSize>1400 || options.outHeight/options.inSampleSize>1400) options.inSampleSize*=2
-                options.inJustDecodeBounds=false
-                requireNotNull(BitmapFactory.decodeByteArray(bytes,0,bytes.size,options)).let { image ->
+                requireNotNull(VehicleImages.decode(bytes,1400)).let { image ->
                     if(y+200>735) newPage()
                     val scale=minOf(491f/image.width,175f/image.height)
                     canvas.drawBitmap(image,null,RectF(52f,y,52f+image.width*scale,y+image.height*scale),Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG))

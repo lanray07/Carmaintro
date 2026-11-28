@@ -223,4 +223,7 @@
     <string name="upgrade_price">Uppgradera — %1$s</string>
     <string name="restore_purchases">Återställ köp</string>
     <string name="purchase_privacy">Köpkontroll skickar bara Amazon-konto- och kvittoidentifierare till kontrolltjänsten. Fordonsuppgifter stannar på enheten. Internet krävs för att verifiera åtkomst.</string>
+    <string name="save_report_settings">Spara delningsval</string>
+    <string name="load_report_settings">Läs in sparade delningsval</string>
+    <string name="replace_document">Ersätt dokument</string>
 </resources>

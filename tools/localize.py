@@ -48,6 +48,9 @@ def validate():
                 if len(set(names))!=len(names):raise ValueError(f'Duplicate plural in {path}')
                 plural_nodes.update({node.attrib['name']:node for node in nodes})
         missing = sorted(set(source)-set(translated))
+        if missing:invalid.append(f'{locale}:missing-strings:{len(missing)}')
+        missing_plurals={n.attrib['name'] for n in plural_source}-set(plural_nodes)
+        if missing_plurals:invalid.append(f'{locale}:missing-plurals:{len(missing_plurals)}')
         for node in plural_source:
             translated_node=plural_nodes.get(node.attrib['name'])
             if translated_node is not None:

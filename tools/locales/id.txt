@@ -1,0 +1,224 @@
+Carmaintro
+Ringkasan
+Perawatan
+Pengeluaran
+Garasi
+Lainnya
+Laporan Riwayat Kendaraan untuk Dijual
+KENDARAAN ANDA. RIWAYAT YANG TERCATAT.
+Dibuat
+Ringkasan kendaraan
+Masa kepemilikan
+Nomor registrasi
+VIN
+Harga pembelian
+Sekilas catatan
+Sumber: catatan pemilik di Carmaintro. Kelengkapan dan ketepatan belum diverifikasi secara independen.
+Catatan pribadi, kontak bengkel, alamat, informasi asuransi, dan isi dokumen dikecualikan. Periksa judul sebelum berbagi.
+Laporan ini berisi catatan yang dimasukkan atau diimpor pemilik. Bukan riwayat terverifikasi independen, pemeriksaan mekanis, atau sertifikat kelayakan jalan.
+Riwayat kendaraan kronologis
+Tidak ada catatan dalam pilihan ini. Tambahkan catatan kendaraan untuk memulai.
+Odometer
+DICATAT PEMILIK · BELUM DIVERIFIKASI INDEPENDEN
+Ringkasan jadwal perawatan
+Interval belum diatur
+Biaya penggunaan tercatat
+Hanya pengeluaran yang disertakan dihitung. Penawaran, garansi, dan angka odometer dikecualikan. Mata uang tetap terpisah.
+Dokumen pendukung
+Isi dokumen tidak dilampirkan. Nama berkas diberikan pemilik dan tidak membuktikan keaslian.
+Servis
+Perbaikan
+Bahan bakar
+Pengisian kendaraan listrik
+Asuransi
+Pajak kendaraan
+Pengeluaran lain
+Inspeksi
+Ban
+Garansi
+Penawaran perbaikan
+Setiap kilometer tercatat lebih baik.
+Satukan perawatan, biaya, dan riwayat kendaraan. Catatan tetap di perangkat ini. Tanpa akun.
+Tambah kendaraan
+Edit kendaraan
+Nama kendaraan
+Produsen
+Model
+Tahun model
+Kode mata uang (GBP, EUR, USD…)
+Tanggal pembelian (TTTT-BB-HH, opsional)
+Simpan
+Batal
+Hapus
+Arsipkan kendaraan / pulihkan
+Diarsipkan
+Tambah catatan
+Edit catatan
+Pekerjaan selesai / deskripsi
+Tanggal (TTTT-BB-HH)
+Jumlah uang (opsional)
+Liter / kWh
+Tangki penuh
+Catatan pribadi (tidak pernah diekspor)
+Alasan angka lebih rendah / penggantian odometer
+Periksa tanggal, mata uang, jumlah uang, odometer, dan kuantitas. Jelaskan angka yang lebih rendah.
+Jarak tempuh terakhir tercatat
+Belum dicatat
+Status hanya mencerminkan jadwal tercatat. Tidak menjamin kondisi mekanis atau kelayakan jalan.
+Jatuh tempo atau terlambat
+Terjadwal
+Biaya penggunaan tercatat
+Seluruh riwayat tercatat
+Perkiraan tahunan
+Biaya per jarak tercatat
+Tambahkan dua angka odometer yang meningkat untuk menghitung biaya per jarak.
+Jadikan catatan Anda riwayat yang jelas dan profesional.
+Siapkan laporan penjualan
+Pilih yang dibagikan
+Kolom sensitif nonaktif secara default. Judul dan deskripsi dibagikan apa adanya: periksa informasi pribadi. Ekspor membuat PDF tidak terenkripsi di luar brankas terlindungi.
+Sertakan jumlah uang dan biaya penggunaan
+Sertakan nomor registrasi
+Sertakan VIN
+Sertakan harga pembelian
+Sertakan indeks dokumen (nama berkas)
+Sertakan jadwal perawatan
+Buat pratinjau
+Pratinjau laporan
+Simpan PDF
+Bagikan PDF
+Tutup
+Laporan gagal dibuat atau disimpan. Catatan tidak berubah.
+Tersimpan
+Tambah jadwal
+Tugas perawatan
+Tanggal jatuh tempo (TTTT-BB-HH, opsional)
+Odometer jatuh tempo (opsional)
+Sumber interval (panduan / mekanik / jadwal sendiri)
+Masukkan interval sendiri. Carmaintro tidak mengarang rekomendasi produsen.
+Input suara tidak tersedia di perangkat ini. Gunakan formulir.
+Layanan suara perangkat mungkin memproses audio secara online. Dikte hanya mengisi deskripsi; periksa sebelum menyimpan.
+Preferensi dan privasi
+Bahasa aplikasi
+Bahasa perangkat
+Tampilan gelap
+Bacakan ringkasan laporan
+Pembacaan tidak tersedia untuk bahasa ini di perangkat ini.
+Catatan tetap di perangkat. Tanpa iklan, analitik, atau unggahan cloud. Cadangan Android dinonaktifkan. PDF yang disimpan atau dibagikan keluar dari penyimpanan aplikasi.
+Hapus semua data lokal
+Hapus item ini secara permanen?
+Hapus semua kendaraan, catatan, dan dokumen terenkripsi dari perangkat? PDF hasil ekspor tidak dihapus.
+Carmaintro Premium
+Pembelian Premium belum dikonfigurasi pada versi pengembangan. Harga, SKU, dan batas masih sementara. Tidak ada pembayaran.
+Versi pengembangan · belum siap diajukan ke toko
+Draf terjemahan. Peninjauan bahasa dan pengujian perangkat masih diperlukan.
+Dokumen terenkripsi
+Impor dokumen (maksimal 20 MB)
+Dokumen diimpor ke penyimpanan lokal terenkripsi.
+Impor gagal. Periksa berkas dan ukurannya.
+Biaya dihitung satu kali dari catatan asli. Tanpa konversi mata uang otomatis.
+Konsumsi antartangki penuh (L/100 km)
+Belum ada interval lengkap antartangki penuh.
+Biaya pengisian per kWh
+Bandingkan cakupan pekerjaan dan garansi, bukan hanya harga. Penawaran termurah belum tentu terbaik.
+Penawaran perbaikan
+Belum ada jadwal
+Riwayat tercatat
+Laporan siap diperiksa.
+Sebelumnya
+Berikutnya
+Halaman %1$d dari %2$d
+Dari (TTTT-BB-HH, opsional)
+Sampai (TTTT-BB-HH, opsional)
+Catatan yang ada tetap dapat diakses meski ketersediaan Premium berubah.
+Hapus dokumen terenkripsi
+Dikte deskripsi catatan
+Periksa setiap halaman sebelum berbagi. Laporan berdasarkan informasi yang Anda catat.
+Cakupan odometer: %1$d / %2$d. Data yang hilang tidak membuktikan servis terlewat.
+Catatan ini memiliki pengecualian odometer terdokumentasi. Kesinambungan belum diverifikasi.
+Aktifkan pengingat perawatan
+Periksa jadwal perawatan tercatat.
+Diperiksa kira-kira setiap hari sesuai pengaturan daya. Pengingat jarak memakai angka tersimpan. Notifikasi menyembunyikan detail kendaraan.
+Bulan ini
+Bulan sebelumnya
+Tahun ini
+Penggantian komponen
+Pilih foto kendaraan
+Sertakan foto kendaraan terpilih
+Foto dari pemilik. Tanggal dan identitas kendaraan belum diverifikasi.
+Simpan catatan terpilih sebagai CSV
+Sesuaikan halaman
+Sesuaikan lebar
+Memuat halaman
+Pekerjaan / cakupan
+Nama bengkel / penyedia
+Referensi faktur
+Komponen dan bahan
+Biaya tenaga kerja
+Biaya komponen
+Pajak / biaya tambahan
+Jika biaya diperinci, total dihitung dari komponen ini. Total yang dimasukkan harus sesuai.
+Kedaluwarsa / perpanjangan (TTTT-BB-HH)
+Hasil inspeksi yang dicatat pemilik
+Dicatat lulus
+Dicatat tidak lulus
+Hasil belum dicatat
+Catatan pemeriksaan / kerusakan
+Posisi ban
+Kedalaman alur tercatat (mm)
+Tekanan ban tercatat (kPa)
+Ini pengamatan pemilik, bukan penilaian keselamatan ban. Gunakan tekanan yang ditentukan produsen.
+Cakupan / pengecualian garansi / syarat penawaran
+Selisih penawaran tertinggi dan terendah
+Cakupan pekerjaan belum dicatat
+Syarat garansi belum dicatat
+Perkiraan biaya ekonomi kepemilikan
+Perkiraan penyusutan / kenaikan nilai oleh pemilik
+Total bunga pembiayaan (masa kepemilikan)
+Pokok pembiayaan terbayar (arus kas saja)
+Biaya penggunaan + bunga + perkiraan penyusutan
+Nilai adalah perkiraan Anda. Biaya ekonomi tidak mencakup harga beli dan pokok pembiayaan agar tidak terhitung ganda. Catat bunga hanya di sini, jangan sebagai pengeluaran lagi. Mata uang lain terpisah.
+Catat penyelesaian
+Catat penjualan kendaraan
+Kategori kendaraan (mobil, van, motor…)
+Bahan bakar / jenis penggerak
+Transmisi
+Negara / yurisdiksi registrasi
+Perkiraan nilai saat ini
+Ulangi setiap N bulan (opsional)
+Ulangi setiap N mil / km (satuan kendaraan)
+Menyimpan membuat catatan servis. Jadwal berulang berlanjut dari tanggal dan odometer sebenarnya. Jadwal sekali dihapus; riwayat tetap ada.
+Tanggal penjualan (TTTT-BB-HH)
+Kendaraan akan diarsipkan. Catatan dan laporan tetap tersedia. Mengarsipkan saja tidak menyatakan penjualan.
+Galon AS
+Galon imperial
+Liter
+Referensi dokumen pendukung
+Sertakan nama bengkel / penyedia
+Sertakan referensi faktur
+Ganti nama dokumen
+Nama dokumen
+Tautkan ke catatan
+Tidak ditautkan ke catatan
+Cari dokumen
+Cadangan terenkripsi portabel
+Simpan salinan terenkripsi catatan dan dokumen (maksimal 64 MB). Tanpa unggahan cloud. Simpan frasa sandi secara terpisah; tidak dapat dipulihkan.
+Buat cadangan terenkripsi
+Pulihkan cadangan terenkripsi
+Frasa sandi (12–256 karakter)
+Gunakan frasa sandi kuat dan unik. Hanya di memori, tidak disimpan atau dikirim ke server.
+Pemulihan mengganti semua kendaraan, catatan, dan dokumen lokal setelah autentikasi dan validasi. PDF ekspor tidak terpengaruh. Cadangkan data saat ini terlebih dahulu.
+Operasi cadangan selesai.
+Cadangan gagal disimpan atau dipulihkan. Periksa frasa sandi, berkas, dan ruang tersedia. Catatan lama dipertahankan jika validasi gagal.
+Detail dokumen / tautan catatan
+Dokumen tertaut ditampilkan hanya jika catatannya disertakan dan indeks aktif. Nama berkas serta referensi faktur dapat berisi informasi pribadi.
+Pembelian belum dikonfigurasi. Tidak ada pembayaran yang dapat diambil.
+Memeriksa pembelian Amazon…
+Pembelian belum terkonfirmasi. Premium belum diaktifkan. Coba Pulihkan pembelian lagi.
+Premium tidak tersedia di katalog Amazon saat ini.
+Menunggu persetujuan Amazon. Premium aktif hanya setelah persetujuan dan verifikasi.
+Pembelian Premium terverifikasi untuk akun Amazon saat ini.
+Tidak ditemukan pembelian Premium aktif untuk akun Amazon ini.
+Upgrade Premium satu kali. Harga Amazon ditampilkan sebelum membeli. Tanpa langganan.
+Upgrade — %1$s
+Pulihkan pembelian
+Verifikasi hanya mengirim pengenal akun dan bukti pembelian Amazon ke layanan verifikasi. Catatan kendaraan tetap di perangkat. Internet diperlukan untuk memverifikasi akses.

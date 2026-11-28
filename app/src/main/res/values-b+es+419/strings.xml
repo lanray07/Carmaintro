@@ -1,0 +1,19 @@
+<resources>
+    <string name="registration">Placa</string>
+    <string name="amount">Monto (opcional)</string>
+    <string name="full_tank">Tanque lleno</string>
+    <string name="validation_error">Comprueba la fecha, moneda, monto, odómetro y cantidad. Explica cualquier lectura inferior.</string>
+    <string name="cost_per_distance">Costo por distancia registrada</string>
+    <string name="distance_unavailable">Añade dos lecturas crecientes del odómetro para calcular el costo por distancia.</string>
+    <string name="include_amounts">Incluir montos y gastos de uso</string>
+    <string name="include_registration">Incluir placa</string>
+    <string name="cost_note">Cada costo se cuenta una sola vez desde su registro original. Sin conversión automática de monedas.</string>
+    <string name="fuel_consumption">Consumo entre tanques llenos (L/100 km)</string>
+    <string name="no_interval">No hay un intervalo completo entre tanques llenos.</string>
+    <string name="charging_rate">Costo de carga por kWh</string>
+    <string name="parts_cost">Costo de piezas</string>
+    <string name="component_total_note">Si desglosas los costos, el total se calcula con estos componentes. El total introducido debe coincidir.</string>
+    <string name="ownership_estimate">Costo económico estimado de propiedad</string>
+    <string name="ownership_estimate_note">La valoración es tu estimación. El costo económico excluye el precio de compra y el capital financiado para evitar duplicidades. Registra los intereses solo aquí, sin repetirlos como gasto. Las demás monedas se mantienen separadas.</string>
+    <string name="vehicle_type">Categoría (auto, furgoneta, moto…)</string>
+</resources>

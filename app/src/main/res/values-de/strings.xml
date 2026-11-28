@@ -223,4 +223,7 @@
     <string name="upgrade_price">Upgrade — %1$s</string>
     <string name="restore_purchases">Käufe wiederherstellen</string>
     <string name="purchase_privacy">Die Kaufprüfung sendet nur Amazon-Konto- und Belegkennungen an den Prüfdienst. Fahrzeugdaten bleiben auf diesem Gerät. Für die Zugriffsprüfung ist Internet erforderlich.</string>
+    <string name="save_report_settings">Freigabeauswahl speichern</string>
+    <string name="load_report_settings">Gespeicherte Freigabeauswahl laden</string>
+    <string name="replace_document">Dokument ersetzen</string>
 </resources>

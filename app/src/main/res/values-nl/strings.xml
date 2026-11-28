@@ -223,4 +223,7 @@
     <string name="upgrade_price">Upgraden — %1$s</string>
     <string name="restore_purchases">Aankopen herstellen</string>
     <string name="purchase_privacy">Controle verstuurt alleen Amazon-account- en aankoopbewijscodes naar de controledienst. Voertuiggegevens blijven op het apparaat. Internet is nodig om toegang te controleren.</string>
+    <string name="save_report_settings">Deelkeuzes opslaan</string>
+    <string name="load_report_settings">Opgeslagen deelkeuzes laden</string>
+    <string name="replace_document">Document vervangen</string>
 </resources>

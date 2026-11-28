@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="one">%1$d kaydedilmiş kayıt</item><item quantity="other">%1$d kaydedilmiş kayıt</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="one">Yerel olarak saklanan %1$d destekleyici belge</item><item quantity="other">Yerel olarak saklanan %1$d destekleyici belge</item></plurals>
+</resources>

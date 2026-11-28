@@ -1,0 +1,12 @@
+<resources>
+    <string name="registration">License plate number</string>
+    <string name="tyre">Tire</string>
+    <string name="quantity">Liters / kWh</string>
+    <string name="annualised">Annualized estimate</string>
+    <string name="include_registration">Include license plate number</string>
+    <string name="labour_cost">Labor cost</string>
+    <string name="tyre_position">Tire position</string>
+    <string name="tyre_pressure">Recorded tire pressure (kPa)</string>
+    <string name="tyre_observation_note">These are owner observations, not a tire safety assessment. Use the manufacturer’s specified pressure.</string>
+    <string name="litres">Liters</string>
+</resources>

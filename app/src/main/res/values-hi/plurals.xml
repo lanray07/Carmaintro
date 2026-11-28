@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="one">%1$d दर्ज प्रविष्टि</item><item quantity="other">%1$d दर्ज प्रविष्टियाँ</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="one">%1$d सहायक दस्तावेज़ स्थानीय रूप से सहेजा गया</item><item quantity="other">%1$d सहायक दस्तावेज़ स्थानीय रूप से सहेजे गए</item></plurals>
+</resources>

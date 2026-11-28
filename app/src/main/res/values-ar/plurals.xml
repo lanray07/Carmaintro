@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="zero">عدد السجلات المسجلة: %1$d</item><item quantity="one">عدد السجلات المسجلة: %1$d</item><item quantity="two">عدد السجلات المسجلة: %1$d</item><item quantity="few">عدد السجلات المسجلة: %1$d</item><item quantity="many">عدد السجلات المسجلة: %1$d</item><item quantity="other">عدد السجلات المسجلة: %1$d</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="zero">عدد المستندات الداعمة المحفوظة محليًا: %1$d</item><item quantity="one">عدد المستندات الداعمة المحفوظة محليًا: %1$d</item><item quantity="two">عدد المستندات الداعمة المحفوظة محليًا: %1$d</item><item quantity="few">عدد المستندات الداعمة المحفوظة محليًا: %1$d</item><item quantity="many">عدد المستندات الداعمة المحفوظة محليًا: %1$d</item><item quantity="other">عدد المستندات الداعمة المحفوظة محليًا: %1$d</item></plurals>
+</resources>

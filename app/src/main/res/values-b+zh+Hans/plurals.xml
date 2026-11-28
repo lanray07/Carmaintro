@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="other">已记录 %1$d 条</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="other">本地保存的证明文件：%1$d 份</item></plurals>
+</resources>

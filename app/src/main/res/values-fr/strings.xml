@@ -223,4 +223,7 @@
     <string name="upgrade_price">Passer à Premium — %1$s</string>
     <string name="restore_purchases">Restaurer les achats</string>
     <string name="purchase_privacy">La vérification transmet uniquement les identifiants du compte Amazon et du reçu au service de vérification. Les données du véhicule restent sur cet appareil. Une connexion Internet est nécessaire pour vérifier l’accès.</string>
+    <string name="save_report_settings">Enregistrer les choix de partage</string>
+    <string name="load_report_settings">Charger les choix de partage enregistrés</string>
+    <string name="replace_document">Remplacer le document</string>
 </resources>

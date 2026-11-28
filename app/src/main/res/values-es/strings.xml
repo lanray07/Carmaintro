@@ -223,4 +223,7 @@
     <string name="upgrade_price">Mejorar — %1$s</string>
     <string name="restore_purchases">Restaurar compras</string>
     <string name="purchase_privacy">La verificación solo envía identificadores de cuenta y recibo de Amazon al servicio de verificación. Los registros del vehículo permanecen en el dispositivo. Se necesita Internet para verificar el acceso.</string>
+    <string name="save_report_settings">Guardar opciones de uso compartido</string>
+    <string name="load_report_settings">Cargar opciones de uso compartido guardadas</string>
+    <string name="replace_document">Reemplazar documento</string>
 </resources>

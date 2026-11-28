@@ -223,4 +223,7 @@
     <string name="upgrade_price">Passa a Premium — %1$s</string>
     <string name="restore_purchases">Ripristina acquisti</string>
     <string name="purchase_privacy">La verifica invia solo gli identificativi di account e ricevuta Amazon al servizio di verifica. I dati del veicolo restano sul dispositivo. Per verificare l’accesso serve Internet.</string>
+    <string name="save_report_settings">Salva scelte di condivisione</string>
+    <string name="load_report_settings">Carica scelte di condivisione salvate</string>
+    <string name="replace_document">Sostituisci documento</string>
 </resources>

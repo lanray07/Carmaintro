@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="other">記録件数：%1$d</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="other">端末に保存された関連書類：%1$d件</item></plurals>
+</resources>

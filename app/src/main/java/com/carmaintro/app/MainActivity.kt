@@ -257,7 +257,7 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
                         val photo=if(options.photo && vehicle.photoAttachmentId.isNotBlank()) DocumentVault(context).read(vehicle.photoAttachmentId) else null
                         val target=File(context.cacheDir,"reports/${UUID.randomUUID()}.pdf")
                         ReportPdf(context).generate(snapshot.copy(photoBytes=photo),target)
-                        File(target.parentFile,target.nameWithoutExtension+".csv").writeText(ReportCsv.render(snapshot,listOf(context.getString(R.string.date),context.getString(R.string.record_history),context.getString(R.string.title),context.getString(R.string.odometer),context.getString(R.string.amount),context.getString(R.string.currency))) {context.getString(kindLabel(it))})
+                        File(target.parentFile,target.nameWithoutExtension+".csv").writeText(ReportCsv.render(snapshot,listOf(context.getString(R.string.date),context.getString(R.string.record_history),context.getString(R.string.title),context.getString(R.string.odometer),context.getString(R.string.amount),context.getString(R.string.currency),context.getString(R.string.work_details),context.getString(R.string.provider_name),context.getString(R.string.invoice_reference),context.getString(R.string.evidence_references))) {context.getString(kindLabel(it))})
                         target
                     }
                     preview=file;reportOptions=false
@@ -399,18 +399,39 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
     val picker=rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri -> if(uri!=null) model.run {
         try { val item=withContext(Dispatchers.IO) { DocumentVault(context).import(uri,vehicle.id) }; try { model.dao.save(item) } catch(e:Exception) { DocumentVault(context).delete(item.id);throw e }; notice(context.getString(R.string.imported)) } catch(_:Exception) { notice(context.getString(R.string.import_failed)) }
     } }
-    Column { Text(s(R.string.attachments),style=MaterialTheme.typography.titleLarge);WorkflowField(R.string.search_documents,query,{query=it}); OutlinedButton(onClick={photoPicker.launch(arrayOf("image/*"))}) {Text(s(R.string.add_photo))};OutlinedButton(onClick={picker.launch(arrayOf("application/pdf","image/*"))}) { Icon(AppIcons.Attach,null);Text(s(R.string.import_document)) }; state.documents.filter { it.vehicleId==vehicle.id && it.name.contains(query,ignoreCase=true) }.forEachIndexed { index,item -> Row(verticalAlignment=Alignment.CenterVertically) { TextButton(onClick={scope.launch { try { opened=withContext(Dispatchers.IO) { DocumentVault(context).open(item) } } catch(_:Exception) {notice(context.getString(R.string.import_failed))} }},modifier=Modifier.weight(1f)) {Text(item.name)}; TextButton(onClick={metadataItem=item}) {Text(s(R.string.document_details))};ConfirmDelete(label=R.string.delete_document) { model.run { if(vehicle.photoAttachmentId==item.id) model.dao.save(vehicle.copy(photoAttachmentId=""));DocumentVault(context).delete(item.id);model.dao.delete(item) } } } } }
+    var replacing by remember {mutableStateOf<Attachment?>(null)}
+    val replacementPicker=rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) {uri ->
+        val old=replacing;replacing=null
+        if(uri!=null && old!=null) model.run {
+            var fresh:Attachment?=null
+            try {
+                val imported=withContext(Dispatchers.IO) {DocumentVault(context).import(uri,vehicle.id)};fresh=imported
+                model.dao.replaceDocument(old,imported);fresh=null
+                withContext(Dispatchers.IO) {DocumentVault(context).delete(old.id)}
+                notice(context.getString(R.string.imported))
+            } catch(_:Exception) {fresh?.let {DocumentVault(context).delete(it.id)};notice(context.getString(R.string.import_failed))}
+        }
+    }
+    Column {
+        Text(s(R.string.attachments),style=MaterialTheme.typography.titleLarge)
+        WorkflowField(R.string.search_documents,query,{query=it})
+        OutlinedButton(onClick={photoPicker.launch(arrayOf("image/*"))}) {Text(s(R.string.add_photo))}
+        OutlinedButton(onClick={picker.launch(arrayOf("application/pdf","image/*"))}) {Icon(AppIcons.Attach,null);Text(s(R.string.import_document))}
+        state.documents.filter {it.vehicleId==vehicle.id && it.name.contains(query,ignoreCase=true)}.forEach {item ->
+            TextButton(onClick={scope.launch {try {opened=withContext(Dispatchers.IO) {DocumentVault(context).open(item)}} catch(_:Exception) {notice(context.getString(R.string.import_failed))}}}) {Text(item.name)}
+            Row(Modifier.horizontalScroll(rememberScrollState())) {
+                TextButton(onClick={metadataItem=item}) {Text(s(R.string.document_details))}
+                TextButton(onClick={replacing=item;replacementPicker.launch(arrayOf("application/pdf","image/*"))}) {Text(s(R.string.replace_document))}
+                ConfirmDelete(label=R.string.delete_document) {model.run {if(vehicle.photoAttachmentId==item.id) model.dao.save(vehicle.copy(photoAttachmentId=""));DocumentVault(context).delete(item.id);model.dao.delete(item)}}
+            }
+        }
+    }
     metadataItem?.let {item -> DocumentMetadataDialog(item,state.entries,{metadataItem=null}) {updated -> model.run {model.dao.save(updated)};metadataItem=null}}
     opened?.let { file ->
         if(file.extension=="pdf") ReportPreview(file) { file.delete();opened=null }
         else {
             val image=remember(file) {
-                val options=android.graphics.BitmapFactory.Options().apply { inJustDecodeBounds=true }
-                android.graphics.BitmapFactory.decodeFile(file.absolutePath,options)
-                options.inSampleSize=1
-                while(options.outWidth/options.inSampleSize>1600 || options.outHeight/options.inSampleSize>1600) options.inSampleSize*=2
-                options.inJustDecodeBounds=false
-                android.graphics.BitmapFactory.decodeFile(file.absolutePath,options)
+                VehicleImages.decode(file.readBytes())
             }
             AlertDialog(onDismissRequest={file.delete();opened=null},text={ if(image!=null) Image(image.asImageBitmap(),s(R.string.documents)) else Text(s(R.string.import_failed)) },confirmButton={TextButton(onClick={file.delete();opened=null}) {Text(s(R.string.close))}})
         }
@@ -418,9 +439,12 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
 }
 
 @Composable private fun ReportOptionsDialog(onDismiss:()->Unit,busy:Boolean,onGenerate:(ReportOptions,String,String)->Unit) {
+    val prefs=LocalContext.current.getSharedPreferences("report_presets",Context.MODE_PRIVATE)
     var options by remember { mutableStateOf(ReportOptions()) }; var from by remember { mutableStateOf("") }; var to by remember { mutableStateOf("") }; var error by remember { mutableStateOf(false) }
     AlertDialog(onDismissRequest={if(!busy) onDismiss()},title={Text(s(R.string.report_options))},text={Column(Modifier.verticalScroll(rememberScrollState()),verticalArrangement=Arrangement.spacedBy(8.dp)) {
         Text(s(R.string.report_privacy),style=MaterialTheme.typography.bodySmall)
+        TextButton(onClick={prefs.edit().putString("choices",ReportPreset.encode(options)).apply()}) {Text(s(R.string.save_report_settings))}
+        TextButton(onClick={ReportPreset.decode(prefs.getString("choices","").orEmpty())?.let {options=it}},enabled=prefs.contains("choices")) {Text(s(R.string.load_report_settings))}
         Field(R.string.from_date,from) {from=it};Field(R.string.to_date,to) {to=it}
         RecordKind.entries.forEach { kind -> Toggle(s(kindLabel(kind)),kind in options.sections) { checked -> options=options.copy(sections=if(checked) options.sections+kind else options.sections-kind) } }
         Toggle(s(R.string.include_schedules),options.schedules) { options=options.copy(schedules=it) };Toggle(s(R.string.include_amounts),options.amounts) {options=options.copy(amounts=it)};Toggle(s(R.string.include_registration),options.registration) {options=options.copy(registration=it)};Toggle(s(R.string.include_vin),options.vin) {options=options.copy(vin=it)};Toggle(s(R.string.include_purchase),options.purchasePrice) {options=options.copy(purchasePrice=it)};Toggle(s(R.string.include_documents),options.documentIndex) {options=options.copy(documentIndex=it)}

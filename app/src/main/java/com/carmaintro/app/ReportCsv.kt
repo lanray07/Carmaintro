@@ -6,10 +6,12 @@ object ReportCsv {
         return "\""+safe.replace("\"","\"\"")+"\""
     }
     fun render(snapshot:ReportSnapshot,headers:List<String>,category:(RecordKind)->String):String = buildString {
-        require(headers.size==6)
+        require(headers.size==6 || headers.size==10)
         appendLine(headers.joinToString(",",transform=::cell))
         snapshot.rows.forEach { row ->
-            appendLine(listOf(row.date,category(row.category),row.title,row.mileage.orEmpty(),row.cost?.amount?.toPlainString().orEmpty(),row.cost?.currency.orEmpty()).joinToString(",",transform=::cell))
+            val fields=listOf(row.date,category(row.category),row.title,row.mileage.orEmpty(),row.cost?.amount?.toPlainString().orEmpty(),row.cost?.currency.orEmpty())
+            val publicDetails=if(headers.size==10) listOf(row.work,row.provider.orEmpty(),row.invoice.orEmpty(),row.evidence.joinToString("; ")) else emptyList()
+            appendLine((fields+publicDetails).joinToString(",",transform=::cell))
         }
     }
 }

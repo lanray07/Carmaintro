@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="other">已記錄 %1$d 筆</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="other">本機儲存的佐證文件：%1$d 份</item></plurals>
+</resources>

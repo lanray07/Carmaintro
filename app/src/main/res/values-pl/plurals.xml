@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="one">%1$d zapisany wpis</item><item quantity="few">%1$d zapisane wpisy</item><item quantity="many">%1$d zapisanych wpisów</item><item quantity="other">%1$d zapisanego wpisu</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="one">%1$d dokument zapisany lokalnie</item><item quantity="few">%1$d dokumenty zapisane lokalnie</item><item quantity="many">%1$d dokumentów zapisanych lokalnie</item><item quantity="other">%1$d dokumentu zapisanego lokalnie</item></plurals>
+</resources>

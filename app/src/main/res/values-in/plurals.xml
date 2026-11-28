@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="other">%1$d catatan tersimpan</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="other">%1$d dokumen pendukung disimpan secara lokal</item></plurals>
+</resources>

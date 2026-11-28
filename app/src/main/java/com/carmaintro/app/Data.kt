@@ -68,6 +68,14 @@ class Converters {
     @Upsert suspend fun upsertAttachment(attachment: Attachment)
     @Query("SELECT * FROM LogEntry WHERE id=:id") suspend fun entryById(id:String):LogEntry?
     @Query("SELECT * FROM Vehicle WHERE id=:id") suspend fun vehicleById(id:String):Vehicle?
+    @Query("SELECT * FROM Attachment WHERE id=:id") suspend fun attachmentById(id:String):Attachment?
+    @Transaction suspend fun replaceDocument(old:Attachment,replacement:Attachment) {
+        require(attachmentById(old.id)==old && replacement.vehicleId==old.vehicleId && replacement.id!=old.id)
+        save(replacement.copy(name=old.name,entryId=old.entryId))
+        val vehicle=requireNotNull(vehicleById(old.vehicleId))
+        if(vehicle.photoAttachmentId==old.id) save(vehicle.copy(photoAttachmentId=replacement.id))
+        delete(old)
+    }
     @Query("SELECT * FROM LogEntry WHERE vehicleId=:id") suspend fun vehicleEntries(id:String):List<LogEntry>
     @Query("DELETE FROM Schedule WHERE sourceEntryId=:id") suspend fun removeRenewal(id:String)
     @Transaction suspend fun save(entry:LogEntry) {
