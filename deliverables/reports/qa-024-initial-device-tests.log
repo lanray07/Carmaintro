@@ -23,5 +23,3 @@ androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied 
 
 FAILURES!!!
 Tests run: 7,  Failures: 1
-
-
