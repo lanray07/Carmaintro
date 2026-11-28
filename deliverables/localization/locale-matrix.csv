@@ -1,0 +1,23 @@
+locale,interface_coverage,review,listing,distribution,speech,tts,inspection_jurisdiction
+en-GB,100.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+en-US,100.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+en-AU,100.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+es-ES,100.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+es-419,100.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+fr-FR,100.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+fr-CA,100.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+de-DE,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+it-IT,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+pt-BR,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+pt-PT,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+nl-NL,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+pl-PL,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+sv-SE,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+ja-JP,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+hi-IN,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+ar,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+tr-TR,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+id-ID,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+ko-KR,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+zh-Hans,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language
+zh-Hant,0.0,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,NOT TESTED,user-selected; independent of language

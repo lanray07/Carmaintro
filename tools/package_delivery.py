@@ -1,0 +1,54 @@
+"""Collect actual artifacts and test XML summaries; never infer a passing test from a file name."""
+from pathlib import Path
+import csv
+import hashlib
+import json
+import shutil
+import xml.etree.ElementTree as ET
+import os
+import zipfile
+
+ROOT=Path(__file__).resolve().parents[1]
+DEST=ROOT/'deliverables'
+
+def collect():
+    source_zip=DEST/'android/Carmaintro-source.zip'
+    source_zip.parent.mkdir(parents=True,exist_ok=True)
+    with zipfile.ZipFile(source_zip,'w',zipfile.ZIP_DEFLATED) as archive:
+        for directory,folders,files in os.walk(ROOT):
+            folders[:]=[folder for folder in folders if folder not in {'.git','.gradle','build','deliverables','tmp','__pycache__'}]
+            for name in sorted(files):
+                path=Path(directory)/name
+                if name in {'local.properties','.env'} or path.suffix in {'.jks','.keystore'}:continue
+                archive.write(path,path.relative_to(ROOT))
+        for relative in ['deliverables/reports/RELEASE_READINESS.md','deliverables/reports/DEVICE_COMPATIBILITY.md','deliverables/reports/SECURITY_REPORT.md','deliverables/reports/VOICE_AND_AI.md','deliverables/localization/coverage.json']:
+            path=ROOT/relative
+            if path.exists():archive.write(path,path.relative_to(ROOT))
+        for path in (DEST/'brand-assets/icons').glob('*'):
+            if path.is_file():archive.write(path,path.relative_to(ROOT))
+    for source,destination in [
+        ('app/build/outputs/apk/debug/app-debug.apk','android/debug/Carmaintro-debug.apk'),
+        ('app/build/outputs/apk/release/app-release-unsigned.apk','android/release/Carmaintro-release-unsigned.apk')]:
+        path=ROOT/source
+        if path.exists():
+            target=DEST/destination;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(path,target)
+    tests=[]
+    for folder in ['app/build/test-results/testDebugUnitTest','app/build/outputs/androidTest-results/connected']:
+        directory=ROOT/folder
+        if directory.exists():
+            for path in directory.rglob('TEST-*.xml'):
+                try:
+                    root=ET.parse(path).getroot()
+                    tests.append({'source':str(path.relative_to(ROOT)),'tests':int(root.attrib.get('tests',0)),'failures':int(root.attrib.get('failures',0)),'errors':int(root.attrib.get('errors',0)),'skipped':int(root.attrib.get('skipped',0))})
+                except ET.ParseError:
+                    tests.append({'source':str(path.relative_to(ROOT)),'status':'FAIL','reason':'Malformed test XML'})
+    (DEST/'reports/test-summary.json').write_text(json.dumps(tests,indent=2),encoding='utf-8')
+    rows=[]
+    for path in sorted(DEST.rglob('*')):
+        if path.is_file() and path.name!='DELIVERABLES_MANIFEST.csv':
+            rows.append([str(path.relative_to(ROOT)),path.stat().st_size,hashlib.sha256(path.read_bytes()).hexdigest()])
+    with (DEST/'DELIVERABLES_MANIFEST.csv').open('w',newline='',encoding='utf-8') as stream:
+        writer=csv.writer(stream);writer.writerow(['path','bytes','sha256']);writer.writerows(rows)
+    print(f'Collected {len(rows)} real files and {len(tests)} test reports.')
+
+if __name__=='__main__':collect()

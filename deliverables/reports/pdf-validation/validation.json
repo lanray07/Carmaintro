@@ -1,0 +1,35 @@
+[
+  {
+    "file": "deliverables\\sample-reports\\VEHICLE_RESALE_HISTORY.pdf",
+    "pages": 7,
+    "extracted_characters": 7670,
+    "private_tokens_found": [],
+    "disclosure_every_page": true,
+    "expected_fixture_count_and_total": true,
+    "status": "PASS",
+    "visual_review": "PASS",
+    "sha256": "ae8e8382b09dc111c9a64ae9fc9a6b39187320ee787550a38e9b23ff683973ea"
+  },
+  {
+    "file": "deliverables\\sample-reports\\VEHICLE_RESALE_HISTORY_FR.pdf",
+    "pages": 7,
+    "extracted_characters": 9101,
+    "private_tokens_found": [],
+    "disclosure_every_page": true,
+    "expected_fixture_count_and_total": true,
+    "status": "PASS",
+    "visual_review": "PASS",
+    "sha256": "9299f018f19e0a833ebf9f8d006cdb6cf36838482d853471d2ae8c062ba60bfe"
+  },
+  {
+    "file": "deliverables\\sample-reports\\VEHICLE_RESALE_HISTORY_STRESS.pdf",
+    "pages": 10,
+    "extracted_characters": 14916,
+    "private_tokens_found": [],
+    "disclosure_every_page": true,
+    "expected_fixture_count_and_total": true,
+    "status": "PASS",
+    "visual_review": "PASS",
+    "sha256": "4290914793d961bd62694b21e6583504b45c79c2b3f7a14ea46ce3d98b56b80d"
+  }
+]

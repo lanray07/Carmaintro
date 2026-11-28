@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="one">%1$d entrée consignée</item><item quantity="many">%1$d entrées consignées</item><item quantity="other">%1$d entrées consignées</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="one">%1$d justificatif conservé localement</item><item quantity="many">%1$d justificatifs conservés localement</item><item quantity="other">%1$d justificatifs conservés localement</item></plurals>
+</resources>

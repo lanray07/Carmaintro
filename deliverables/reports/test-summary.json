@@ -1,0 +1,16 @@
+[
+  {
+    "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.CalculationsTest.xml",
+    "tests": 16,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  {
+    "source": "app\\build\\outputs\\androidTest-results\\connected\\debug\\TEST-KFTRWI - 9-_app-.xml",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+]

@@ -1,0 +1,233 @@
+CARMAINTRO
+Rapport d’historique du véhicule
+VOTRE VÉHICULE. SON HISTORIQUE CONSIGNÉ.
+Demonstration vehicle · Example ·
+Tourer
+2020
+Généré le 27 nov. 2026
+Présentation du véhicule
+Période de possession: 15 avr. 2022 / —
+Les données en bref
+34 entrées consignées
+1 janv. 2023 — 30 avr. 2025
+Réparation     12
+Révision     22
+Relevés du compteur : 34 / 34. Une donnée manquante ne prouve pas une absence d’entretien.
+Source : données saisies par le propriétaire et conservées dans Carmaintro. Leur exhaustivité et
+leur exactitude n’ont pas été vériﬁées indépendamment.
+Les notes privées, coordonnées des garages, adresses, informations d’assurance et contenus des documents
+sont exclus. Vériﬁez les titres avant tout partage.
+Ce rapport contient des données saisies ou importées par le propriétaire du véhicule. Il ne constitue ni un historique vériﬁé
+indépendamment, ni une inspection mécanique, ni un certiﬁcat d’aptitude à la circulation.
+1
+
+CARMAINTRO
+Rapport d’historique du véhicule
+Historique chronologique du véhicule
+1.  1 janv. 2023  ·  Réparation
+Owner-recorded service 1: oil, ﬁlter and inspection
+Compteur kilométrique: 30 000 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+2.  26 janv. 2023  ·  Révision
+Owner-recorded service 2: oil, ﬁlter and inspection
+Compteur kilométrique: 30 650 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+3.  20 févr. 2023  ·  Révision
+Owner-recorded service 3: oil, ﬁlter and inspection
+Compteur kilométrique: 31 300 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+4.  17 mars 2023  ·  Réparation
+Owner-recorded service 4: oil, ﬁlter and inspection
+Compteur kilométrique: 31 950 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+5.  11 avr. 2023  ·  Révision
+Owner-recorded service 5: oil, ﬁlter and inspection
+Compteur kilométrique: 32 600 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+6.  31 mai 2023  ·  Réparation
+Owner-recorded service 7: oil, ﬁlter and inspection
+Compteur kilométrique: 33 900 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+Ce rapport contient des données saisies ou importées par le propriétaire du véhicule. Il ne constitue ni un historique vériﬁé
+indépendamment, ni une inspection mécanique, ni un certiﬁcat d’aptitude à la circulation.
+2
+
+CARMAINTRO
+Rapport d’historique du véhicule
+7.  25 juin 2023  ·  Révision
+Owner-recorded service 8: oil, ﬁlter and inspection
+Compteur kilométrique: 34 550 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+8.  20 juil. 2023  ·  Révision
+Owner-recorded service 9: oil, ﬁlter and inspection
+Compteur kilométrique: 35 200 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+9.  14 août 2023  ·  Réparation
+Owner-recorded service 10: oil, ﬁlter and inspection
+Compteur kilométrique: 35 850 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+10.  8 sept. 2023  ·  Révision
+Owner-recorded service 11: oil, ﬁlter and inspection
+Compteur kilométrique: 36 500 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+11.  3 oct. 2023  ·  Révision
+Owner-recorded service 12: oil, ﬁlter and inspection
+Compteur kilométrique: 37 150 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+12.  28 oct. 2023  ·  Réparation
+Owner-recorded service 13: oil, ﬁlter and inspection
+Compteur kilométrique: 37 800 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+Ce rapport contient des données saisies ou importées par le propriétaire du véhicule. Il ne constitue ni un historique vériﬁé
+indépendamment, ni une inspection mécanique, ni un certiﬁcat d’aptitude à la circulation.
+3
+
+CARMAINTRO
+Rapport d’historique du véhicule
+13.  22 nov. 2023  ·  Révision
+Owner-recorded service 14: oil, ﬁlter and inspection
+Compteur kilométrique: 38 450 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+14.  17 déc. 2023  ·  Révision
+Owner-recorded service 15: oil, ﬁlter and inspection
+Compteur kilométrique: 39 100 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+15.  11 janv. 2024  ·  Réparation
+Owner-recorded service 16: oil, ﬁlter and inspection
+Compteur kilométrique: 39 750 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+16.  5 févr. 2024  ·  Révision
+Owner-recorded service 17: oil, ﬁlter and inspection
+Compteur kilométrique: 40 400 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+17.  1 mars 2024  ·  Révision
+Owner-recorded service 18: oil, ﬁlter and inspection
+Compteur kilométrique: 41 050 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+18.  26 mars 2024  ·  Réparation
+Owner-recorded service 19: oil, ﬁlter and inspection
+Compteur kilométrique: 41 700 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+Ce rapport contient des données saisies ou importées par le propriétaire du véhicule. Il ne constitue ni un historique vériﬁé
+indépendamment, ni une inspection mécanique, ni un certiﬁcat d’aptitude à la circulation.
+4
+
+CARMAINTRO
+Rapport d’historique du véhicule
+19.  20 avr. 2024  ·  Révision
+Owner-recorded service 20: oil, ﬁlter and inspection
+Compteur kilométrique: 42 350 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+20.  15 mai 2024  ·  Révision
+Owner-recorded service 21: oil, ﬁlter and inspection
+Compteur kilométrique: 43 000 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+21.  9 juin 2024  ·  Réparation
+Owner-recorded service 22: oil, ﬁlter and inspection
+Compteur kilométrique: 43 650 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+22.  4 juil. 2024  ·  Révision
+Owner-recorded service 23: oil, ﬁlter and inspection
+Compteur kilométrique: 44 300 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+23.  29 juil. 2024  ·  Révision
+Owner-recorded service 24: oil, ﬁlter and inspection
+Compteur kilométrique: 44 950 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+24.  23 août 2024  ·  Réparation
+Owner-recorded service 25: oil, ﬁlter and inspection
+Compteur kilométrique: 45 600 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+Ce rapport contient des données saisies ou importées par le propriétaire du véhicule. Il ne constitue ni un historique vériﬁé
+indépendamment, ni une inspection mécanique, ni un certiﬁcat d’aptitude à la circulation.
+5
+
+CARMAINTRO
+Rapport d’historique du véhicule
+25.  17 sept. 2024  ·  Révision
+Owner-recorded service 26: oil, ﬁlter and inspection
+Compteur kilométrique: 46 250 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+26.  12 oct. 2024  ·  Révision
+Owner-recorded service 27: oil, ﬁlter and inspection
+Compteur kilométrique: 46 900 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+27.  6 nov. 2024  ·  Réparation
+Owner-recorded service 28: oil, ﬁlter and inspection
+Compteur kilométrique: 47 550 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+28.  1 déc. 2024  ·  Révision
+Owner-recorded service 29: oil, ﬁlter and inspection
+Compteur kilométrique: 48 200 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+29.  26 déc. 2024  ·  Révision
+Owner-recorded service 30: oil, ﬁlter and inspection
+Compteur kilométrique: 48 850 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+30.  20 janv. 2025  ·  Réparation
+Owner-recorded service 31: oil, ﬁlter and inspection
+Compteur kilométrique: 49 500 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+Ce rapport contient des données saisies ou importées par le propriétaire du véhicule. Il ne constitue ni un historique vériﬁé
+indépendamment, ni une inspection mécanique, ni un certiﬁcat d’aptitude à la circulation.
+6
+
+CARMAINTRO
+Rapport d’historique du véhicule
+31.  14 févr. 2025  ·  Révision
+Owner-recorded service 32: oil, ﬁlter and inspection
+Compteur kilométrique: 50 150 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+32.  11 mars 2025  ·  Révision
+Owner-recorded service 33: oil, ﬁlter and inspection
+Compteur kilométrique: 50 800 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+33.  5 avr. 2025  ·  Réparation
+Owner-recorded service 34: oil, ﬁlter and inspection
+Compteur kilométrique: 51 450 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+34.  30 avr. 2025  ·  Révision
+Owner-recorded service 35: oil, ﬁlter and inspection
+Compteur kilométrique: 52 100 mi
+180,00 £GB GBP
+SAISI PAR LE PROPRIÉTAIRE · NON VÉRIFIÉ INDÉPENDAMMENT
+Frais d’utilisation consignés
+Seules les dépenses incluses sont comptabilisées. Devis, garanties et relevés du compteur sont exclus. Les
+devises restent séparées.
+6 120,00 £GB GBP
+Ce rapport contient des données saisies ou importées par le propriétaire du véhicule. Il ne constitue ni un historique vériﬁé
+indépendamment, ni une inspection mécanique, ni un certiﬁcat d’aptitude à la circulation.
+7

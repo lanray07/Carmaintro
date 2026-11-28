@@ -1,0 +1,10 @@
+{
+  "pdf_save": "PASS",
+  "pdf_pages": 2,
+  "csv_save": "PASS",
+  "csv_columns": 6,
+  "dataset": "Explicit fictional empty-vehicle export fixture",
+  "share_receiver_delivery": "NOT TESTED",
+  "share_chooser": "PASS",
+  "external_test_files_removed": true
+}

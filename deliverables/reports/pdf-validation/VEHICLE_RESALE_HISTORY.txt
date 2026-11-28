@@ -1,0 +1,233 @@
+CARMAINTRO
+Vehicle Resale History Report
+YOUR VEHICLE. ITS RECORDED STORY.
+Demonstration vehicle · Example ·
+Tourer
+2020
+Generated 27 Nov 2026
+Vehicle overview
+Ownership period: 15 Apr 2022 / —
+Records at a glance
+34 recorded entries
+1 Jan 2023 — 30 Apr 2025
+Repair     12
+Service     22
+Odometer coverage: 34 / 34. Missing data does not establish a gap in servicing.
+Source: owner-entered records stored in Carmaintro. Completeness and accuracy have not been
+independently veriﬁed.
+Private notes, garage contact details, addresses, insurance details and document contents are excluded. Review
+titles for personal information before sharing.
+This report contains records entered or imported by the vehicle owner. It is not an independently veriﬁed vehicle history, mechanical
+inspection, or roadworthiness certiﬁcate.
+1
+
+CARMAINTRO
+Vehicle Resale History Report
+Chronological vehicle history
+1.  1 Jan 2023  ·  Repair
+Owner-recorded service 1: oil, ﬁlter and inspection
+Odometer: 30,000 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+2.  26 Jan 2023  ·  Service
+Owner-recorded service 2: oil, ﬁlter and inspection
+Odometer: 30,650 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+3.  20 Feb 2023  ·  Service
+Owner-recorded service 3: oil, ﬁlter and inspection
+Odometer: 31,300 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+4.  17 Mar 2023  ·  Repair
+Owner-recorded service 4: oil, ﬁlter and inspection
+Odometer: 31,950 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+5.  11 Apr 2023  ·  Service
+Owner-recorded service 5: oil, ﬁlter and inspection
+Odometer: 32,600 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+6.  31 May 2023  ·  Repair
+Owner-recorded service 7: oil, ﬁlter and inspection
+Odometer: 33,900 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+This report contains records entered or imported by the vehicle owner. It is not an independently veriﬁed vehicle history, mechanical
+inspection, or roadworthiness certiﬁcate.
+2
+
+CARMAINTRO
+Vehicle Resale History Report
+7.  25 Jun 2023  ·  Service
+Owner-recorded service 8: oil, ﬁlter and inspection
+Odometer: 34,550 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+8.  20 Jul 2023  ·  Service
+Owner-recorded service 9: oil, ﬁlter and inspection
+Odometer: 35,200 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+9.  14 Aug 2023  ·  Repair
+Owner-recorded service 10: oil, ﬁlter and inspection
+Odometer: 35,850 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+10.  8 Sep 2023  ·  Service
+Owner-recorded service 11: oil, ﬁlter and inspection
+Odometer: 36,500 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+11.  3 Oct 2023  ·  Service
+Owner-recorded service 12: oil, ﬁlter and inspection
+Odometer: 37,150 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+12.  28 Oct 2023  ·  Repair
+Owner-recorded service 13: oil, ﬁlter and inspection
+Odometer: 37,800 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+This report contains records entered or imported by the vehicle owner. It is not an independently veriﬁed vehicle history, mechanical
+inspection, or roadworthiness certiﬁcate.
+3
+
+CARMAINTRO
+Vehicle Resale History Report
+13.  22 Nov 2023  ·  Service
+Owner-recorded service 14: oil, ﬁlter and inspection
+Odometer: 38,450 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+14.  17 Dec 2023  ·  Service
+Owner-recorded service 15: oil, ﬁlter and inspection
+Odometer: 39,100 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+15.  11 Jan 2024  ·  Repair
+Owner-recorded service 16: oil, ﬁlter and inspection
+Odometer: 39,750 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+16.  5 Feb 2024  ·  Service
+Owner-recorded service 17: oil, ﬁlter and inspection
+Odometer: 40,400 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+17.  1 Mar 2024  ·  Service
+Owner-recorded service 18: oil, ﬁlter and inspection
+Odometer: 41,050 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+18.  26 Mar 2024  ·  Repair
+Owner-recorded service 19: oil, ﬁlter and inspection
+Odometer: 41,700 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+This report contains records entered or imported by the vehicle owner. It is not an independently veriﬁed vehicle history, mechanical
+inspection, or roadworthiness certiﬁcate.
+4
+
+CARMAINTRO
+Vehicle Resale History Report
+19.  20 Apr 2024  ·  Service
+Owner-recorded service 20: oil, ﬁlter and inspection
+Odometer: 42,350 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+20.  15 May 2024  ·  Service
+Owner-recorded service 21: oil, ﬁlter and inspection
+Odometer: 43,000 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+21.  9 Jun 2024  ·  Repair
+Owner-recorded service 22: oil, ﬁlter and inspection
+Odometer: 43,650 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+22.  4 Jul 2024  ·  Service
+Owner-recorded service 23: oil, ﬁlter and inspection
+Odometer: 44,300 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+23.  29 Jul 2024  ·  Service
+Owner-recorded service 24: oil, ﬁlter and inspection
+Odometer: 44,950 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+24.  23 Aug 2024  ·  Repair
+Owner-recorded service 25: oil, ﬁlter and inspection
+Odometer: 45,600 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+This report contains records entered or imported by the vehicle owner. It is not an independently veriﬁed vehicle history, mechanical
+inspection, or roadworthiness certiﬁcate.
+5
+
+CARMAINTRO
+Vehicle Resale History Report
+25.  17 Sep 2024  ·  Service
+Owner-recorded service 26: oil, ﬁlter and inspection
+Odometer: 46,250 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+26.  12 Oct 2024  ·  Service
+Owner-recorded service 27: oil, ﬁlter and inspection
+Odometer: 46,900 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+27.  6 Nov 2024  ·  Repair
+Owner-recorded service 28: oil, ﬁlter and inspection
+Odometer: 47,550 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+28.  1 Dec 2024  ·  Service
+Owner-recorded service 29: oil, ﬁlter and inspection
+Odometer: 48,200 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+29.  26 Dec 2024  ·  Service
+Owner-recorded service 30: oil, ﬁlter and inspection
+Odometer: 48,850 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+30.  20 Jan 2025  ·  Repair
+Owner-recorded service 31: oil, ﬁlter and inspection
+Odometer: 49,500 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+This report contains records entered or imported by the vehicle owner. It is not an independently veriﬁed vehicle history, mechanical
+inspection, or roadworthiness certiﬁcate.
+6
+
+CARMAINTRO
+Vehicle Resale History Report
+31.  14 Feb 2025  ·  Service
+Owner-recorded service 32: oil, ﬁlter and inspection
+Odometer: 50,150 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+32.  11 Mar 2025  ·  Service
+Owner-recorded service 33: oil, ﬁlter and inspection
+Odometer: 50,800 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+33.  5 Apr 2025  ·  Repair
+Owner-recorded service 34: oil, ﬁlter and inspection
+Odometer: 51,450 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+34.  30 Apr 2025  ·  Service
+Owner-recorded service 35: oil, ﬁlter and inspection
+Odometer: 52,100 mi
+£180.00 GBP
+OWNER-RECORDED · NOT INDEPENDENTLY VERIFIED
+Recorded running costs
+Only included expenditure records are counted. Quotes, warranties and odometer readings are excluded.
+Currencies remain separate.
+£6,120.00 GBP
+This report contains records entered or imported by the vehicle owner. It is not an independently veriﬁed vehicle history, mechanical
+inspection, or roadworthiness certiﬁcate.
+7

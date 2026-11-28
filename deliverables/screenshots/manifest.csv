@@ -1,0 +1,10 @@
+file,width,height,locale,device,api,build,app_version,purpose,store_package_status
+deliverables\screenshots\qa-en\journey-dashboard-en.png,1920,1200,en-GB,KFTRWI,28,PS7331.4463N,0.1.0,QA capture; fictional data,NOT TESTED
+deliverables\screenshots\qa-en\journey-report-preview-en.png,1920,1200,en-GB,KFTRWI,28,PS7331.4463N,0.1.0,QA capture; fictional data,NOT TESTED
+deliverables\screenshots\qa-en\journey-report-privacy-en.png,1920,1200,en-GB,KFTRWI,28,PS7331.4463N,0.1.0,QA capture; fictional data,NOT TESTED
+deliverables\screenshots\qa-en\journey-report-timeline-en.png,1920,1200,en-GB,KFTRWI,28,PS7331.4463N,0.1.0,QA capture; fictional data,NOT TESTED
+deliverables\screenshots\qa-en\welcome-en.png,1920,1200,en-GB,KFTRWI,28,PS7331.4463N,0.1.0,QA capture; fictional data,NOT TESTED
+deliverables\screenshots\qa-fr\journey-dashboard-fr.png,1920,1200,fr-FR,KFTRWI,28,PS7331.4463N,0.1.0,QA capture; fictional data,NOT TESTED
+deliverables\screenshots\qa-fr\journey-report-preview-fr.png,1920,1200,fr-FR,KFTRWI,28,PS7331.4463N,0.1.0,QA capture; fictional data,NOT TESTED
+deliverables\screenshots\qa-fr\journey-report-privacy-fr.png,1920,1200,fr-FR,KFTRWI,28,PS7331.4463N,0.1.0,QA capture; fictional data,NOT TESTED
+deliverables\screenshots\qa-fr\journey-report-timeline-fr.png,1920,1200,fr-FR,KFTRWI,28,PS7331.4463N,0.1.0,QA capture; fictional data,NOT TESTED
