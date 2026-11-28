@@ -24,7 +24,11 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
     private val requests=mutableMapOf<RequestId,Int>()
     private val receipts=linkedMapOf<String,Receipt>()
     private var purchaseRequest:RequestId?=null
-    private var refreshTimeout:Job?=null
+    private val refreshWatchdog=RefreshWatchdog {millis,action ->
+        val job=scope.launch {delay(millis);action()}
+        val cancelJob:()->Unit={job.cancel()}
+        cancelJob
+    }
     private val sku=BuildConfig.AMAZON_SKU
     private val endpoint=BuildConfig.AMAZON_VERIFICATION_URL
     private val configured:Boolean get()=sku.isNotBlank() && runCatching {URL(endpoint).let {it.protocol=="https" && it.userInfo==null}}.getOrDefault(false) && runCatching {context.assets.open("AppstoreAuthenticationKey.pem").use {it.read()!=-1}}.getOrDefault(false)
@@ -34,17 +38,19 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
     }
     fun refresh() {
         if(!started || mutable.value.busy) return
-        generation++;user=null;receipts.clear();requests.clear()
-        mutable.value=PurchaseState(configured=true,busy=true,message=R.string.purchase_loading)
-        refreshTimeout?.cancel()
-        val token=generation
-        refreshTimeout=scope.launch {
-            delay(30_000)
-            if(token==generation && mutable.value.busy && purchaseRequest==null) {
+        refreshWatchdog.start(onRetry={
+            if(mutable.value.busy && purchaseRequest==null) requestRefresh() else refreshWatchdog.cancel()
+        },onTimeout={
+            if(mutable.value.busy && purchaseRequest==null) {
                 generation++;requests.clear();receipts.clear();user=null
                 mutable.value=PurchaseState(configured=true,message=R.string.purchase_error)
             }
-        }
+        })
+        requestRefresh()
+    }
+    private fun requestRefresh() {
+        generation++;user=null;receipts.clear();requests.clear()
+        mutable.value=PurchaseState(configured=true,busy=true,message=R.string.purchase_loading)
         try {requests[PurchasingService.getUserData()]=generation} catch(_:Exception) {failure()}
     }
     fun restore()=refresh()
@@ -54,7 +60,7 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
         try {purchaseRequest=PurchasingService.purchase(sku)} catch(_:Exception) {failure()}
     }
     private fun current(id:RequestId)=requests.remove(id)==generation
-    private fun failure() {refreshTimeout?.cancel();mutable.value=mutable.value.copy(busy=false,message=R.string.purchase_error)}
+    private fun failure() {refreshWatchdog.cancel();mutable.value=mutable.value.copy(busy=false,message=R.string.purchase_error)}
     private fun trace(value:String) {if(BuildConfig.DEBUG) android.util.Log.d("CarmaintroBilling",value)}
     override fun onUserDataResponse(response:UserDataResponse) {
         trace("user status=${response.requestStatus}")
@@ -104,7 +110,7 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
                         PurchasingService.notifyFulfillment(receipt.receiptId,FulfillmentResult.FULFILLED)
                     }
                 }
-                refreshTimeout?.cancel()
+                refreshWatchdog.cancel()
                 mutable.value=mutable.value.copy(premium=active,busy=false,message=if(active) R.string.purchase_active else R.string.purchase_none)
             } catch(_:Exception) {if(token==generation && user==account) failure()}
         }

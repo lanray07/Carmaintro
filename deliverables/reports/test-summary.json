@@ -21,9 +21,10 @@
     "skipped": 0
   },
   {
-    "source": "deliverables\\reports\\lat-resale-regression-device-tests.log",
-    "tests": 13,
-    "status": "PASS",
-    "apk_sha256": "a7232de91d9a9ddaa1d40a69ed2b04030c6bc7281447c7b0fe9e0687dec835f7"
+    "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.RefreshWatchdogTest.xml",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
   }
 ]

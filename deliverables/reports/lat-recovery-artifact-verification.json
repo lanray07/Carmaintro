@@ -1,0 +1,9 @@
+{
+  "version": "0.2.1",
+  "versionCode": 3,
+  "submittedApkSha256": "216486f7ce193cba7ffaea4dc7acb683eee018f3577f85fa2a39d80c2f13bec2",
+  "amazonDraftDownloadSha256": "216486f7ce193cba7ffaea4dc7acb683eee018f3577f85fa2a39d80c2f13bec2",
+  "ownerCertificateSha256": "e50bf5015b9cab40ea0c076fe890ef65548fbada8b81bc9ecd13aa1750ecfd96",
+  "releaseId": "amzn1.devportal.apprelease.991b3c7ea0e14a93b66625e430577a4f",
+  "scope": "Signed build and exact draft upload integrity. Distributed device verification is separate."
+}

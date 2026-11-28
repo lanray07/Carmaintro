@@ -1,0 +1,6 @@
+Captured from the original Amazon-distributed 0.2.0 build on Fire API 28.
+Cold launch timed out in the app; subsequent manual Restore recovered Premium.
+Only SDK timing/error signals are retained; request/account/receipt IDs are excluded.
+
+11-28 10:09:08.758 CommandServiceClient: Exception while waiting for getConfig response: java.lang.InterruptedException
+11-28 10:10:29.276 Appstore SDK - Production Mode: d: fail to parse receipt, requestId:[redacted]
