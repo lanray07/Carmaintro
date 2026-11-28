@@ -37,6 +37,7 @@ def main():
             x=10+(i%4)*250;y=8+(i//4)*370;sheet.paste(thumbnail,(x,y));draw.text((x,y+340),f'{locale} / page {page}',fill='#172B42')
         sheet.save(OUT/f'contact-{start//8+1:02}.png')
     (OUT/'validation.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8')
+    (ROOT/'deliverables/reports/worldwide-fixture-manifest.json').write_text(json.dumps({'locales':len(rows),'total_pages':sum(row['pages'] for row in rows),'fixture':'synthetic structured repair; GBP 180; no private invoice fields'},indent=2),encoding='utf-8')
     print(f'{len(rows)} locale PDFs passed privacy, native rendering and page bounds checks. Visual and linguistic review remain separate.')
 
 if __name__=='__main__':main()
