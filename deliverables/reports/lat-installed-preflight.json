@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-11-28T10:51:55.018344+00:00",
-  "versionName": "0.2.1",
-  "versionCode": 3,
+  "checkedAt": "2026-11-28T11:30:34.407616+00:00",
+  "versionName": "0.2.2",
+  "versionCode": 4,
   "installer": "com.amazon.venezia",
-  "apkSha256": "b537304eefdbaf71b812ae03bdf60325ff026f2b782ba9cd5a8b12b450d36d96",
+  "apkSha256": "aeb41242c8ca538309b748035496325bb122d5082f95426a32a51bcc53bd8220",
   "checks": {
     "amazonInstaller": true,
     "nonDebuggable": true,

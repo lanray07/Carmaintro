@@ -9,7 +9,8 @@
   "track": "Test 1",
   "releaseId": "amzn1.devportal.apprelease.3e0e7c20e4cd4445bbf991a743f7a213",
   "downloadBackComparison": "PASS_EXACT_SHA256_MATCH",
-  "amazonDistributedDeviceTests": "PENDING",
+  "amazonDistributedDeviceTests": "PASS_SINGLE_REACQUISITION_TWO_RESTORES_TWO_COLD_STARTS",
   "downloadedApkSha256": "1594668ddc7e72a056dba56419455a7a5db9a3cbbfd144f90dce4e0a52421374",
-  "trackStatus": "TEST_IN_PROGRESS"
+  "trackStatus": "TEST_IN_PROGRESS",
+  "distributedApkSha256": "aeb41242c8ca538309b748035496325bb122d5082f95426a32a51bcc53bd8220"
 }

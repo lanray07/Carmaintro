@@ -23,4 +23,4 @@ The owner confirmed no second Amazon account or Amazon Kids profile is available
 
 ## Reacquisition
 
-The owner authorized one reacquisition of the same lifetime entitlement under the same Amazon terms, with a maximum additional charge of GBP 4.99. It has not yet been performed in this report. The actual final billed amount of earlier testing was not independently confirmed.
+The owner authorized one reacquisition of the same lifetime entitlement under the same Amazon terms, with a maximum additional charge of GBP 4.99. It was performed once on the Amazon-distributed 0.2.2/code 4 update. The catalog showed GBP 4.99; Amazon immediately displayed “Your purchase is complete”, and server-verified Premium became active. No second Verify and Pay screen appeared. Two manual Restore attempts and two cold process restarts each recovered verified Premium, without retrying a purchase. The actual final billed amount was not independently confirmed. See `lat-022-device-validation.json` and `lat-022-*.png`.

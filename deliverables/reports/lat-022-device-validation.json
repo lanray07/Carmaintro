@@ -1,0 +1,36 @@
+{
+  "observedAt": "2026-11-28T11:33:24.697296+00:00",
+  "versionName": "0.2.2",
+  "versionCode": 4,
+  "deviceModel": "KFTRWI",
+  "androidApi": 28,
+  "installedApkSha256": "aeb41242c8ca538309b748035496325bb122d5082f95426a32a51bcc53bd8220",
+  "installationPreflight": "PASS_ALL_7_CHECKS",
+  "updateInstallation": "PASS_IN_PLACE_FROM_AMAZON_NO_UNINSTALL",
+  "priorReset": "PASS_SCOPED_TEST_1_RESET_AND_EMPTY_RESTORE_ON_0.2.1",
+  "reacquisition": "PASS_SINGLE_OWNER_AUTHORIZED_PURCHASE_CALL_AMAZON_COMPLETED_AND_PREMIUM_VERIFIED",
+  "additionalPurchaseAttempts": 1,
+  "displayedCatalogPrice": "GBP 4.99",
+  "checkoutObservation": "Amazon immediately displayed purchase complete; no second Verify and Pay screen shown",
+  "actualBilledAmount": "NOT_INDEPENDENTLY_CONFIRMED",
+  "manualRestore": {
+    "attempted": 2,
+    "passed": 2,
+    "additionalPurchases": 0
+  },
+  "coldProcessRestarts": {
+    "attempted": 2,
+    "passed": 2,
+    "manualRetryRequired": false
+  },
+  "unavailable": [
+    "second-account switch: no account available",
+    "Amazon Kids parent approval: no profile available"
+  ],
+  "notForcedOnProvider": [
+    "duplicate callbacks",
+    "multi-page receipts",
+    "missing purchase callback"
+  ],
+  "scope": "Amazon-distributed app UI and provenance; deterministic helper checks recorded separately"
+}

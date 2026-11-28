@@ -33,27 +33,28 @@
     "tester_count": 1,
     "invitation_status": "DELIVERED_AS_OBSERVED_IN_TESTER_CONSOLE",
     "invitation_resend_requested": true,
-    "purchase_result": "VERIFIED_PREMIUM_ACTIVE_ON_AMAZON_LAT_0.2.0",
+    "purchase_result": "VERIFIED_PREMIUM_REACQUIRED_ON_AMAZON_LAT_0.2.2",
     "asin": "B0HQ134RHY",
     "installation": "AMAZON_DISTRIBUTED_NON_DEBUG_LAT_BUILD_VERIFIED",
     "catalog_result": "GBP_4.99_RETURNED_BY_AMAZON",
     "empty_restore_result": "PASSED_NO_PREMIUM_GRANTED",
     "checkout_cancel_result": "PASSED_NO_PREMIUM_GRANTED",
-    "manual_restore_result": "PASSED_VERIFIED_PREMIUM_ON_AMAZON_0.2.1",
-    "cold_start_result": "PASSED_TWO_COLD_PROCESS_RESTARTS_ON_AMAZON_0.2.1",
+    "manual_restore_result": "PASSED_TWO_RESTORES_ON_AMAZON_0.2.2",
+    "cold_start_result": "PASSED_TWO_COLD_PROCESS_RESTARTS_ON_AMAZON_0.2.2",
     "actual_charge": "NOT_INDEPENDENTLY_CONFIRMED_CHECKOUT_GBP_4.99_AUTHORIZED",
     "initial_release_id": "amzn1.devportal.apprelease.3b2c5540c3f647e582b73ec0e02c4aee",
     "current_version": "0.2.2 (4)",
     "recovery_device_result": "PASSED_AMAZON_REINSTALL_MANUAL_RESTORE_AND_TWO_COLD_STARTS",
     "initial_cold_start_result": "FIRST_REFRESH_TIMED_OUT_MANUAL_RETRY_RECOVERED",
     "reinstall_restore_result": "PASSED_EXISTING_ENTITLEMENT_NO_NEW_PURCHASE",
-    "installed_version": "0.2.1 (3), update delivery requested",
+    "installed_version": "0.2.2 (4), Amazon installer verified",
     "offline_recovery_result": "PASSED_ON_AMAZON_0.2.1",
     "revocation_result": "PASSED_SCOPED_TEST_1_RESET_AND_EMPTY_RESTORE",
-    "reacquisition_result": "AUTHORIZED_ONCE_NOT_YET_EXECUTED",
+    "reacquisition_result": "PASSED_SINGLE_AUTHORIZED_REACQUISITION_AFTER_RESET",
     "unavailable_provider_cases": [
       "second-account switch",
       "Amazon Kids parent approval"
-    ]
+    ],
+    "update_installation_result": "PASSED_IN_PLACE_NO_UNINSTALL"
   }
 }

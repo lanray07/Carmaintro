@@ -27,7 +27,8 @@ Evidence: `deliverables/reports/LAT_RELEASE_VALIDATION.md`, `AMAZON_SANDBOX_VALI
 - [x] LAT 0.2.1 offline error/online recovery and scoped entitlement reset/revocation, with public evidence.
 - [x] 0.2.2 isolated QA: 14 device tests, including report settings/preview recreation, 22 locale targets and backup/migration regressions.
 - [x] Signed 0.2.2/code 4 uploaded, download-back hash matched and Test 1 shows Test in-progress.
-- [ ] Remaining LAT matrix: approved reacquisition on distributed 0.2.2; actual provider duplicate callbacks/multi-page receipts; pending parent approval and account switching (no additional account/profile available).
+- [x] Amazon-distributed 0.2.2: in-place update, seven preflight checks, one approved reacquisition, two manual Restores and two cold process restarts.
+- [ ] Remaining LAT matrix: actual provider duplicate callbacks/multi-page receipts; pending parent approval and account switching (no additional account/profile available).
 - [ ] Approved Premium limits and complete enforcement; development workflows remain available without final gating.
 - [ ] Owner signing-key/password backup that survives loss of the current Windows account/profile.
 - [ ] Owner-approved published privacy policy, controller identity and applicable regional disclosures. Billing IDs/receipts are disclosed as collected in LAT metadata.
