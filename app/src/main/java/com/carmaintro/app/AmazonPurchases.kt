@@ -24,6 +24,7 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
     private val requests=mutableMapOf<RequestId,Int>()
     private val receipts=linkedMapOf<String,Receipt>()
     private var purchaseRequest:RequestId?=null
+    private var refreshTimeout:Job?=null
     private val sku=BuildConfig.AMAZON_SKU
     private val endpoint=BuildConfig.AMAZON_VERIFICATION_URL
     private val configured:Boolean get()=sku.isNotBlank() && runCatching {URL(endpoint).let {it.protocol=="https" && it.userInfo==null}}.getOrDefault(false) && runCatching {context.assets.open("AppstoreAuthenticationKey.pem").use {it.read()!=-1}}.getOrDefault(false)
@@ -35,6 +36,15 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
         if(!started || mutable.value.busy) return
         generation++;user=null;receipts.clear();requests.clear()
         mutable.value=PurchaseState(configured=true,busy=true,message=R.string.purchase_loading)
+        refreshTimeout?.cancel()
+        val token=generation
+        refreshTimeout=scope.launch {
+            delay(30_000)
+            if(token==generation && mutable.value.busy && purchaseRequest==null) {
+                generation++;requests.clear();receipts.clear();user=null
+                mutable.value=PurchaseState(configured=true,message=R.string.purchase_error)
+            }
+        }
         try {requests[PurchasingService.getUserData()]=generation} catch(_:Exception) {failure()}
     }
     fun restore()=refresh()
@@ -44,20 +54,24 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
         try {purchaseRequest=PurchasingService.purchase(sku)} catch(_:Exception) {failure()}
     }
     private fun current(id:RequestId)=requests.remove(id)==generation
-    private fun failure() {mutable.value=mutable.value.copy(busy=false,message=R.string.purchase_error)}
+    private fun failure() {refreshTimeout?.cancel();mutable.value=mutable.value.copy(busy=false,message=R.string.purchase_error)}
+    private fun trace(value:String) {if(BuildConfig.DEBUG) android.util.Log.d("CarmaintroBilling",value)}
     override fun onUserDataResponse(response:UserDataResponse) {
+        trace("user status=${response.requestStatus}")
         if(!current(response.requestId)) return
         if(response.requestStatus!=UserDataResponse.RequestStatus.SUCCESSFUL) {failure();return}
         user=response.userData.userId
         try {requests[PurchasingService.getProductData(setOf(sku))]=generation;requests[PurchasingService.getPurchaseUpdates(true)]=generation} catch(_:Exception) {failure()}
     }
     override fun onProductDataResponse(response:ProductDataResponse) {
+        trace("catalog status=${response.requestStatus} products=${response.productData?.size?:0}")
         if(!current(response.requestId)) return
         val product=if(response.requestStatus==ProductDataResponse.RequestStatus.SUCCESSFUL) response.productData[sku] else null
         mutable.value=mutable.value.copy(price=product?.takeIf {it.productType==ProductType.ENTITLED}?.price)
         if(product==null || product.productType!=ProductType.ENTITLED) mutable.value=mutable.value.copy(message=R.string.purchase_unavailable)
     }
     override fun onPurchaseUpdatesResponse(response:PurchaseUpdatesResponse) {
+        trace("updates status=${response.requestStatus} rows=${response.receipts?.size?:0} more=${response.hasMore()}")
         if(!current(response.requestId)) return
         if(response.requestStatus!=PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL || response.userData.userId!=user) {failure();return}
         response.receipts.filter {it.sku==sku && it.productType==ProductType.ENTITLED}.forEach {receipts[it.receiptId]=it}
@@ -80,6 +94,7 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
             try {
                 var active=false
                 for(receipt in items) {
+                    if(receipt.isCanceled)continue
                     val valid=withContext(Dispatchers.IO) {verifyRemote(account,receipt.receiptId)}
                     if(token!=generation || user!=account) return@launch
                     if(valid && !receipt.isCanceled) {
@@ -89,6 +104,7 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
                         PurchasingService.notifyFulfillment(receipt.receiptId,FulfillmentResult.FULFILLED)
                     }
                 }
+                refreshTimeout?.cancel()
                 mutable.value=mutable.value.copy(premium=active,busy=false,message=if(active) R.string.purchase_active else R.string.purchase_none)
             } catch(_:Exception) {if(token==generation && user==account) failure()}
         }
@@ -104,6 +120,7 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
             val text=connection.inputStream.use {input -> val output=java.io.ByteArrayOutputStream();val buffer=ByteArray(1024);while(true) {val count=input.read(buffer);if(count<0) break;require(output.size()+count<=16_384);output.write(buffer,0,count)};output.toString("UTF-8")}
             val result=JSONObject(text)
             require(result.getString("userId")==account && result.getString("receiptId")==receipt && result.getString("sku")==sku)
+            require(result.getString("environment")==BuildConfig.AMAZON_ENVIRONMENT)
             return result.getBoolean("active")
         } finally {connection.disconnect()}
     }

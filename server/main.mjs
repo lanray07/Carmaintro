@@ -1,7 +1,8 @@
 import http from 'node:http';
 import {createVerifier} from './amazon-verification.mjs';
 
-const verify=createVerifier({secret:process.env.AMAZON_SHARED_SECRET,sku:process.env.AMAZON_PREMIUM_SKU,sandbox:process.env.AMAZON_RVS_SANDBOX==='true'});
+if(!process.env.AMAZON_ENVIRONMENT)throw new Error('AMAZON_ENVIRONMENT is required');
+const verify=createVerifier({secret:process.env.AMAZON_SHARED_SECRET,sku:process.env.AMAZON_PREMIUM_SKU,environment:process.env.AMAZON_ENVIRONMENT});
 // Memory-only rate limits for one process. A multi-instance deployment must also limit at its edge.
 const limits=new Map();
 http.createServer(async (incoming,outgoing)=> {

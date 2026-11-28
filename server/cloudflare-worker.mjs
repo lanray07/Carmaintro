@@ -6,8 +6,8 @@ export function createCloudflareHandler(fetcher=(...args)=>globalThis.fetch(...a
     async fetch(request,env) {
       const reply=(status,body)=>Response.json(body,{status,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
       const path=new URL(request.url).pathname;
-      const ready=Boolean(env.AMAZON_SHARED_SECRET && env.AMAZON_PREMIUM_SKU && ['true','false'].includes(env.AMAZON_RVS_SANDBOX));
-      if(path==='/health' && request.method==='GET') return reply(200,{service:'carmaintro-amazon-verification',ready});
+      const ready=Boolean(env.AMAZON_SHARED_SECRET && env.AMAZON_PREMIUM_SKU && ['sandbox','lat','production'].includes(env.AMAZON_ENVIRONMENT));
+      if(path==='/health' && request.method==='GET') return reply(200,{service:'carmaintro-amazon-verification',ready,environment:env.AMAZON_ENVIRONMENT??'unconfigured'});
       if(path!=='/verify-amazon') return reply(404,{error:'not_found'});
       if(request.method!=='POST') return reply(405,{error:'method_not_allowed'});
       if(!ready) return reply(503,{error:'verification_not_configured'});
@@ -22,7 +22,7 @@ export function createCloudflareHandler(fetcher=(...args)=>globalThis.fetch(...a
         if(!limit) {if(fallbackLimits.size>=10000) return reply(503,{error:'busy'});limit={count:0,until:time+60000};fallbackLimits.set(ip,limit);}
         if(++limit.count>60) return reply(429,{error:'rate_limited'});
       }
-      return createVerifier({secret:env.AMAZON_SHARED_SECRET,sku:env.AMAZON_PREMIUM_SKU,sandbox:env.AMAZON_RVS_SANDBOX==='true',fetcher})(request);
+      return createVerifier({secret:env.AMAZON_SHARED_SECRET,sku:env.AMAZON_PREMIUM_SKU,environment:env.AMAZON_ENVIRONMENT,fetcher})(request);
     }
   };
 }

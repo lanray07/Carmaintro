@@ -1,0 +1,5 @@
+action=restore
+configured=true
+price=US$6.54
+premium=true
+message=2131427530

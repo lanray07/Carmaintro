@@ -133,7 +133,13 @@ class ReportPdf(private val context: Context, private val locale: Locale = Local
             }
             if (snapshot.schedules.isNotEmpty()) {
                 heading(label(R.string.schedules))
-                snapshot.schedules.forEach { schedule -> text(schedule.title,12f,navy,true); text(listOf(schedule.dueDate.takeIf { it.isNotBlank() }?.let(::date),schedule.dueMileage.takeIf { it.isNotBlank() }).filterNotNull().joinToString(" · ").ifBlank { label(R.string.unconfigured) },10f,muted) }
+                snapshot.schedules.forEach { schedule ->
+                    text(schedule.title,12f,navy,true)
+                    val mileage=schedule.dueMileage.takeIf {it.isNotBlank()}?.let {
+                        label(R.string.odometer)+": "+NumberFormat.getNumberInstance(locale).format(it.toBigDecimal())+" "+snapshot.distanceUnit.name.lowercase(Locale.ROOT)
+                    }
+                    text(listOf(schedule.dueDate.takeIf {it.isNotBlank()}?.let(::date),mileage).filterNotNull().joinToString(" · ").ifBlank {label(R.string.unconfigured)},10f,muted)
+                }
             }
             if (snapshot.totals.isNotEmpty()) {
                 heading(label(R.string.recorded_costs))

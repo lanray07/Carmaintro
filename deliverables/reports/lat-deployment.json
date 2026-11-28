@@ -1,0 +1,7 @@
+{
+  "worker": "carmaintro-amazon-lat-verification",
+  "version": "74354240-43e4-4b8e-89fe-0b0c1fa8d0c8",
+  "createdOn": "2026-11-28T09:03:04.863202Z",
+  "environment": "lat",
+  "sharedSecret": "Configured as Cloudflare Secret; value never included in source or reports"
+}

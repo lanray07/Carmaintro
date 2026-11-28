@@ -1,8 +1,29 @@
 [
   {
-    "source": "deliverables\\reports\\amazon-key-regression-device-tests.log",
-    "tests": 12,
+    "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.ExportTests.xml",
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  {
+    "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.WorkflowTests.xml",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  {
+    "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.CalculationsTest.xml",
+    "tests": 16,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  {
+    "source": "deliverables\\reports\\lat-resale-regression-device-tests.log",
+    "tests": 13,
     "status": "PASS",
-    "apk_sha256": "5a278eabd969c0ad080a9821eec3292191f2aca25ac8e73be0b7064ba6945d35"
+    "apk_sha256": "a7232de91d9a9ddaa1d40a69ed2b04030c6bc7281447c7b0fe9e0687dec835f7"
   }
 ]

@@ -8,7 +8,7 @@
     "type": "ENTITLED",
     "title": "Carmaintro Premium",
     "description": "One-time Premium upgrade for vehicle organization, cost insights and resale reporting.",
-    "console_status": "DRAFT_READY_TO_SUBMIT",
+    "console_status": "APPROVED_TEST_CHANNEL",
     "live_price": "APPROVED_GBP_4.99_BASE_WITH_AMAZON_REGIONAL_EQUIVALENTS",
     "iap_id": "amzn1.dex.title.1da480bd5ff34a8d906b6edf52a03ce6",
     "pricing_configured": true,
@@ -23,5 +23,16 @@
   "public_key_status": "DOWNLOADED_FROM_THIS_APP_AND_INSTALLED",
   "public_key_sha256": "CCB91E0231D281123BF0C595C74541AFFDDFC18DEA61284854FC3C4DAB389760",
   "sandbox_purchase_status": "PURCHASE_RESTORE_CANCEL_AND_REVOCATION_PASSED_ON_FIRE_API_28",
-  "test_device_configuration_restored": true
+  "test_device_configuration_restored": true,
+  "lat": {
+    "name": "Resale Report QA 2026-11-28",
+    "release_id": "amzn1.devportal.apprelease.3b2c5540c3f647e582b73ec0e02c4aee",
+    "channel_id": "amzn1.channel.b48c8e5ced4d4433acdab45a6cb25ea5",
+    "status": "TEST_IN_PROGRESS",
+    "tester_group": "Carmaintro Resale Report LAT",
+    "tester_count": 1,
+    "invitation_status": "PENDING",
+    "invitation_resend_requested": true,
+    "purchase_result": "NOT_TESTED_AWAITING_TESTER_ACCEPTANCE_AND_INSTALL"
+  }
 }

@@ -1,0 +1,9 @@
+{
+  "versionCode": 2,
+  "versionName": "0.2.0",
+  "environment": "lat",
+  "apkSha256": "B1973446C29D9233A96E5D8729601DE547E538981DD88FE0FCDAA5F2E088616A",
+  "amazonDownloadSha256": "B1973446C29D9233A96E5D8729601DE547E538981DD88FE0FCDAA5F2E088616A",
+  "certificateSha256": "e50bf5015b9cab40ea0c076fe890ef65548fbada8b81bc9ecd13aa1750ecfd96",
+  "amazonUploadedBinaryMatches": true
+}

@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Carmaintro
+Signer #1 certificate SHA-256 digest: e50bf5015b9cab40ea0c076fe890ef65548fbada8b81bc9ecd13aa1750ecfd96
+Signer #1 certificate SHA-1 digest: 650417b819f760a252d6d9123392769e73436632
+Signer #1 certificate MD5 digest: 7392286e971ecd61e610e557903f1c1e
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 9b5aa1524be0431b8b7c921019ac49a6fb51be6b9c01249bf6537981541d30e0
+Signer #1 public key SHA-1 digest: 72e418eaeb77b9ec362c709c9805fb7783e3ace3
+Signer #1 public key MD5 digest: 7cb6cdd9189e3accc3dcb9e363c96497

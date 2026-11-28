@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "carmaintro-amazon-lat-verification",
+  "main": "cloudflare-worker.mjs",
+  "compatibility_date": "2026-11-28",
+  "workers_dev": true,
+  "observability": { "enabled": false },
+  "vars": {
+    "AMAZON_ENVIRONMENT": "lat",
+    "AMAZON_PREMIUM_SKU": "carmaintro_premium_lifetime"
+  }
+}

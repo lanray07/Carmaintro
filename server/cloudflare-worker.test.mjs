@@ -1,15 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createCloudflareHandler} from './cloudflare-worker.mjs';
-const env={AMAZON_SHARED_SECRET:'test-secret',AMAZON_PREMIUM_SKU:'test.premium',AMAZON_RVS_SANDBOX:'true'};
+const env={AMAZON_SHARED_SECRET:'test-secret',AMAZON_PREMIUM_SKU:'test.premium',AMAZON_ENVIRONMENT:'sandbox'};
 const request=()=>new Request('https://test/verify-amazon',{method:'POST',headers:{'Content-Type':'application/json','CF-Connecting-IP':'192.0.2.1'},body:JSON.stringify({userId:'user',receiptId:'receipt',sku:env.AMAZON_PREMIUM_SKU})});
 const upstream=async()=>Response.json({receiptId:'receipt',productId:env.AMAZON_PREMIUM_SKU,productType:'ENTITLED',cancelDate:null,purchaseDate:Date.now()-1000,testTransaction:true,betaProduct:false});
 test('default fetch keeps the Workers global receiver',async()=>{const original=globalThis.fetch;try {globalThis.fetch=function(){assert.equal(this,globalThis);return upstream();};assert.equal((await (await createCloudflareHandler().fetch(request(),env)).json()).active,true);} finally {globalThis.fetch=original;}});
 test('worker stays unavailable until credentials are configured',async()=>{const worker=createCloudflareHandler(()=>assert.fail('Unexpected upstream'));assert.equal((await worker.fetch(request(),{})).status,503);assert.equal((await (await worker.fetch(new Request('https://test/health'),{})).json()).ready,false);});
 test('worker routes and methods are bounded',async()=>{const worker=createCloudflareHandler();assert.equal((await worker.fetch(new Request('https://test/other'),env)).status,404);assert.equal((await worker.fetch(new Request('https://test/verify-amazon'),env)).status,405);});
 test('configured sandbox delegates to verified receipt logic',async()=>assert.equal((await (await createCloudflareHandler(upstream).fetch(request(),env)).json()).active,true));
-test('production rejects test receipts',async()=>assert.equal((await (await createCloudflareHandler(upstream).fetch(request(),{...env,AMAZON_RVS_SANDBOX:'false'})).json()).active,false));
-test('missing environment mode cannot silently enable production',async()=>assert.equal((await createCloudflareHandler().fetch(request(),{...env,AMAZON_RVS_SANDBOX:''})).status,503));
+test('production rejects test receipts',async()=>assert.equal((await (await createCloudflareHandler(upstream).fetch(request(),{...env,AMAZON_ENVIRONMENT:'production'})).json()).active,false));
+test('missing environment mode cannot silently enable production',async()=>assert.equal((await createCloudflareHandler().fetch(request(),{...env,AMAZON_ENVIRONMENT:''})).status,503));
 test('edge rate limiter denies before Amazon is called',async()=>{const worker=createCloudflareHandler(()=>assert.fail('Unexpected upstream'));assert.equal((await worker.fetch(request(),{...env,VERIFICATION_LIMITER:{limit:async()=>({success:false})}})).status,429);});
 test('rate limiter failure stays unavailable',async()=>assert.equal((await createCloudflareHandler().fetch(request(),{...env,VERIFICATION_LIMITER:{limit:async()=>{throw Error('offline');}}})).status,503));
 test('fallback limit expires and never calls upstream for blocked requests',async()=>{let clock=1,count=0;const worker=createCloudflareHandler(async()=>{count++;return upstream();},()=>clock);for(let i=0;i<60;i++) assert.equal((await worker.fetch(request(),env)).status,200);assert.equal((await worker.fetch(request(),env)).status,429);assert.equal(count,60);clock+=60001;assert.equal((await worker.fetch(request(),env)).status,200);});

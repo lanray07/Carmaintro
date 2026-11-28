@@ -79,7 +79,8 @@ data class ReportSnapshot(
     val vehicle: String, val year: String, val ownership: String, val generated: String,
     val registration: String?, val vin: String?, val purchasePrice: Money?,
     val rows: List<ReportRow>, val schedules: List<Schedule>, val documentCount: Int,
-    val documentTitles: List<String> = emptyList(), val photoBytes: ByteArray? = null
+    val documentTitles: List<String> = emptyList(), val photoBytes: ByteArray? = null,
+    val distanceUnit:DistanceUnit=DistanceUnit.MI
 ) {
     // Derive summaries from included rows so filtering or copying cannot leave a stale total.
     val totals: Map<String,BigDecimal> get() = rows.filter {it.category in Calculations.spendingKinds && it.cost!=null}.groupBy {it.cost!!.currency}.mapValues {(_,rows) -> rows.sumOf {it.cost!!.amount}}
@@ -109,7 +110,8 @@ object ReportBuilder {
                 breakdown=if(options.amounts) mapOf("labour_cost" to row.labour,"parts_cost" to row.partsCost,"tax_cost" to row.tax).filterValues {it.isNotBlank()}.mapValues {Money(it.value.toBigDecimal(),row.currency)} else emptyMap()) },
             schedules = if (options.schedules) schedules.filter { it.vehicleId == vehicle.id } else emptyList(),
             documentCount = evidence.size,
-            documentTitles = evidence.map { "[${refs.getValue(it.id)}] ${it.name} · ${it.mime}" }
+            documentTitles = evidence.map { "[${refs.getValue(it.id)}] ${it.name} · ${it.mime}" },
+            distanceUnit = vehicle.unit
         )
     }
 }

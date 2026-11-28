@@ -1,23 +1,35 @@
-# Release checklist
+# Release checklist — current evidence, 28 November 2026
 
-All items require evidence; this is not an assertion of readiness.
+Checked items cover their stated scope only. The full master brief and public production release are not complete.
 
-- [ ] Complete every remaining master-brief workflow and review feature acceptance criteria.
-- [ ] Full target-language coverage, automotive terminology review, accessibility and RTL device checks.
-- [ ] Fire tablet OS/model compatibility matrix, portrait/landscape, large fonts and low-memory validation.
-- [ ] Confirm Android distribution route separately from Amazon Fire tablet distribution.
-- [ ] Versioned migration and encrypted portable backup/restore tests.
-- [ ] Notifications, speech denial/unavailability, installed voices and manual audio tests.
-- [ ] Amazon Appstore SDK integration, catalog, RVS server, idempotent fulfillment, revoked entitlements and purchase restore tests.
-- [ ] Test canceled and failed purchases in App Tester and the relevant sandbox.
-- [ ] Confirm proposed Premium economics, product type, SKU and localized prices.
-- [ ] Final brand, trademark and app marketplace clearance.
-- [ ] Publish an owner-approved privacy policy/support identity and complete regional disclosures.
-- [ ] Complete threat assessment, security checks, accessibility and performance profiling.
-- [ ] Capture eight actual localized screenshot scenes per approved listing locale, at verified dimensions; do not advertise unsupported voice/OCR/AI.
-- [ ] Generate and review all localized listing metadata; verify current Amazon fields and policies.
-- [ ] Prepare owner-controlled release signing and verify the signed artifact.
-- [ ] Run all release checks against the exact signed version and record hashes.
-- [ ] Obtain explicit owner authorization before submission or publishing.
+## Completed checks
 
-No developer-console submission, purchase SKU, signing identity, backend or paid service has been created by this task.
+- [x] Database v1-to-v2 migration and encrypted portable backup/restore regressions.
+- [x] Original adaptive/themed icon and premium listing icons.
+- [x] Structural localization: 227 source strings, 22 regional targets, 17 languages; native worldwide UI/PDF regression fixtures.
+- [x] Resale release fixtures: three actual native PDF/CSV pairs, 21 pages, privacy, mixed-currency totals, selected photo, schedule units, evidence links and repeated disclosure checks.
+- [x] Physical Fire API 28 regression: 13 passing tests; report and actual sandbox-restore targeted checks also passed.
+- [x] JVM tests, Android lint, 43 Node verifier/Worker tests and three delivery privacy checks passed locally.
+- [x] Approved one-time SKU and GBP 4.99 base price with Amazon regional equivalents.
+- [x] Actual App Tester purchase, fulfillment, restore, cancellation and revocation; new client environment binding verified by a real sandbox restore.
+- [x] Test-only IAP submission Approved; private LAT track is Test in-progress.
+- [x] Owner signing key, signed LAT APK, signature verification and byte-identical Amazon download verification. Key/password stay outside Git.
+- [x] Dedicated LAT Worker with real server-only Amazon shared key; separate sandbox/LAT/production modes, live preflight and mode-isolation tests.
+- [x] Owner-approved tester consent/age and export certification, with a Carmaintro-specific tester group.
+
+Evidence: `deliverables/reports/LAT_RELEASE_VALIDATION.md`, `AMAZON_SANDBOX_VALIDATION.md`, `lat-artifact-verification.json` and `resale-release-qa/validation.json`.
+
+## Still required
+
+- [ ] Tester invitation acceptance and installation of the Amazon-distributed LAT app. Invitation is Pending; one resend was requested after non-delivery was reported.
+- [ ] Actual LAT purchase/restore, pending approval, offline recovery, duplicate callbacks, empty/paginated restores, account switching, reinstall and revocation matrix.
+- [ ] Approved Premium limits and complete enforcement; development workflows remain available without final gating.
+- [ ] Owner signing-key/password backup that survives loss of the current Windows account/profile.
+- [ ] Owner-approved published privacy policy, controller identity and applicable regional disclosures. Billing IDs/receipts are disclosed as collected in LAT metadata.
+- [ ] Human automotive terminology review, screen readers, large fonts, portrait and broader supported-device QA. Console-selected compatibility is not device-test certification.
+- [ ] Successful speech input/TTS and language availability on supported devices; current Fire speech fallback is tested.
+- [ ] Remaining master-brief workflows, complete approved localized marketing screenshots/metadata and final brand/trademark review.
+- [ ] Production verification endpoint/environment, release entitlement policy and exact distributed release checks.
+- [ ] Explicit public production submission/publishing authorization.
+
+Do not promote the LAT app or test IAP to public production merely because local tests or CI pass.

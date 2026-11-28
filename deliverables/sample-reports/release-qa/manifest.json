@@ -1,0 +1,20 @@
+[
+  {
+    "locale": "en-GB",
+    "file": "en-GB.pdf",
+    "pages": 7,
+    "disclosure": "This report contains records entered or imported by the vehicle owner. It is not an independently verified vehicle history, mechanical inspection, or roadworthiness certificate."
+  },
+  {
+    "locale": "ar",
+    "file": "ar.pdf",
+    "pages": 7,
+    "disclosure": "يتضمن التقرير سجلات أدخلها المالك أو استوردها. وهو ليس سجلًا مستقل التحقق، ولا فحصًا ميكانيكيًا، ولا شهادة صلاحية للسير."
+  },
+  {
+    "locale": "ja-JP",
+    "file": "ja-JP.pdf",
+    "pages": 7,
+    "disclosure": "本レポートは所有者が入力または取り込んだ記録です。第三者が検証した車両履歴、機械的点検、走行適合証明ではありません。"
+  }
+]

@@ -25,6 +25,7 @@ class AmazonSandboxTest {
     }
     private fun capture(name:String) {
         val context=instrumentation.targetContext
+        File(context.getExternalFilesDir(null),"amazon-$name-state.txt").writeText(AmazonPurchases.get(context).state.value.toString())
         val root=root()
         val lines=mutableListOf<String>()
         fun visit(node:AccessibilityNodeInfo?) {

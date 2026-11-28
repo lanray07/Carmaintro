@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-11-28T09:07:21.937Z",
+  "services": [
+    {
+      "environment": "sandbox",
+      "url": "https://carmaintro-amazon-verification.lanraybanks.workers.dev",
+      "health": {
+        "status": 200,
+        "body": {
+          "service": "carmaintro-amazon-verification",
+          "ready": true,
+          "environment": "sandbox"
+        }
+      },
+      "invalidReceipt": {
+        "status": 200,
+        "body": {
+          "userId": "lat-preflight",
+          "receiptId": "invalid-receipt-probe",
+          "sku": "carmaintro_premium_lifetime",
+          "environment": "sandbox",
+          "active": false
+        }
+      }
+    },
+    {
+      "environment": "lat",
+      "url": "https://carmaintro-amazon-lat-verification.lanraybanks.workers.dev",
+      "health": {
+        "status": 200,
+        "body": {
+          "service": "carmaintro-amazon-verification",
+          "ready": true,
+          "environment": "lat"
+        }
+      },
+      "invalidReceipt": {
+        "status": 200,
+        "body": {
+          "userId": "lat-preflight",
+          "receiptId": "invalid-receipt-probe",
+          "sku": "carmaintro_premium_lifetime",
+          "environment": "lat",
+          "active": false
+        }
+      }
+    }
+  ]
+}

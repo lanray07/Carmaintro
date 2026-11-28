@@ -1,0 +1,27 @@
+# LAT release validation — 28 November 2026
+
+## Completed
+
+- Created and submitted private LAT track **Resale Report QA 2026-11-28**. Amazon advanced from Test submitted to **Test in-progress**.
+- Submitted `carmaintro_premium_lifetime` to TEST only; Amazon reports **Approved**. No public production submission or promotion was made.
+- Created the owner-authorized signing key outside the repository and built version 0.2.0 / code 2. Signature verification passed. The final signed APK downloaded back from Amazon matches SHA-256 `B1973446C29D9233A96E5D8729601DE547E538981DD88FE0FCDAA5F2E088616A`.
+- Created a private Carmaintro-specific tester group with one owner-designated account. The owner confirmed tester consent, adult age and export certification before these attestations were accepted.
+- Deployed a dedicated LAT verifier with the real Amazon shared key stored as a Cloudflare Secret. The temporary credential transfer file was removed. Live health/mode/invalid-receipt checks passed; no successful LAT receipt is claimed.
+
+## Fixes and evidence
+
+The previous verifier rejected all beta receipts, which would prevent LAT unlocking. Explicit sandbox/LAT/production modes now select the correct Amazon RVS route and receipt flags. The client also binds the response environment to the build. All **43 Node tests passed**, including the mode/transaction flag matrix, redirects and fail-closed cases.
+
+Catalog/restore refresh now has a 30-second recovery timeout, so missing callbacks do not leave the panel indefinitely busy. Cancelled receipts cannot grant access and are not needlessly verified again. Debug diagnostics contain callback status/counts only, never account IDs, receipts or upstream URLs. A local retry initially timed out because App Tester's SDK module had not been reopened after its catalog reload; opening that module resolved the setup issue. The current app then restored and verified a real sandbox entitlement successfully with the new environment binding.
+
+The resale PDF omitted the distance unit on maintenance schedules. It now carries the vehicle's unit in the snapshot and renders locale-aware values such as **60,000 km**. The new native fixture covers long work descriptions, two separate currencies, a selected photo, 80 evidence links and excluded private/provider/invoice/quote data. English, Arabic and Japanese **PDF/CSV pairs passed all 21 pages** of privacy, page bounds, footer consistency, image, currency and evidence checks. Contacts and representative full pages were visually inspected; Arabic footer repetition is checked as rendered pixels because logical text extraction is unreliable for its shaping. This is not linguistic certification.
+
+All **13 physical Fire device regression tests passed** on the final debug app (132.864 seconds), plus the targeted native report fixture and actual sandbox restore checks. JVM tests, lint, localization (227 strings / 22 target locales) and three packaging privacy checks passed locally. The signed LAT artifact has signature/upload-integrity evidence; it has not yet been installed or functionally tested through Amazon's distribution path.
+
+`tools/validate_resale_release.py` checks the committed native fixture pairs in CI. Source fingerprints require regenerating fixtures after renderer, fixture or relevant locale changes; this does not turn static CI checks into device tests. QA render dependencies are pinned.
+
+## Remaining blocker and release work
+
+The LAT invitation remains **Pending**. The owner reported no email; one resend was requested in the console. An account holder must accept access and reach the installation page before the actual LAT billing matrix can run. The invitation has not been reported as delivered or accepted. The tablet's original App Tester catalog and sandbox property were restored after local checks; tester account/marketplace were not changed in this pass.
+
+No public production release readiness is claimed. Remaining work includes LAT purchase/restore and failure matrix, final Premium limits/enforcement, owner signing-key backup, published owner-approved privacy policy, terminology/accessibility review, supported device/large-font/portrait testing, voice service validation and final localized store assets. Existing known limitations remain in `docs/KNOWN_LIMITATIONS.md`.

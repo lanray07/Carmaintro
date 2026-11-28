@@ -11,18 +11,33 @@ android {
         applicationId = "com.carmaintro.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.2.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         fun configured(name:String,fallback:String="")=providers.gradleProperty(name).orNull.orEmpty().ifBlank {fallback}.also { require(it.matches(Regex("[A-Za-z0-9._:/-]*"))) }
+        val environment=configured("carmaintro.amazonEnvironment","sandbox")
+        require(environment in setOf("sandbox","lat","production"))
+        val verificationDefault=when(environment) {
+            "sandbox" -> "https://carmaintro-amazon-verification.lanraybanks.workers.dev/verify-amazon"
+            "lat" -> "https://carmaintro-amazon-lat-verification.lanraybanks.workers.dev/verify-amazon"
+            else -> ""
+        }
+        buildConfigField("String","AMAZON_ENVIRONMENT","\"$environment\"")
         buildConfigField("String","AMAZON_SKU","\"${configured("carmaintro.amazonSku","carmaintro_premium_lifetime")}\"")
-        buildConfigField("String","AMAZON_VERIFICATION_URL","\"${configured("carmaintro.verificationUrl","https://carmaintro-amazon-verification.lanraybanks.workers.dev/verify-amazon")}\"")
+        buildConfigField("String","AMAZON_VERIFICATION_URL","\"${configured("carmaintro.verificationUrl",verificationDefault)}\"")
     }
     buildFeatures { compose = true; buildConfig = true }
     bundle { language { enableSplit = false } }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     kotlinOptions { jvmTarget = "17" }
-    buildTypes { release { isMinifyEnabled = false } }
+    val signingValues=listOf("CARMAINTRO_KEYSTORE_PATH","CARMAINTRO_KEY_ALIAS","CARMAINTRO_STORE_PASSWORD","CARMAINTRO_KEY_PASSWORD").map {providers.environmentVariable(it).orNull}
+    if(providers.gradleProperty("carmaintro.requireReleaseSigning").orNull=="true") require(signingValues.all {!it.isNullOrBlank()}) {"Owner release signing environment is required"}
+    signingConfigs {
+        if(signingValues.all {!it.isNullOrBlank()}) create("ownerRelease") {
+            storeFile=file(signingValues[0]!!);keyAlias=signingValues[1];storePassword=signingValues[2];keyPassword=signingValues[3]
+        }
+    }
+    buildTypes { release { isMinifyEnabled = false; signingConfig=signingConfigs.findByName("ownerRelease") } }
     testOptions { unitTests.isReturnDefaultValues = true }
     packaging { resources.excludes += "/META-INF/{AL2.0,LGPL2.1}" }
 }

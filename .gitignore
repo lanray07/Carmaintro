@@ -10,6 +10,7 @@ node_modules/
 local.properties
 *.jks
 *.keystore
+*.dpapi
 .env
 .env.*
 !.env.example
