@@ -1,4 +1,4 @@
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="en">
     <plurals name="record_count"><item quantity="one">%1$d recorded entry</item><item quantity="other">%1$d recorded entries</item></plurals>
     <plurals name="supporting_document_count"><item quantity="one">%1$d supporting document stored locally</item><item quantity="other">%1$d supporting documents stored locally</item></plurals>
 </resources>

@@ -12,15 +12,15 @@ Recorded costs, currency separation, time filters, per-distance costs, full-to-f
 
 ## Reports, documents and backup
 
-Reports include selected history, public work/provider details, optional invoice references, itemised costs, evidence references, disclosures, ownership period, optional photo and document index. Private notes have no renderer path. Filenames and public text may contain personal data and require review. There is no independent verification, signature or roadworthiness certification. Original invoice contents are not merged into reports. Saved presets and advanced zoom gestures remain enhancements.
+Reports include selected history, public work/provider details, optional invoice references, itemised costs, evidence references, disclosures, ownership period, optional photo and document index. Private notes have no renderer path. Filenames and public text may contain personal data and require review. There is no independent verification, signature or roadworthiness certification. Original invoice contents are not merged into reports. Saved sharing presets are implemented; advanced zoom gestures remain an enhancement.
 
-Documents support encrypted import, open, delete, search, rename and record linking. Replacement, camera capture and OCR remain incomplete. Photo EXIF rotation, corrupt/extreme media, hostile-file tests and broad low-memory testing are pending.
+Documents support encrypted import, open, delete, search, rename, record linking and replacement with preserved links. Camera capture and OCR remain incomplete. Shared bounded photo decoding supports EXIF rotation; representative device checks are included. Hostile-file fuzzing and broad low-memory testing remain pending.
 
 Portable backup uses passphrase-derived AES-GCM encryption. Device tests cover linked-document roundtrip, authentication failures and tampering. Restoration replaces local data only after validation. Android automatic backup remains disabled; passphrases cannot be recovered. Optional app lock is absent. Database version 2 has a tested non-destructive migration from version 1. Backup capacity is capped at 64 MB and individual documents at 20 MB. Preferences and purchased entitlements are not included in backups.
 
 ## Localization and voice
 
-English/French resources and Codex-written Spanish, German, Italian, Brazilian/European Portuguese, Dutch and Swedish drafts exist. Structural coverage is measured across 22 regional targets with inherited resources and plural/placeholder checks. Polish, Arabic, Hindi, Japanese, Korean, Simplified/Traditional Chinese, Turkish and Indonesian string drafts remain. Human terminology review, RTL qualification, expanded-text and screen-reader testing, region-specific wording and all-language screenshot/store assets are incomplete. Translations are drafts, not language certification.
+Draft resources now cover all 17 requested languages and 22 regional targets, including Arabic and both Chinese scripts. Structural coverage is measured with inherited resources and plural/placeholder checks. Native report and UI tests exercise all target locales. Human terminology review, screen-reader testing, regional wording review and finished store screenshots/metadata remain release work. Translations are drafts, not language certification.
 
 Voice is limited to optional description dictation and report-readiness speech. The tested Fire tablet lacks a recognition activity; touch fallback works. Successful speech input, audible TTS, language availability and broader device support need testing. Voice commands/onboarding/navigation, mechanic enquiry drafting, conversational assistant and remote AI remain incomplete. No remote AI processing is active.
 

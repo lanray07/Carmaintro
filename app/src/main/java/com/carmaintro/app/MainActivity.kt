@@ -440,11 +440,12 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
 
 @Composable private fun ReportOptionsDialog(onDismiss:()->Unit,busy:Boolean,onGenerate:(ReportOptions,String,String)->Unit) {
     val prefs=LocalContext.current.getSharedPreferences("report_presets",Context.MODE_PRIVATE)
+    var presetAvailable by remember {mutableStateOf(prefs.contains("choices"))}
     var options by remember { mutableStateOf(ReportOptions()) }; var from by remember { mutableStateOf("") }; var to by remember { mutableStateOf("") }; var error by remember { mutableStateOf(false) }
     AlertDialog(onDismissRequest={if(!busy) onDismiss()},title={Text(s(R.string.report_options))},text={Column(Modifier.verticalScroll(rememberScrollState()),verticalArrangement=Arrangement.spacedBy(8.dp)) {
         Text(s(R.string.report_privacy),style=MaterialTheme.typography.bodySmall)
-        TextButton(onClick={prefs.edit().putString("choices",ReportPreset.encode(options)).apply()}) {Text(s(R.string.save_report_settings))}
-        TextButton(onClick={ReportPreset.decode(prefs.getString("choices","").orEmpty())?.let {options=it}},enabled=prefs.contains("choices")) {Text(s(R.string.load_report_settings))}
+        TextButton(onClick={prefs.edit().putString("choices",ReportPreset.encode(options)).apply();presetAvailable=true}) {Text(s(R.string.save_report_settings))}
+        TextButton(onClick={ReportPreset.decode(prefs.getString("choices","").orEmpty())?.let {options=it}},enabled=presetAvailable) {Text(s(R.string.load_report_settings))}
         Field(R.string.from_date,from) {from=it};Field(R.string.to_date,to) {to=it}
         RecordKind.entries.forEach { kind -> Toggle(s(kindLabel(kind)),kind in options.sections) { checked -> options=options.copy(sections=if(checked) options.sections+kind else options.sections-kind) } }
         Toggle(s(R.string.include_schedules),options.schedules) { options=options.copy(schedules=it) };Toggle(s(R.string.include_amounts),options.amounts) {options=options.copy(amounts=it)};Toggle(s(R.string.include_registration),options.registration) {options=options.copy(registration=it)};Toggle(s(R.string.include_vin),options.vin) {options=options.copy(vin=it)};Toggle(s(R.string.include_purchase),options.purchasePrice) {options=options.copy(purchasePrice=it)};Toggle(s(R.string.include_documents),options.documentIndex) {options=options.copy(documentIndex=it)}

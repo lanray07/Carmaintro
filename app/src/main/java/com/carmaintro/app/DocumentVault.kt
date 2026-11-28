@@ -57,7 +57,7 @@ class DocumentVault(private val context: Context) {
     fun read(id: String): ByteArray {
         require(id.matches(Regex("[a-f0-9-]{36}")))
         val file=File(directory,id)
-        require(file.length() in 30..(20L*1024*1024+29))
+        require(file.length() in 29..(20L*1024*1024+29))
         val bytes = file.readBytes()
         val ivSize = bytes[0].toInt()
         require(ivSize==12 && bytes.size>ivSize+1)
