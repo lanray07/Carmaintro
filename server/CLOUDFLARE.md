@@ -1,8 +1,10 @@
 # Cloudflare deployment
 
-The Worker is deployed at `https://carmaintro-amazon-verification.lanraybanks.workers.dev`. The user authorized the CLI fallback after in-app browser automation failed during initialization. Version `b90a7a84-d919-4692-8c78-a7cdd9377d8a` was deployed on 28 November 2026. Live health, unconfigured-verification, wrong-method and unknown-path checks passed; see `deliverables/reports/cloudflare-deployment.json`.
+The Worker is deployed at `https://carmaintro-amazon-verification.lanraybanks.workers.dev`. The user authorized the CLI fallback after in-app browser automation failed during initialization. Version `3515b2be-0b5e-4dc9-b82f-7ec83fedc01c` was deployed on 28 November 2026. Live health, invalid-receipt rejection, wrong-method and unknown-path checks passed; see `deliverables/reports/cloudflare-deployment.json`.
 
-Amazon credentials are not configured: `/health` reports `ready: false`, and `/verify-amazon` returns 503. No Amazon receipt has been verified against this deployed instance. No payment or Premium entitlement is enabled. The Android default verification URL now points to this service, but the approved SKU and app public key are still required before the client starts purchasing.
+The approved SKU `carmaintro_premium_lifetime` is configured in the Worker and Android client. A generated sandbox-only value is stored as `AMAZON_SHARED_SECRET`: [Amazon's sandbox accepts any nonempty value](https://developer.amazon.com/docs/in-app-purchasing/iap-rvs-for-android-apps). Health reports configuration readiness and an invalid receipt returns `active: false`. This is not proof of a successful purchase. The app-specific public key, console catalog and production shared secret remain missing; no payment or Premium entitlement is enabled.
+
+The live preflight exposed a Workers incompatibility: `redirect: 'error'` throws before sending a request. The verifier now uses `manual`, rejects 3xx responses and never follows redirects containing the secret URL. See [Cloudflare Request documentation](https://developers.cloudflare.com/workers/runtime-apis/request/). Regression coverage checks redirect handling and the global fetch receiver.
 
 ## Reviewable deployment files
 

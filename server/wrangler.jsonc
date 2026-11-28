@@ -4,5 +4,5 @@
   "compatibility_date": "2026-11-28",
   "workers_dev": true,
   "observability": { "enabled": false },
-  "vars": { "AMAZON_RVS_SANDBOX": "true" }
+  "vars": { "AMAZON_RVS_SANDBOX": "true", "AMAZON_PREMIUM_SKU": "carmaintro_premium_lifetime" }
 }

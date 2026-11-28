@@ -11,6 +11,7 @@ import androidx.compose.ui.unit.dp
 
 /** Small original line icons; avoid shipping a complete extended icon catalog. */
 object AppIcons {
+    val Premium=icon("Premium") {moveTo(3f,8f);lineTo(7f,3f);lineTo(17f,3f);lineTo(21f,8f);lineTo(12f,22f);close();moveTo(3f,8f);lineTo(21f,8f);moveTo(7f,3f);lineTo(9f,8f);lineTo(12f,22f);lineTo(15f,8f);lineTo(17f,3f)}
     private fun icon(name:String,draw:PathBuilder.()->Unit)=ImageVector.Builder(name,24.dp,24.dp,24f,24f).apply {
         path(fill=null,stroke=SolidColor(Color.Black),strokeLineWidth=1.7f,strokeLineCap=StrokeCap.Round,strokeLineJoin=StrokeJoin.Round,pathBuilder=draw)
     }.build()

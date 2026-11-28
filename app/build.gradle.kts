@@ -15,7 +15,7 @@ android {
         versionName = "0.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         fun configured(name:String,fallback:String="")=providers.gradleProperty(name).orNull.orEmpty().ifBlank {fallback}.also { require(it.matches(Regex("[A-Za-z0-9._:/-]*"))) }
-        buildConfigField("String","AMAZON_SKU","\"${configured("carmaintro.amazonSku")}\"")
+        buildConfigField("String","AMAZON_SKU","\"${configured("carmaintro.amazonSku","carmaintro_premium_lifetime")}\"")
         buildConfigField("String","AMAZON_VERIFICATION_URL","\"${configured("carmaintro.verificationUrl","https://carmaintro-amazon-verification.lanraybanks.workers.dev/verify-amazon")}\"")
     }
     buildFeatures { compose = true; buildConfig = true }

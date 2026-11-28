@@ -1,0 +1,18 @@
+{
+  "app_name": "Carmaintro",
+  "package_name": "com.carmaintro.app",
+  "platform": "Android / Fire OS tablets",
+  "console_app_status": "NOT_CREATED_BROWSER_AUTOMATION_UNAVAILABLE",
+  "entitlement": {
+    "sku": "carmaintro_premium_lifetime",
+    "type": "ENTITLED",
+    "title": "Carmaintro Premium",
+    "description": "One-time Premium upgrade for vehicle organization, cost insights and resale reporting.",
+    "console_status": "NOT_CREATED_BROWSER_AUTOMATION_UNAVAILABLE",
+    "live_price": "NOT_APPROVED_OR_CONFIGURED"
+  },
+  "icon": "deliverables/brand-assets/icons/premium-v2/carmaintro-premium-512.png",
+  "public_key_destination": "app/src/main/assets/AppstoreAuthenticationKey.pem",
+  "verification_endpoint": "https://carmaintro-amazon-verification.lanraybanks.workers.dev/verify-amazon",
+  "production_submission": "NOT_AUTHORIZED_OR_PERFORMED"
+}

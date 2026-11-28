@@ -1,22 +1,27 @@
 {
   "url": "https://carmaintro-amazon-verification.lanraybanks.workers.dev",
-  "version": "b90a7a84-d919-4692-8c78-a7cdd9377d8a",
-  "checkedAt": "2026-11-28T07:13:05.874Z",
-  "state": "DEPLOYED_AWAITING_AMAZON_CONFIGURATION",
+  "version": "3515b2be-0b5e-4dc9-b82f-7ec83fedc01c",
+  "checkedAt": "2026-11-28T07:54:57.368Z",
+  "mode": "SANDBOX_ONLY",
+  "sku": "carmaintro_premium_lifetime",
+  "credential_kind": "generated sandbox-only value, not a production Amazon shared secret",
   "checks": [
     {
       "name": "health",
       "status": 200,
       "body": {
         "service": "carmaintro-amazon-verification",
-        "ready": false
+        "ready": true
       }
     },
     {
-      "name": "unconfigured",
-      "status": 503,
+      "name": "invalid_receipt",
+      "status": 200,
       "body": {
-        "error": "verification_not_configured"
+        "userId": "carmaintro-sandbox-probe",
+        "receiptId": "invalid-receipt-probe",
+        "sku": "carmaintro_premium_lifetime",
+        "active": false
       }
     },
     {
@@ -33,5 +38,7 @@
         "error": "not_found"
       }
     }
-  ]
+  ],
+  "positive_purchase": "NOT_TESTED_APP_PUBLIC_KEY_UNAVAILABLE",
+  "state": "SANDBOX_NEGATIVE_RECEIPT_CHECKED_AWAITING_APP_KEY_AND_CATALOG"
 }

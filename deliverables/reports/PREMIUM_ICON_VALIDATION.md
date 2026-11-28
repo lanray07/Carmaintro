@@ -1,0 +1,9 @@
+# Premium icon and Amazon sandbox preflight — 28 November 2026
+
+Original vector artwork now supplies the Android adaptive launcher, themed monochrome mask, editable SVG and opaque PNG exports at 1024, 512, 192, 96 and 48 pixels. A matching gold diamond marks the localized Premium section. Native Fire tablet captures are in `deliverables/brand-assets/icons/premium-v2/device-qa/`; launcher, monochrome mask and Premium panel were visually inspected.
+
+Validation: debug assembly, Android test assembly, 23 JVM tests and Android lint passed. All 12 instrumentation tests passed on the connected KFTRWI Fire tablet (API 28), including the new icon test and worldwide report/UI capture suite. Localization validation passed for 227 source strings across 22 target locales with zero placeholder errors. These are translation drafts, not a human language sign-off. All 29 Node verifier/Worker tests and three delivery privacy tests passed.
+
+The approved `carmaintro_premium_lifetime` SKU is configured in Android and the deployed Cloudflare Worker. A generated sandbox-only secret is stored in Cloudflare; no production Amazon secret is configured. Live health, invalid-receipt rejection (`active: false`), method and route checks passed. The live preflight found and fixed Workers' unsupported `redirect: error` mode; manual redirects are rejected without forwarding secrets. A regression test covers this behavior.
+
+Amazon app record creation, entitlement creation and downloading the app-specific key remain blocked by browser controller initialization (`failed to write kernel assets`, OS error 3). The open-browser request was queued, but navigation/sign-in was not observed. No successful Amazon purchase, restore, account switch or revocation is claimed. No production submission or retail price was configured.

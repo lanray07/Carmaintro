@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-11-28T07:54:57.368Z",
+  "mode": "SANDBOX_ONLY",
+  "sku": "carmaintro_premium_lifetime",
+  "credential_kind": "generated sandbox-only value, not a production Amazon shared secret",
+  "checks": [
+    {
+      "name": "health",
+      "status": 200,
+      "body": {
+        "service": "carmaintro-amazon-verification",
+        "ready": true
+      }
+    },
+    {
+      "name": "invalid_receipt",
+      "status": 200,
+      "body": {
+        "userId": "carmaintro-sandbox-probe",
+        "receiptId": "invalid-receipt-probe",
+        "sku": "carmaintro_premium_lifetime",
+        "active": false
+      }
+    },
+    {
+      "name": "wrong_method",
+      "status": 405,
+      "body": {
+        "error": "method_not_allowed"
+      }
+    },
+    {
+      "name": "unknown_path",
+      "status": 404,
+      "body": {
+        "error": "not_found"
+      }
+    }
+  ],
+  "positive_purchase": "NOT_TESTED_APP_PUBLIC_KEY_UNAVAILABLE"
+}

@@ -1,6 +1,6 @@
 import {createVerifier} from './amazon-verification.mjs';
 
-export function createCloudflareHandler(fetcher=fetch,now=()=>Date.now()) {
+export function createCloudflareHandler(fetcher=(...args)=>globalThis.fetch(...args),now=()=>Date.now()) {
   const fallbackLimits=new Map();
   return {
     async fetch(request,env) {
