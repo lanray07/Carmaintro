@@ -27,6 +27,7 @@ def main():
                 thumb=Image.open(path).convert('RGB');thumb.thumbnail((238,337));thumbnails.append((item['locale'],number+1,thumb.copy()))
         assert not private and not outside,(item['locale'],private,outside)
         assert len(pdf)==item['pages'] and len(pdf)>=2
+        if item['locale']=='tr-TR':assert 'Destekleyici belgeler' in pdf[-1].get_text(),'Orphaned document notice'
         rows.append({'locale':item['locale'],'pages':len(pdf),'privacy':'PASS','page_bounds':'PASS','native_rendering':'PASS','linguistic_review':'NOT TESTED','visual_review':'NOT TESTED'})
         pdf.close()
     for start in range(0,len(thumbnails),8):

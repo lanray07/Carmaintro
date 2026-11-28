@@ -44,6 +44,8 @@ class WorldwideUiTests {
     }
     private fun capture(name:String) {
         ui.mainClock.advanceTimeBy(1000);ui.waitForIdle()
+        // Dialog window fades run on Android's real clock, outside Compose's test clock.
+        android.os.SystemClock.sleep(650)
         val target=File(ui.activity.getExternalFilesDir(null),"worldwide-ui/$name");target.parentFile!!.mkdirs()
         InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot().let {image -> target.outputStream().use {image.compress(Bitmap.CompressFormat.PNG,100,it)};image.recycle()}
     }

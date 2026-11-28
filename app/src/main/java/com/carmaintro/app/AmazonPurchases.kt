@@ -29,7 +29,7 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
     private val configured:Boolean get()=sku.isNotBlank() && runCatching {URL(endpoint).let {it.protocol=="https" && it.userInfo==null}}.getOrDefault(false) && runCatching {context.assets.open("AppstoreAuthenticationKey.pem").use {it.read()!=-1}}.getOrDefault(false)
     fun start() {
         if(started || !configured) return
-        try {PurchasingService.registerListener(context,this);started=true;mutable.value=PurchaseState(configured=true,message=R.string.purchase_loading)} catch(_:Exception) {failure()}
+        try {PurchasingService.registerListener(context,this);PurchasingService.enablePendingPurchases();started=true;mutable.value=PurchaseState(configured=true,message=R.string.purchase_loading)} catch(_:Exception) {failure()}
     }
     fun refresh() {
         if(!started || mutable.value.busy) return

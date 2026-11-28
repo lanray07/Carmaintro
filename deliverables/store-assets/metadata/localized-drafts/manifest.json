@@ -1,0 +1,398 @@
+[
+  {
+    "locale": "en-GB",
+    "file": "en-GB.md",
+    "title": "Carmaintro",
+    "headline_characters": 53,
+    "description_characters": 768,
+    "candidate_search_terms": [
+      "Maintenance",
+      "Service",
+      "Fuel",
+      "Expenses",
+      "Vehicle Resale History Report"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "en-US",
+    "file": "en-US.md",
+    "title": "Carmaintro",
+    "headline_characters": 53,
+    "description_characters": 768,
+    "candidate_search_terms": [
+      "Maintenance",
+      "Service",
+      "Fuel",
+      "Expenses",
+      "Vehicle Resale History Report"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "en-AU",
+    "file": "en-AU.md",
+    "title": "Carmaintro",
+    "headline_characters": 53,
+    "description_characters": 768,
+    "candidate_search_terms": [
+      "Maintenance",
+      "Service",
+      "Fuel",
+      "Expenses",
+      "Vehicle Resale History Report"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "es-ES",
+    "file": "es-ES.md",
+    "title": "Carmaintro",
+    "headline_characters": 60,
+    "description_characters": 892,
+    "candidate_search_terms": [
+      "Mantenimiento",
+      "Revisión",
+      "Combustible",
+      "Gastos",
+      "Informe del historial del vehículo para su venta"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "es-419",
+    "file": "es-419.md",
+    "title": "Carmaintro",
+    "headline_characters": 60,
+    "description_characters": 890,
+    "candidate_search_terms": [
+      "Mantenimiento",
+      "Revisión",
+      "Combustible",
+      "Gastos",
+      "Informe del historial del vehículo para su venta"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "fr-FR",
+    "file": "fr-FR.md",
+    "title": "Carmaintro",
+    "headline_characters": 64,
+    "description_characters": 833,
+    "candidate_search_terms": [
+      "Entretien",
+      "Révision",
+      "Carburant",
+      "Dépenses",
+      "Rapport d’historique du véhicule"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "fr-CA",
+    "file": "fr-CA.md",
+    "title": "Carmaintro",
+    "headline_characters": 64,
+    "description_characters": 833,
+    "candidate_search_terms": [
+      "Entretien",
+      "Révision",
+      "Carburant",
+      "Dépenses",
+      "Rapport d’historique du véhicule"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "de-DE",
+    "file": "de-DE.md",
+    "title": "Carmaintro",
+    "headline_characters": 61,
+    "description_characters": 786,
+    "candidate_search_terms": [
+      "Wartung",
+      "Inspektion / Service",
+      "Kraftstoff",
+      "Ausgaben",
+      "Fahrzeughistorie für den Wiederverkauf"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "it-IT",
+    "file": "it-IT.md",
+    "title": "Carmaintro",
+    "headline_characters": 69,
+    "description_characters": 873,
+    "candidate_search_terms": [
+      "Manutenzione",
+      "Tagliando",
+      "Carburante",
+      "Spese",
+      "Rapporto dello storico del veicolo per la vendita"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "pt-BR",
+    "file": "pt-BR.md",
+    "title": "Carmaintro",
+    "headline_characters": 63,
+    "description_characters": 854,
+    "candidate_search_terms": [
+      "Manutenção",
+      "Revisão",
+      "Combustível",
+      "Despesas",
+      "Relatório do histórico do veículo para revenda"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "pt-PT",
+    "file": "pt-PT.md",
+    "title": "Carmaintro",
+    "headline_characters": 62,
+    "description_characters": 868,
+    "candidate_search_terms": [
+      "Manutenção",
+      "Revisão",
+      "Combustível",
+      "Despesas",
+      "Relatório do histórico do veículo para revenda"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "nl-NL",
+    "file": "nl-NL.md",
+    "title": "Carmaintro",
+    "headline_characters": 61,
+    "description_characters": 765,
+    "candidate_search_terms": [
+      "Onderhoud",
+      "Onderhoudsbeurt",
+      "Brandstof",
+      "Uitgaven",
+      "Voertuighistorie voor verkoop"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "pl-PL",
+    "file": "pl-PL.md",
+    "title": "Carmaintro",
+    "headline_characters": 52,
+    "description_characters": 774,
+    "candidate_search_terms": [
+      "Konserwacja",
+      "Serwis",
+      "Paliwo",
+      "Wydatki",
+      "Historia pojazdu do sprzedaży"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "sv-SE",
+    "file": "sv-SE.md",
+    "title": "Carmaintro",
+    "headline_characters": 55,
+    "description_characters": 734,
+    "candidate_search_terms": [
+      "Underhåll",
+      "Service",
+      "Bränsle",
+      "Utgifter",
+      "Fordonshistorik inför försäljning"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "ja-JP",
+    "file": "ja-JP.md",
+    "title": "Carmaintro",
+    "headline_characters": 17,
+    "description_characters": 327,
+    "candidate_search_terms": [
+      "メンテナンス",
+      "整備",
+      "給油",
+      "支出",
+      "売却用車両履歴レポート"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "hi-IN",
+    "file": "hi-IN.md",
+    "title": "Carmaintro",
+    "headline_characters": 43,
+    "description_characters": 708,
+    "candidate_search_terms": [
+      "रखरखाव",
+      "सर्विस",
+      "ईंधन",
+      "खर्च",
+      "वाहन पुनर्विक्रय इतिहास रिपोर्ट"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "ar",
+    "file": "ar.md",
+    "title": "Carmaintro",
+    "headline_characters": 36,
+    "description_characters": 612,
+    "candidate_search_terms": [
+      "الصيانة",
+      "خدمة صيانة",
+      "وقود",
+      "المصروفات",
+      "تقرير سجل المركبة لإعادة البيع"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "tr-TR",
+    "file": "tr-TR.md",
+    "title": "Carmaintro",
+    "headline_characters": 55,
+    "description_characters": 695,
+    "candidate_search_terms": [
+      "Bakım",
+      "Servis bakımı",
+      "Yakıt",
+      "Giderler",
+      "Araç Satış Geçmişi Raporu"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "id-ID",
+    "file": "id-ID.md",
+    "title": "Carmaintro",
+    "headline_characters": 56,
+    "description_characters": 732,
+    "candidate_search_terms": [
+      "Perawatan",
+      "Servis",
+      "Bahan bakar",
+      "Pengeluaran",
+      "Laporan Riwayat Kendaraan untuk Dijual"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "ko-KR",
+    "file": "ko-KR.md",
+    "title": "Carmaintro",
+    "headline_characters": 25,
+    "description_characters": 369,
+    "candidate_search_terms": [
+      "정비",
+      "정기 정비",
+      "연료",
+      "지출",
+      "차량 판매용 이력 보고서"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "zh-Hans",
+    "file": "zh-Hans.md",
+    "title": "Carmaintro",
+    "headline_characters": 17,
+    "description_characters": 250,
+    "candidate_search_terms": [
+      "保养",
+      "保养服务",
+      "燃油",
+      "支出",
+      "车辆转售历史报告"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  },
+  {
+    "locale": "zh-Hant",
+    "file": "zh-Hant.md",
+    "title": "Carmaintro",
+    "headline_characters": 17,
+    "description_characters": 249,
+    "candidate_search_terms": [
+      "保養",
+      "保養服務",
+      "燃油",
+      "支出",
+      "車輛轉售歷史報告"
+    ],
+    "linguistic_review": "NOT TESTED",
+    "store_policy_limits": "NOT VERIFIED",
+    "listing_approved": false,
+    "search_volume": "NOT MEASURED"
+  }
+]

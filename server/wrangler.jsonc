@@ -1,0 +1,8 @@
+{
+  "name": "carmaintro-amazon-verification",
+  "main": "cloudflare-worker.mjs",
+  "compatibility_date": "2026-11-28",
+  "workers_dev": true,
+  "observability": { "enabled": false },
+  "vars": { "AMAZON_RVS_SANDBOX": "true" }
+}

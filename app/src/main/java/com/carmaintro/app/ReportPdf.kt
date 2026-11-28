@@ -141,6 +141,8 @@ class ReportPdf(private val context: Context, private val locale: Locale = Local
                 snapshot.totals.toSortedMap().forEach { (currency,amount) -> text(money(Money(amount,currency)),19f,navy,true) }
             }
             if (snapshot.documentCount > 0) {
+                // Keep the section heading, first reference and its privacy notice together.
+                if(y>560) newPage()
                 heading(label(R.string.documents))
                 text(context.resources.getQuantityString(R.plurals.supporting_document_count,snapshot.documentCount,snapshot.documentCount))
                 snapshot.documentTitles.forEachIndexed { index,title -> text("${index+1}. $title",10f,navy) }

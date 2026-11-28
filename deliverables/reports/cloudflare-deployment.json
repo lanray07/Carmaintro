@@ -1,0 +1,37 @@
+{
+  "url": "https://carmaintro-amazon-verification.lanraybanks.workers.dev",
+  "version": "b90a7a84-d919-4692-8c78-a7cdd9377d8a",
+  "checkedAt": "2026-11-28T07:13:05.874Z",
+  "state": "DEPLOYED_AWAITING_AMAZON_CONFIGURATION",
+  "checks": [
+    {
+      "name": "health",
+      "status": 200,
+      "body": {
+        "service": "carmaintro-amazon-verification",
+        "ready": false
+      }
+    },
+    {
+      "name": "unconfigured",
+      "status": 503,
+      "body": {
+        "error": "verification_not_configured"
+      }
+    },
+    {
+      "name": "wrong_method",
+      "status": 405,
+      "body": {
+        "error": "method_not_allowed"
+      }
+    },
+    {
+      "name": "unknown_path",
+      "status": 404,
+      "body": {
+        "error": "not_found"
+      }
+    }
+  ]
+}

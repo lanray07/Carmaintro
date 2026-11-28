@@ -14,10 +14,10 @@ import javax.crypto.spec.GCMParameterSpec
 
 class DocumentVault(private val context: Context) {
     private val directory = File(context.filesDir,"vault").apply { mkdirs() }
-    private fun key(): SecretKey {
+    private fun key(): SecretKey = synchronized(keyLock) {
         val store = KeyStore.getInstance("AndroidKeyStore").apply { load(null) }
-        (store.getKey("carmaintro_documents",null) as? SecretKey)?.let { return it }
-        return KeyGenerator.getInstance(KeyProperties.KEY_ALGORITHM_AES,"AndroidKeyStore").apply {
+        (store.getKey("carmaintro_documents",null) as? SecretKey)?.let { return@synchronized it }
+        KeyGenerator.getInstance(KeyProperties.KEY_ALGORITHM_AES,"AndroidKeyStore").apply {
             init(KeyGenParameterSpec.Builder("carmaintro_documents",KeyProperties.PURPOSE_ENCRYPT or KeyProperties.PURPOSE_DECRYPT).setBlockModes(KeyProperties.BLOCK_MODE_GCM).setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_NONE).build())
         }.generateKey()
     }
@@ -65,4 +65,5 @@ class DocumentVault(private val context: Context) {
         return cipher.doFinal(bytes,1+ivSize,bytes.size-1-ivSize)
     }
     fun clear() { directory.listFiles()?.forEach { it.delete() } }
+    companion object {private val keyLock=Any()}
 }

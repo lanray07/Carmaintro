@@ -69,11 +69,15 @@ class Converters {
     @Query("SELECT * FROM LogEntry WHERE id=:id") suspend fun entryById(id:String):LogEntry?
     @Query("SELECT * FROM Vehicle WHERE id=:id") suspend fun vehicleById(id:String):Vehicle?
     @Query("SELECT * FROM Attachment WHERE id=:id") suspend fun attachmentById(id:String):Attachment?
+    @Transaction suspend fun savePhoto(item:Attachment) {
+        val vehicle=requireNotNull(vehicleById(item.vehicleId))
+        require(item.mime.startsWith("image/"));save(item);save(vehicle.copy(photoAttachmentId=item.id))
+    }
     @Transaction suspend fun replaceDocument(old:Attachment,replacement:Attachment) {
         require(attachmentById(old.id)==old && replacement.vehicleId==old.vehicleId && replacement.id!=old.id)
         save(replacement.copy(name=old.name,entryId=old.entryId))
         val vehicle=requireNotNull(vehicleById(old.vehicleId))
-        if(vehicle.photoAttachmentId==old.id) save(vehicle.copy(photoAttachmentId=replacement.id))
+        if(vehicle.photoAttachmentId==old.id) {require(replacement.mime.startsWith("image/"));save(vehicle.copy(photoAttachmentId=replacement.id))}
         delete(old)
     }
     @Query("SELECT * FROM LogEntry WHERE vehicleId=:id") suspend fun vehicleEntries(id:String):List<LogEntry>

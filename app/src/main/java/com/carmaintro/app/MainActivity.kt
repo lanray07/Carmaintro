@@ -115,13 +115,13 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
             BoxWithConstraints {
                 val wide = maxWidth >= 700.dp
                 Row(Modifier.fillMaxSize()) {
-                    if(wide) NavigationRail {
+                    if(wide) NavigationRail(modifier=Modifier.width(112.dp)) {
                         Spacer(Modifier.height(24.dp))
                         Icon(AppIcons.Car,contentDescription=s(R.string.app_name),tint=MaterialTheme.colorScheme.primary,modifier=Modifier.size(36.dp))
                         Spacer(Modifier.height(32.dp))
-                        labels.forEachIndexed { index,label -> NavigationRailItem(selected=tab==index,onClick={tab=index},icon={Icon(icons[index],null)},label={Text(s(label))}) }
+                        labels.forEachIndexed { index,label -> NavigationRailItem(selected=tab==index,onClick={tab=index},icon={Icon(icons[index],null)},label={Text(s(label),modifier=Modifier.width(100.dp),maxLines=3,textAlign=androidx.compose.ui.text.style.TextAlign.Center)}) }
                     }
-                    Scaffold(bottomBar = { if(!wide) NavigationBar { labels.forEachIndexed { index,label -> NavigationBarItem(selected=tab==index,onClick={tab=index},icon={Icon(icons[index],null)},label={Text(s(label),maxLines=1)}) } } }) { padding ->
+                    Scaffold(bottomBar = { if(!wide) NavigationBar { labels.forEachIndexed { index,label -> NavigationBarItem(selected=tab==index,onClick={tab=index},icon={Icon(icons[index],null)},label={Text(s(label),maxLines=2,textAlign=androidx.compose.ui.text.style.TextAlign.Center)}) } } }) { padding ->
                         LazyColumn(Modifier.padding(padding).fillMaxSize(),contentPadding=PaddingValues(if(wide) 32.dp else 20.dp),verticalArrangement=Arrangement.spacedBy(18.dp)) {
                             item {
                                 Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.SpaceBetween) {
@@ -394,7 +394,7 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
     var query by remember {mutableStateOf("")}
     val scope=rememberCoroutineScope()
     val photoPicker=rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri -> if(uri!=null) model.run {
-        try { val item=withContext(Dispatchers.IO) {DocumentVault(context).import(uri,vehicle.id)}; model.dao.save(item);model.dao.save(vehicle.copy(photoAttachmentId=item.id));notice(context.getString(R.string.imported)) } catch(_:Exception) {notice(context.getString(R.string.import_failed))}
+        try { val item=withContext(Dispatchers.IO) {DocumentVault(context).import(uri,vehicle.id)};try {model.dao.savePhoto(item)} catch(e:Exception) {DocumentVault(context).delete(item.id);throw e};notice(context.getString(R.string.imported)) } catch(_:Exception) {notice(context.getString(R.string.import_failed))}
     } }
     val picker=rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri -> if(uri!=null) model.run {
         try { val item=withContext(Dispatchers.IO) { DocumentVault(context).import(uri,vehicle.id) }; try { model.dao.save(item) } catch(e:Exception) { DocumentVault(context).delete(item.id);throw e }; notice(context.getString(R.string.imported)) } catch(_:Exception) { notice(context.getString(R.string.import_failed)) }
@@ -421,7 +421,7 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
             TextButton(onClick={scope.launch {try {opened=withContext(Dispatchers.IO) {DocumentVault(context).open(item)}} catch(_:Exception) {notice(context.getString(R.string.import_failed))}}}) {Text(item.name)}
             Row(Modifier.horizontalScroll(rememberScrollState())) {
                 TextButton(onClick={metadataItem=item}) {Text(s(R.string.document_details))}
-                TextButton(onClick={replacing=item;replacementPicker.launch(arrayOf("application/pdf","image/*"))}) {Text(s(R.string.replace_document))}
+                TextButton(onClick={replacing=item;replacementPicker.launch(if(vehicle.photoAttachmentId==item.id) arrayOf("image/*") else arrayOf("application/pdf","image/*"))}) {Text(s(R.string.replace_document))}
                 ConfirmDelete(label=R.string.delete_document) {model.run {if(vehicle.photoAttachmentId==item.id) model.dao.save(vehicle.copy(photoAttachmentId=""));DocumentVault(context).delete(item.id);model.dao.delete(item)}}
             }
         }
