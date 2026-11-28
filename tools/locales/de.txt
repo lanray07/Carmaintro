@@ -1,0 +1,224 @@
+Carmaintro
+Übersicht
+Wartung
+Ausgaben
+Garage
+Mehr
+Fahrzeughistorie für den Wiederverkauf
+IHR FAHRZEUG. SEINE DOKUMENTIERTE GESCHICHTE.
+Erstellt
+Fahrzeugübersicht
+Besitzzeitraum
+Kennzeichen
+FIN
+Kaufpreis
+Einträge auf einen Blick
+Quelle: vom Halter in Carmaintro erfasste Daten. Vollständigkeit und Richtigkeit wurden nicht unabhängig geprüft.
+Private Notizen, Werkstattkontaktdaten, Adressen, Versicherungsdaten und Dokumentinhalte sind ausgeschlossen. Prüfen Sie Titel vor dem Teilen auf persönliche Angaben.
+Dieser Bericht enthält vom Halter eingegebene oder importierte Daten. Er ist keine unabhängig geprüfte Fahrzeughistorie, technische Untersuchung oder Bescheinigung der Verkehrssicherheit.
+Chronologische Fahrzeughistorie
+Keine Einträge in dieser Auswahl. Erfassen Sie zunächst Ihre Fahrzeugdaten.
+Kilometerzähler
+VOM HALTER ERFASST · NICHT UNABHÄNGIG GEPRÜFT
+Übersicht der Wartungspläne
+Intervall nicht festgelegt
+Erfasste Betriebskosten
+Nur enthaltene Ausgaben werden addiert. Angebote, Garantien und Zählerstände sind ausgeschlossen. Währungen bleiben getrennt.
+Belege
+Dokumentinhalte werden nicht beigefügt. Dateinamen stammen vom Halter und belegen keine Echtheit.
+Inspektion / Service
+Reparatur
+Kraftstoff
+Elektroautoladung
+Versicherung
+Kfz-Steuer
+Sonstige Ausgabe
+Fahrzeugprüfung
+Reifen
+Garantie
+Reparaturangebot
+Jeder Kilometer besser dokumentiert.
+Wartung, Kosten und Fahrzeuggeschichte an einem Ort. Ihre Daten bleiben auf diesem Gerät. Kein Konto erforderlich.
+Fahrzeug hinzufügen
+Fahrzeug bearbeiten
+Fahrzeugname
+Hersteller
+Modell
+Modelljahr
+Währungscode (GBP, EUR, USD…)
+Kaufdatum (JJJJ-MM-TT, optional)
+Speichern
+Abbrechen
+Löschen
+Fahrzeug archivieren / wiederherstellen
+Archiviert
+Eintrag hinzufügen
+Eintrag bearbeiten
+Durchgeführte Arbeit / Beschreibung
+Datum (JJJJ-MM-TT)
+Betrag (optional)
+Liter / kWh
+Vollgetankt
+Private Notizen (werden nie exportiert)
+Grund für niedrigeren Stand / Zählertausch
+Prüfen Sie Datum, Währung, Betrag, Zählerstand und Menge. Begründen Sie niedrigere Zählerstände.
+Letzter erfasster Zählerstand
+Nicht erfasst
+Der Status beruht nur auf erfassten Wartungsplänen. Er bestätigt weder den technischen Zustand noch die Verkehrssicherheit.
+Fällig oder überfällig
+Geplant
+Erfasste Betriebskosten
+Gesamte erfasste Historie
+Auf ein Jahr hochgerechnete Schätzung
+Kosten je erfasster Strecke
+Erfassen Sie zwei steigende Zählerstände, um Streckenkosten zu berechnen.
+Aus Ihren Einträgen wird eine klare, professionelle Historie.
+Verkaufsbericht vorbereiten
+Freigabe auswählen
+Sensible Felder sind standardmäßig deaktiviert. Titel und Beschreibungen werden unverändert geteilt: Prüfen Sie persönliche Angaben. Der Export erstellt ein unverschlüsseltes PDF außerhalb des geschützten Dokumentenspeichers.
+Beträge und Betriebskosten einschließen
+Kennzeichen einschließen
+FIN einschließen
+Kaufpreis einschließen
+Belegverzeichnis mit Dateinamen einschließen
+Wartungspläne einschließen
+Vorschau erstellen
+Berichtsvorschau
+PDF speichern
+PDF teilen
+Schließen
+Bericht konnte nicht erstellt oder gespeichert werden. Ihre Einträge sind unverändert.
+Gespeichert
+Wartungsplan hinzufügen
+Wartungsaufgabe
+Fälligkeitsdatum (JJJJ-MM-TT, optional)
+Fälliger Zählerstand (optional)
+Intervallquelle (Handbuch / Werkstatt / eigener Plan)
+Geben Sie Ihr eigenes Intervall ein. Carmaintro erfindet keine Herstellervorgaben.
+Spracheingabe ist auf diesem Gerät nicht verfügbar. Nutzen Sie das Formular.
+Der Sprachanbieter Ihres Geräts verarbeitet Audio möglicherweise online. Das Diktat füllt nur die Beschreibung; prüfen Sie sie vor dem Speichern.
+Einstellungen und Datenschutz
+App-Sprache
+Gerätesprache
+Dunkle Darstellung
+Berichtszusammenfassung vorlesen
+Vorlesen ist für diese Sprache auf diesem Gerät nicht verfügbar.
+Ihre Daten bleiben auf diesem Gerät. Keine Werbung, Analyse oder Cloud-Uploads. Android-Sicherung ist deaktiviert. Gespeicherte oder geteilte PDFs verlassen den App-Speicher.
+Alle lokalen Daten löschen
+Diesen Eintrag endgültig löschen?
+Alle Fahrzeuge, Einträge und verschlüsselten Dokumente auf diesem Gerät löschen? Exportierte PDFs werden nicht gelöscht.
+Carmaintro Premium
+Premium-Käufe sind in dieser Entwicklungsversion nicht eingerichtet. Preis, SKU und Grenzen sind vorläufig. Es erfolgt keine Zahlung.
+Entwicklungsversion · nicht zur Store-Einreichung bereit
+Übersetzungsentwürfe. Sprachliche Prüfung und Gerätetests stehen noch aus.
+Verschlüsselte Dokumente
+Dokument importieren (bis 20 MB)
+Dokument in den verschlüsselten lokalen Speicher importiert.
+Dokumentimport fehlgeschlagen. Prüfen Sie Datei und Größe.
+Kosten werden einmal aus dem Originaleintrag gezählt. Keine automatische Währungsumrechnung.
+Verbrauch zwischen Volltankungen (L/100 km)
+Kein vollständiges Intervall zwischen Volltankungen erfasst.
+Ladekosten je kWh
+Vergleichen Sie Leistungsumfang und Garantie neben dem Preis. Das günstigste Angebot ist nicht automatisch das beste.
+Reparaturangebote
+Kein Wartungsplan eingerichtet
+Erfasste Historie
+Ihr Bericht ist zur Prüfung bereit.
+Zurück
+Weiter
+Seite %1$d von %2$d
+Von (JJJJ-MM-TT, optional)
+Bis (JJJJ-MM-TT, optional)
+Vorhandene Einträge bleiben unabhängig von der künftigen Premium-Verfügbarkeit zugänglich.
+Verschlüsseltes Dokument löschen
+Eintragsbeschreibung diktieren
+Prüfen Sie jede Seite vor dem Teilen. Der Bericht beruht auf Ihren erfassten Daten.
+Zählerstandabdeckung: %1$d / %2$d. Fehlende Daten beweisen keine Wartungslücke.
+Für diesen Eintrag ist eine Zählerstandausnahme dokumentiert. Die Kontinuität wurde nicht geprüft.
+Wartungserinnerungen aktivieren
+Prüfen Sie Ihre erfassten Wartungspläne.
+Prüfung etwa täglich, abhängig von den Energieeinstellungen. Streckenhinweise nutzen gespeicherte Zählerstände. Benachrichtigungen verbergen Fahrzeugdetails.
+Dieser Monat
+Voriger Monat
+Dieses Jahr
+Teileaustausch
+Fahrzeugfoto auswählen
+Ausgewähltes Fahrzeugfoto einschließen
+Vom Halter bereitgestelltes Foto. Datum und Fahrzeugidentität wurden nicht geprüft.
+Ausgewählte Einträge als CSV speichern
+Seite einpassen
+An Breite anpassen
+Seite wird geladen
+Durchgeführte Arbeit / Umfang
+Werkstatt / Anbietername
+Rechnungsreferenz
+Teile und Materialien
+Arbeitskosten
+Teilekosten
+Steuern / Zusatzkosten
+Bei aufgeschlüsselten Kosten ergibt sich die Summe aus diesen Bestandteilen. Eine eingegebene Gesamtsumme muss übereinstimmen.
+Ablauf / Verlängerung (JJJJ-MM-TT)
+Vom Halter erfasstes Prüfergebnis
+Als bestanden erfasst
+Als nicht bestanden erfasst
+Ergebnis nicht erfasst
+Erfasste Hinweise / Mängel
+Reifenposition
+Erfasste Profiltiefe (mm)
+Erfasster Reifendruck (kPa)
+Dies sind Halterbeobachtungen, keine Reifensicherheitsprüfung. Verwenden Sie den vom Hersteller vorgegebenen Druck.
+Garantieumfang / Ausschlüsse / Angebotsbedingungen
+Differenz zwischen höchstem und niedrigstem Angebot
+Leistungsumfang nicht erfasst
+Garantiebedingungen nicht erfasst
+Geschätzte wirtschaftliche Besitzkosten
+Vom Halter geschätzter Wertverlust / Wertzuwachs
+Gesamte Finanzierungszinsen (Besitzzeitraum)
+Getilgter Kreditbetrag (nur Zahlungsfluss)
+Betriebskosten + Zinsen + geschätzter Wertverlust
+Die Bewertung ist Ihre Schätzung. Kaufpreis und Kredittilgung sind zur Vermeidung von Doppelzählungen ausgeschlossen. Erfassen Sie Zinsen nur hier, nicht erneut als Ausgabe. Andere Währungen bleiben getrennt.
+Erledigung erfassen
+Fahrzeugverkauf erfassen
+Fahrzeugart (Auto, Transporter, Motorrad…)
+Kraftstoff / Antriebsart
+Getriebe
+Zulassungsland / Rechtsgebiet
+Ihr geschätzter aktueller Wert
+Alle N Monate wiederholen (optional)
+Alle N Meilen / km wiederholen (Fahrzeugeinheit)
+Speichern erstellt einen Serviceeintrag. Wiederkehrende Pläne werden ab tatsächlichem Datum und Zählerstand fortgeschrieben. Einmalige Pläne werden entfernt; die Historie bleibt erhalten.
+Verkaufsdatum (JJJJ-MM-TT)
+Das Fahrzeug wird archiviert. Einträge und Verkaufsberichte bleiben zugänglich. Archivieren allein bedeutet keinen Verkauf.
+US-Gallonen
+Imperiale Gallonen
+Liter
+Belegreferenzen
+Werkstatt- / Anbieternamen einschließen
+Rechnungsreferenzen einschließen
+Dokument umbenennen
+Dokumentname
+Mit einem Eintrag verknüpfen
+Mit keinem Eintrag verknüpft
+Dokumente suchen
+Portable verschlüsselte Sicherung
+Speichern Sie eine verschlüsselte Kopie Ihrer Einträge und Dokumente (bis 64 MB). Kein Cloud-Upload. Bewahren Sie die Passphrase separat auf; sie kann nicht wiederhergestellt werden.
+Verschlüsselte Sicherung erstellen
+Verschlüsselte Sicherung wiederherstellen
+Passphrase (12–256 Zeichen)
+Verwenden Sie eine starke, einzigartige Passphrase. Sie bleibt nur im Arbeitsspeicher und wird weder gespeichert noch an einen Server gesendet.
+Die Wiederherstellung ersetzt nach Authentifizierung und Prüfung alle lokalen Fahrzeuge, Einträge und Dokumente. Exportierte PDFs bleiben unverändert. Sichern Sie zuvor Ihre aktuellen Daten.
+Sicherungsvorgang abgeschlossen.
+Sicherung konnte nicht gespeichert oder wiederhergestellt werden. Prüfen Sie Passphrase, Datei und freien Speicher. Bei fehlgeschlagener Prüfung bleiben vorhandene Einträge erhalten.
+Dokumentdetails / Eintragsverknüpfung
+Ein verknüpftes Dokument wird nur bei enthaltenem Eintrag und aktiviertem Belegverzeichnis aufgeführt. Dateinamen und Rechnungsreferenzen können private Angaben enthalten.
+Käufe sind in dieser Version nicht eingerichtet. Es kann keine Zahlung erfolgen.
+Amazon-Käufe werden geprüft…
+Kauf konnte nicht bestätigt werden. Premium wurde nicht aktiviert. Prüfen Sie erneut über Käufe wiederherstellen.
+Premium ist im aktuellen Amazon-Katalog nicht verfügbar.
+Amazon-Genehmigung ausstehend. Premium wird erst nach Genehmigung und Prüfung aktiviert.
+Premium-Kauf für das aktuelle Amazon-Konto bestätigt.
+Kein aktiver Premium-Kauf für dieses Amazon-Konto gefunden.
+Einmaliges Premium-Upgrade. Der Amazon-Preis wird vor dem Kauf angezeigt. Kein Abonnement.
+Upgrade — %1$s
+Käufe wiederherstellen
+Die Kaufprüfung sendet nur Amazon-Konto- und Belegkennungen an den Prüfdienst. Fahrzeugdaten bleiben auf diesem Gerät. Für die Zugriffsprüfung ist Internet erforderlich.

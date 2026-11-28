@@ -1,0 +1,224 @@
+Carmaintro
+Overzicht
+Onderhoud
+Uitgaven
+Garage
+Meer
+Voertuighistorie voor verkoop
+UW VOERTUIG. ZIJN VASTGELEGDE VERHAAL.
+Gemaakt
+Voertuigoverzicht
+Bezitsperiode
+Kenteken
+VIN
+Aankoopprijs
+Registraties in het kort
+Bron: door de eigenaar ingevoerde gegevens in Carmaintro. Volledigheid en juistheid zijn niet onafhankelijk gecontroleerd.
+Privénotities, garagecontactgegevens, adressen, verzekeringsgegevens en documentinhoud worden uitgesloten. Controleer titels op persoonsgegevens.
+Dit rapport bevat door de eigenaar ingevoerde of geïmporteerde gegevens. Het is geen onafhankelijk gecontroleerde voertuighistorie, technische keuring of bewijs van verkeersveiligheid.
+Chronologische voertuighistorie
+Geen registraties in deze selectie. Voeg uw voertuiggegevens toe om te beginnen.
+Kilometerteller
+DOOR EIGENAAR VASTGELEGD · NIET ONAFHANKELIJK GECONTROLEERD
+Overzicht onderhoudsplannen
+Interval niet ingesteld
+Vastgelegde gebruikskosten
+Alleen opgenomen uitgaven tellen mee. Offertes, garanties en tellerstanden zijn uitgesloten. Valuta blijven gescheiden.
+Bewijsstukken
+Documentinhoud wordt niet bijgevoegd. Bestandsnamen komen van de eigenaar en bewijzen geen echtheid.
+Onderhoudsbeurt
+Reparatie
+Brandstof
+Elektrisch laden
+Verzekering
+Voertuigbelasting
+Andere uitgave
+Keuring
+Band
+Garantie
+Reparatieofferte
+Elke kilometer beter vastgelegd.
+Bewaar onderhoud, kosten en voertuighistorie samen. Gegevens blijven op dit apparaat. Geen account nodig.
+Voertuig toevoegen
+Voertuig bewerken
+Voertuignaam
+Fabrikant
+Model
+Modeljaar
+Valutacode (GBP, EUR, USD…)
+Aankoopdatum (JJJJ-MM-DD, optioneel)
+Opslaan
+Annuleren
+Verwijderen
+Voertuig archiveren / herstellen
+Gearchiveerd
+Registratie toevoegen
+Registratie bewerken
+Uitgevoerde werkzaamheden / beschrijving
+Datum (JJJJ-MM-DD)
+Bedrag (optioneel)
+Liter / kWh
+Volle tank
+Privénotities (nooit geëxporteerd)
+Reden lagere stand / tellervervanging
+Controleer datum, valuta, bedrag, tellerstand en hoeveelheid. Licht lagere standen toe.
+Laatste vastgelegde tellerstand
+Niet vastgelegd
+De status volgt alleen vastgelegde plannen en bevestigt geen technische staat of verkeersveiligheid.
+Verschuldigd of verlopen
+Gepland
+Vastgelegde gebruikskosten
+Volledige vastgelegde historie
+Schatting op jaarbasis
+Kosten per vastgelegde afstand
+Voeg twee oplopende tellerstanden toe om afstandskosten te berekenen.
+Maak van uw registraties een heldere, professionele historie.
+Verkooprapport voorbereiden
+Kies wat u deelt
+Gevoelige velden staan standaard uit. Titels en beschrijvingen worden letterlijk gedeeld: controleer persoonsgegevens. Export maakt een onversleutelde PDF buiten de beveiligde kluis.
+Bedragen en gebruikskosten opnemen
+Kenteken opnemen
+VIN opnemen
+Aankoopprijs opnemen
+Documentindex met bestandsnamen opnemen
+Onderhoudsplannen opnemen
+Voorbeeld maken
+Rapportvoorbeeld
+PDF opslaan
+PDF delen
+Sluiten
+Rapport maken of opslaan mislukt. Uw registraties zijn ongewijzigd.
+Opgeslagen
+Plan toevoegen
+Onderhoudstaak
+Vervaldatum (JJJJ-MM-DD, optioneel)
+Tellerstand bij vervallen (optioneel)
+Intervalbron (handleiding / monteur / eigen plan)
+Voer uw eigen interval in. Carmaintro verzint geen fabrieksadviezen.
+Spraakinvoer is niet beschikbaar op dit apparaat. Gebruik het formulier.
+De spraakdienst kan audio online verwerken. Dicteren vult alleen de beschrijving; controleer die voor het opslaan.
+Voorkeuren en privacy
+App-taal
+Apparaattaal
+Donkere weergave
+Rapportsamenvatting voorlezen
+Voorlezen is op dit apparaat niet beschikbaar voor deze taal.
+Gegevens blijven op dit apparaat. Geen reclame, analyses of cloudupload. Android-back-up staat uit. Opgeslagen of gedeelde PDFs verlaten de app-opslag.
+Alle lokale gegevens verwijderen
+Dit onderdeel definitief verwijderen?
+Alle voertuigen, registraties en versleutelde documenten verwijderen? Geëxporteerde PDFs blijven bestaan.
+Carmaintro Premium
+Premium-aankopen zijn niet ingesteld in deze ontwikkelversie. Prijs, SKU en limieten zijn voorlopig. Er wordt niets afgeschreven.
+Ontwikkelversie · niet klaar voor indiening
+Conceptvertalingen. Taalcontrole en apparaattests zijn nog nodig.
+Versleutelde documenten
+Document importeren (maximaal 20 MB)
+Document in versleutelde lokale opslag geïmporteerd.
+Importeren mislukt. Controleer bestand en grootte.
+Elke kostenpost telt één keer vanuit de oorspronkelijke registratie. Geen automatische valutaomrekening.
+Verbruik tussen volle tanks (L/100 km)
+Geen volledig interval tussen volle tanks vastgelegd.
+Laadkosten per kWh
+Vergelijk ook werkzaamheden en garantie. De goedkoopste offerte is niet vanzelf de beste.
+Reparatieoffertes
+Geen plan ingesteld
+Vastgelegde historie
+Uw rapport is klaar om te controleren.
+Vorige
+Volgende
+Pagina %1$d van %2$d
+Vanaf (JJJJ-MM-DD, optioneel)
+Tot (JJJJ-MM-DD, optioneel)
+Bestaande registraties blijven toegankelijk ongeacht toekomstige beschikbaarheid van Premium.
+Versleuteld document verwijderen
+Beschrijving dicteren
+Controleer elke pagina voor het delen. Het rapport berust op uw vastgelegde gegevens.
+Tellerstanddekking: %1$d / %2$d. Ontbrekende gegevens bewijzen geen onderhoudsgat.
+Deze registratie heeft een gedocumenteerde telleruitzondering. Continuïteit is niet gecontroleerd.
+Onderhoudsherinneringen inschakelen
+Controleer uw vastgelegde onderhoudsplannen.
+Controle ongeveer dagelijks, afhankelijk van energie-instellingen. Afstandsherinneringen gebruiken opgeslagen standen. Meldingen verbergen voertuigdetails.
+Deze maand
+Vorige maand
+Dit jaar
+Onderdelen vervangen
+Voertuigfoto kiezen
+Geselecteerde voertuigfoto opnemen
+Foto van de eigenaar. Datum en voertuigidentiteit zijn niet gecontroleerd.
+Geselecteerde registraties als CSV opslaan
+Pagina passend maken
+Aan breedte aanpassen
+Pagina laden
+Uitgevoerde werkzaamheden / omvang
+Naam garage / dienstverlener
+Factuurreferentie
+Onderdelen en materialen
+Arbeidskosten
+Onderdelenkosten
+Belastingen / toeslagen
+Bij uitgesplitste kosten wordt het totaal uit deze onderdelen berekend. Een ingevoerd totaal moet overeenkomen.
+Vervaldatum / verlenging (JJJJ-MM-DD)
+Door eigenaar vastgelegde keuringsuitslag
+Als goedgekeurd vastgelegd
+Als afgekeurd vastgelegd
+Uitslag niet vastgelegd
+Vastgelegde aandachtspunten / gebreken
+Bandpositie
+Vastgelegde profieldiepte (mm)
+Vastgelegde bandenspanning (kPa)
+Dit zijn waarnemingen van de eigenaar, geen veiligheidsbeoordeling. Gebruik de voorgeschreven bandenspanning.
+Garantiedekking / uitsluitingen / offertevoorwaarden
+Verschil hoogste en laagste offerte
+Werkzaamheden niet vastgelegd
+Garantievoorwaarden niet vastgelegd
+Geschatte economische eigendomskosten
+Door eigenaar geschatte waardedaling / waardestijging
+Totale financieringsrente (bezitsperiode)
+Afgeloste hoofdsom (alleen kasstroom)
+Gebruikskosten + rente + geschatte waardedaling
+De waardering is uw schatting. Aankoopprijs en aflossing zijn uitgesloten om dubbeltelling te voorkomen. Boek rente alleen hier, niet opnieuw als uitgave. Valuta blijven gescheiden.
+Uitvoering vastleggen
+Voertuigverkoop vastleggen
+Voertuigcategorie (auto, bestelbus, motor…)
+Brandstof / aandrijving
+Transmissie
+Registratieland / rechtsgebied
+Uw geschatte huidige waarde
+Elke N maanden herhalen (optioneel)
+Elke N mijl / km herhalen (voertuigeenheid)
+Opslaan maakt een onderhoudsregistratie. Herhaling begint bij werkelijke datum en tellerstand. Eenmalige plannen worden verwijderd; de historie blijft.
+Verkoopdatum (JJJJ-MM-DD)
+Het voertuig wordt gearchiveerd. Registraties en verkooprapporten blijven beschikbaar. Archiveren alleen betekent geen verkoop.
+Amerikaanse gallons
+Imperiale gallons
+Liter
+Verwijzingen naar bewijsstukken
+Garage- / dienstverlenersnamen opnemen
+Factuurreferenties opnemen
+Document hernoemen
+Documentnaam
+Aan registratie koppelen
+Niet aan registratie gekoppeld
+Documenten zoeken
+Draagbare versleutelde back-up
+Sla een versleutelde kopie van gegevens en documenten op (maximaal 64 MB). Geen cloudupload. Bewaar de wachtzin apart; herstel ervan is onmogelijk.
+Versleutelde back-up maken
+Versleutelde back-up herstellen
+Wachtzin (12–256 tekens)
+Gebruik een sterke, unieke wachtzin. Deze blijft alleen in het geheugen en wordt nooit opgeslagen of verzonden.
+Herstellen vervangt na authenticatie en controle alle lokale voertuigen, registraties en documenten. Geëxporteerde PDFs blijven bestaan. Maak eerst een back-up van huidige gegevens.
+Back-upbewerking voltooid.
+Back-up opslaan of herstellen mislukt. Controleer wachtzin, bestand en vrije ruimte. Bij mislukte controle blijven bestaande registraties behouden.
+Documentdetails / registratiekoppeling
+Gekoppelde documenten verschijnen alleen bij opgenomen registraties en ingeschakelde index. Bestandsnamen en factuurreferenties kunnen privégegevens bevatten.
+Aankopen zijn niet ingesteld. Er kan niets worden afgeschreven.
+Amazon-aankopen controleren…
+Aankoop niet bevestigd. Premium is niet geactiveerd. Probeer Aankopen herstellen opnieuw.
+Premium is niet beschikbaar in de huidige Amazon-catalogus.
+Wacht op Amazon-goedkeuring. Premium wordt pas actief na goedkeuring en controle.
+Premium-aankoop voor het huidige Amazon-account gecontroleerd.
+Geen actieve Premium-aankoop voor dit Amazon-account gevonden.
+Eenmalige Premium-upgrade. Amazon toont de prijs vóór aankoop. Geen abonnement.
+Upgraden — %1$s
+Aankopen herstellen
+Controle verstuurt alleen Amazon-account- en aankoopbewijscodes naar de controledienst. Voertuiggegevens blijven op het apparaat. Internet is nodig om toegang te controleren.

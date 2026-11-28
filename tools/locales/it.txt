@@ -1,0 +1,224 @@
+Carmaintro
+Panoramica
+Manutenzione
+Spese
+Garage
+Altro
+Rapporto dello storico del veicolo per la vendita
+IL TUO VEICOLO. LA SUA STORIA REGISTRATA.
+Generato
+Panoramica del veicolo
+Periodo di proprietà
+Targa
+VIN
+Prezzo di acquisto
+Registrazioni in breve
+Fonte: dati inseriti dal proprietario in Carmaintro. Completezza e accuratezza non sono state verificate da soggetti indipendenti.
+Sono esclusi note private, contatti dell’officina, indirizzi, dati assicurativi e contenuti dei documenti. Controlla i titoli prima di condividerli.
+Questo rapporto contiene dati inseriti o importati dal proprietario. Non è uno storico verificato in modo indipendente, un’ispezione meccanica o un certificato di idoneità alla circolazione.
+Storico cronologico del veicolo
+Nessuna registrazione in questa selezione. Aggiungi i dati del tuo veicolo per iniziare.
+Contachilometri
+REGISTRATO DAL PROPRIETARIO · NON VERIFICATO IN MODO INDIPENDENTE
+Riepilogo dei piani di manutenzione
+Intervallo non configurato
+Costi di utilizzo registrati
+Si sommano solo le spese incluse. Preventivi, garanzie e letture del contachilometri sono esclusi. Le valute restano separate.
+Documenti giustificativi
+I contenuti dei documenti non sono allegati. I nomi dei file sono forniti dal proprietario e non ne provano l’autenticità.
+Tagliando
+Riparazione
+Carburante
+Ricarica elettrica
+Assicurazione
+Tassa automobilistica
+Altra spesa
+Ispezione
+Pneumatico
+Garanzia
+Preventivo di riparazione
+Ogni chilometro, meglio documentato.
+Manutenzione, costi e storia del veicolo insieme. I dati restano su questo dispositivo. Nessun account richiesto.
+Aggiungi veicolo
+Modifica veicolo
+Nome del veicolo
+Costruttore
+Modello
+Anno del modello
+Codice valuta (GBP, EUR, USD…)
+Data di acquisto (AAAA-MM-GG, facoltativa)
+Salva
+Annulla
+Elimina
+Archivia veicolo / ripristina
+Archiviato
+Aggiungi registrazione
+Modifica registrazione
+Lavoro eseguito / descrizione
+Data (AAAA-MM-GG)
+Importo (facoltativo)
+Litri / kWh
+Serbatoio pieno
+Note private (mai esportate)
+Motivo della lettura inferiore / sostituzione del contachilometri
+Controlla data, valuta, importo, contachilometri e quantità. Spiega eventuali letture inferiori.
+Ultimo chilometraggio registrato
+Non registrato
+Lo stato riflette solo i piani registrati. Non certifica le condizioni meccaniche o l’idoneità alla circolazione.
+In scadenza o scaduto
+Programmato
+Costi di utilizzo registrati
+Tutto lo storico registrato
+Stima annualizzata
+Costo per distanza registrata
+Aggiungi due letture crescenti del contachilometri per calcolare il costo per distanza.
+Trasforma le tue registrazioni in uno storico chiaro e professionale.
+Prepara rapporto di vendita
+Scegli cosa condividere
+I campi sensibili sono disattivati per impostazione predefinita. Titoli e descrizioni vengono condivisi integralmente: controlla i dati personali. L’esportazione crea un PDF non cifrato fuori dall’archivio protetto.
+Includi importi e costi di utilizzo
+Includi targa
+Includi VIN
+Includi prezzo di acquisto
+Includi indice dei documenti (nomi dei file)
+Includi piani di manutenzione
+Genera anteprima
+Anteprima del rapporto
+Salva PDF
+Condividi PDF
+Chiudi
+Impossibile generare o salvare il rapporto. Le registrazioni non sono state modificate.
+Salvato
+Aggiungi piano
+Attività di manutenzione
+Scadenza (AAAA-MM-GG, facoltativa)
+Contachilometri alla scadenza (facoltativo)
+Fonte dell’intervallo (manuale / meccanico / piano personale)
+Inserisci il tuo intervallo. Carmaintro non inventa raccomandazioni del costruttore.
+L’inserimento vocale non è disponibile su questo dispositivo. Usa il modulo.
+Il servizio vocale del dispositivo potrebbe elaborare l’audio online. La dettatura compila solo la descrizione: controllala prima di salvare.
+Preferenze e privacy
+Lingua dell’app
+Lingua del dispositivo
+Aspetto scuro
+Leggi ad alta voce il riepilogo del rapporto
+La lettura vocale non è disponibile per questa lingua su questo dispositivo.
+I dati restano sul dispositivo. Nessuna pubblicità, analisi o caricamento nel cloud. Il backup Android è disattivato. I PDF salvati o condivisi escono dall’archivio dell’app.
+Elimina tutti i dati locali
+Eliminare definitivamente questo elemento?
+Eliminare tutti i veicoli, le registrazioni e i documenti cifrati da questo dispositivo? I PDF esportati non saranno eliminati.
+Carmaintro Premium
+Gli acquisti Premium non sono configurati in questa versione di sviluppo. Prezzo, SKU e limiti sono provvisori. Nessun addebito.
+Versione di sviluppo · non pronta per l’invio agli store
+Traduzioni in bozza. Revisione linguistica e test sui dispositivi ancora da eseguire.
+Documenti cifrati
+Importa documento (fino a 20 MB)
+Documento importato nell’archivio locale cifrato.
+Importazione non riuscita. Controlla il file e le sue dimensioni.
+Ogni costo viene conteggiato una sola volta dalla registrazione originale. Nessuna conversione automatica delle valute.
+Consumo tra pieni (L/100 km)
+Nessun intervallo completo tra pieni registrato.
+Costo di ricarica per kWh
+Confronta anche lavori previsti e garanzia. Il preventivo meno caro non è automaticamente il migliore.
+Preventivi di riparazione
+Nessun piano configurato
+Storico registrato
+Il rapporto è pronto per la revisione.
+Precedente
+Successivo
+Pagina %1$d di %2$d
+Da (AAAA-MM-GG, facoltativo)
+A (AAAA-MM-GG, facoltativo)
+Le registrazioni esistenti resteranno accessibili indipendentemente dalla futura disponibilità di Premium.
+Elimina documento cifrato
+Detta la descrizione di una registrazione
+Controlla ogni pagina prima di condividerla. Il rapporto si basa sui tuoi dati registrati.
+Copertura del contachilometri: %1$d / %2$d. Dati mancanti non provano una mancata manutenzione.
+Questa registrazione ha un’eccezione documentata del contachilometri. La continuità non è stata verificata.
+Attiva promemoria di manutenzione
+Controlla i tuoi piani di manutenzione registrati.
+Controllo circa giornaliero, secondo le impostazioni energetiche. I promemoria chilometrici usano letture salvate. Le notifiche nascondono i dati del veicolo.
+Questo mese
+Mese precedente
+Quest’anno
+Sostituzione ricambi
+Scegli foto del veicolo
+Includi foto selezionata del veicolo
+Foto fornita dal proprietario. Data e identità del veicolo non verificate.
+Salva registrazioni selezionate in CSV
+Adatta pagina
+Adatta alla larghezza
+Caricamento pagina
+Lavoro eseguito / ambito
+Nome dell’officina / fornitore
+Riferimento fattura
+Ricambi e materiali
+Costo manodopera
+Costo ricambi
+Imposte / costi aggiuntivi
+Se i costi sono dettagliati, il totale è calcolato da queste voci. Il totale inserito deve coincidere.
+Scadenza / rinnovo (AAAA-MM-GG)
+Esito dell’ispezione registrato dal proprietario
+Esito positivo registrato
+Esito negativo registrato
+Esito non registrato
+Avvertenze / difetti registrati
+Posizione pneumatico
+Profondità battistrada registrata (mm)
+Pressione pneumatico registrata (kPa)
+Sono osservazioni del proprietario, non una valutazione della sicurezza. Usa la pressione specificata dal costruttore.
+Copertura / esclusioni della garanzia / condizioni del preventivo
+Differenza tra preventivo più alto e più basso
+Ambito del lavoro non registrato
+Condizioni della garanzia non registrate
+Costo economico di proprietà stimato
+Svalutazione / rivalutazione stimata dal proprietario
+Interessi totali del finanziamento (periodo di proprietà)
+Capitale rimborsato (solo flusso di cassa)
+Costi di utilizzo + interessi + svalutazione stimata
+La valutazione è una tua stima. Il costo economico esclude prezzo di acquisto e capitale finanziato per evitare duplicazioni. Registra gli interessi solo qui, non di nuovo come spesa. Le altre valute restano separate.
+Registra completamento
+Registra vendita del veicolo
+Categoria (auto, furgone, moto…)
+Carburante / tipo di propulsione
+Trasmissione
+Paese / giurisdizione di immatricolazione
+Il tuo valore attuale stimato
+Ripeti ogni N mesi (facoltativo)
+Ripeti ogni N miglia / km (unità del veicolo)
+Il salvataggio crea una registrazione di manutenzione. Un piano ricorrente avanza dalla data e dal contachilometri effettivi. Un piano singolo viene rimosso; lo storico rimane.
+Data di vendita (AAAA-MM-GG)
+Il veicolo sarà archiviato. Registrazioni e rapporti di vendita restano accessibili. La sola archiviazione non implica una vendita.
+Galloni statunitensi
+Galloni imperiali
+Litri
+Riferimenti ai documenti giustificativi
+Includi nomi di officine / fornitori
+Includi riferimenti fattura
+Rinomina documento
+Nome del documento
+Collega a una registrazione
+Non collegato a una registrazione
+Cerca documenti
+Backup cifrato portatile
+Salva una copia cifrata di registrazioni e documenti (fino a 64 MB). Nessun caricamento nel cloud. Conserva la frase di accesso separatamente; non è recuperabile.
+Crea backup cifrato
+Ripristina backup cifrato
+Frase di accesso (12–256 caratteri)
+Usa una frase di accesso forte e unica. Resta solo in memoria e non viene salvata né inviata a un server.
+Il ripristino sostituisce tutti i veicoli, le registrazioni e i documenti locali dopo autenticazione e verifica. I PDF esportati non cambiano. Esegui prima il backup dei dati attuali.
+Operazione di backup completata.
+Impossibile salvare o ripristinare il backup. Controlla frase di accesso, file e spazio libero. I dati esistenti sono preservati se la verifica fallisce.
+Dettagli documento / collegamento alla registrazione
+Un documento collegato compare solo se la relativa registrazione è inclusa e l’indice è attivo. Nomi dei file e riferimenti fattura possono contenere dati privati.
+Gli acquisti non sono configurati per questa versione. Nessun pagamento possibile.
+Verifica degli acquisti Amazon…
+Acquisto non confermato. Premium non è stato attivato. Riprova con Ripristina acquisti.
+Premium non è disponibile nel catalogo Amazon attuale.
+In attesa dell’approvazione Amazon. Premium si attiverà solo dopo approvazione e verifica.
+Acquisto Premium verificato per l’account Amazon attuale.
+Nessun acquisto Premium attivo trovato per questo account Amazon.
+Aggiornamento Premium con acquisto unico. Il prezzo Amazon è mostrato prima dell’acquisto. Nessun abbonamento.
+Passa a Premium — %1$s
+Ripristina acquisti
+La verifica invia solo gli identificativi di account e ricevuta Amazon al servizio di verifica. I dati del veicolo restano sul dispositivo. Per verificare l’accesso serve Internet.

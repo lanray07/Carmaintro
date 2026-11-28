@@ -226,7 +226,7 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
                                         var languageMenu by remember {mutableStateOf(false)}
                                         OutlinedButton(onClick={languageMenu=true}) {Text(AppLocales.choices.firstOrNull {it.first==prefs.getString("language","") }?.second ?: s(R.string.system_language))}
                                         DropdownMenu(expanded=languageMenu,onDismissRequest={languageMenu=false}) {
-                                            (listOf("" to s(R.string.system_language))+AppLocales.choices).forEach { (code,label) ->
+                                            (listOf("" to s(R.string.system_language))+AppLocales.availableChoices).forEach { (code,label) ->
                                                 DropdownMenuItem(text={Text(label)},onClick={languageMenu=false;prefs.edit().putString("language",code).apply(); (context as? MainActivity)?.recreate()})
                                             }
                                         }

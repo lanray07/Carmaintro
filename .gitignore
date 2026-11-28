@@ -1,4 +1,6 @@
 .gradle/
+.kotlin/
+*.salive
 **/build/
 local.properties
 *.jks

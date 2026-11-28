@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="one">%1$d registo guardado</item><item quantity="other">%1$d registos guardados</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="one">%1$d comprovativo guardado localmente</item><item quantity="other">%1$d comprovativos guardados localmente</item></plurals>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="one">%1$d voce registrata</item><item quantity="other">%1$d voci registrate</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="one">%1$d documento giustificativo salvato localmente</item><item quantity="other">%1$d documenti giustificativi salvati localmente</item></plurals>
+</resources>

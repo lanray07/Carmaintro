@@ -111,7 +111,7 @@
     <string name="premium">Carmaintro Premium</string>
     <string name="premium_pending">Premium purchasing is not configured in this development build. Price, SKU and limits are provisional. No payment is taken.</string>
     <string name="development">Development build · not ready for store submission</string>
-    <string name="localisation_note">Additional locales are in preparation. English and French resources are available; translation and device review remain required.</string>
+    <string name="localisation_note">Translations are drafts. Language review and device tests remain required. Additional languages are in preparation.</string>
     <string name="attachments">Encrypted documents</string>
     <string name="import_document">Import document (up to 20 MB)</string>
     <string name="imported">Document imported into encrypted local storage.</string>

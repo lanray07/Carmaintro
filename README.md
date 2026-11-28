@@ -35,7 +35,7 @@ The report is an owner's record summary, not an independent history check, mecha
 
 ## Localization and voice
 
-English, French and a Codex-authored Spanish draft are currently included. Worldwide translation drafts are in progress; unimplemented resources fall back to English. Run the coverage tool for exact counts. Language selection includes the planned regional and script variants; a selector entry alone does not mean that translation is complete. All translations require review; coverage alone is not a quality claim. Dates accept ISO input; output dates and currency use the active locale. Decimal input accepts local decimal separators; ambiguous grouping is rejected.
+English and French resources plus Codex-authored Spanish, German, Italian, Brazilian/European Portuguese, Dutch and Swedish drafts are included. Worldwide translation drafts remain in progress; missing languages fall back to English. Language selection exposes packaged catalogs only. Run the coverage tool for regional inheritance, exact counts and plural/placeholder checks. All translations require review; coverage alone is not a quality claim. Dates accept ISO input; output dates and currency use the active locale. Decimal input accepts local decimal separators; ambiguous grouping is rejected.
 
 Speech dictation uses an available device recognition activity, fills the description and requires explicit saving. A speech provider may process audio online; the UI explains this before launch. Touch entry remains available. Report readiness feedback uses installed TextToSpeech voices. Availability depends on the device and language. These are limited voice features, not the full planned command assistant.
 
@@ -45,7 +45,7 @@ Premium pricing, SKU and limits are provisional. The Amazon SDK client and recei
 
 ## Current development work
 
-Structured work details, itemised costs, evidence links, recurring schedule completion, sale archiving, ownership estimates and encrypted portable backup have been added. Database version 2 includes a non-destructive migration. Migration and backup device tests are included and must pass before this milestone is considered verified. Prior delivery reports describe the earlier English/French milestone; they are not proof of the newer source changes. The current application is not production-ready.
+Structured work details, itemised costs, evidence links, recurring schedule completion, sale archiving, ownership estimates and encrypted portable backup have been added. Database version 2 includes a non-destructive migration. Migration and backup tests passed on the connected Fire tablet. See [current validation](docs/MILESTONE_2_VALIDATION.md). Prior delivery reports describe the earlier English/French milestone; they are not proof of all newer source changes. The current application is not production-ready.
 
 Run server checks with `node --test server/amazon-verification.test.mjs` (19 checks passed locally). Android validation uses `./gradlew :app:assembleDebug :app:testDebugUnitTest :app:connectedDebugAndroidTest :app:lintDebug`; connected tests require a compatible device. Build artifacts and local environment files are excluded from Git.
 

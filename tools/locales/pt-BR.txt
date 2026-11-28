@@ -1,0 +1,224 @@
+Carmaintro
+Visão geral
+Manutenção
+Despesas
+Garagem
+Mais
+Relatório do histórico do veículo para revenda
+SEU VEÍCULO. SUA HISTÓRIA REGISTRADA.
+Gerado
+Visão geral do veículo
+Período de propriedade
+Placa
+VIN
+Preço de compra
+Registros em resumo
+Fonte: dados inseridos pelo proprietário no Carmaintro. A integridade e a precisão não foram verificadas de forma independente.
+Notas privadas, contatos da oficina, endereços, dados de seguro e conteúdo dos documentos são excluídos. Revise os títulos antes de compartilhar.
+Este relatório contém dados inseridos ou importados pelo proprietário. Não é um histórico verificado de forma independente, uma inspeção mecânica nem um certificado de aptidão para circulação.
+Histórico cronológico do veículo
+Nenhum registro nesta seleção. Adicione os dados do seu veículo para começar.
+Hodômetro
+REGISTRADO PELO PROPRIETÁRIO · SEM VERIFICAÇÃO INDEPENDENTE
+Resumo dos planos de manutenção
+Intervalo não configurado
+Custos de uso registrados
+Somente as despesas incluídas são somadas. Orçamentos, garantias e leituras do hodômetro são excluídos. As moedas permanecem separadas.
+Documentos comprobatórios
+O conteúdo dos documentos não é anexado. Os nomes dos arquivos são fornecidos pelo proprietário e não comprovam autenticidade.
+Revisão
+Reparo
+Combustível
+Recarga elétrica
+Seguro
+Imposto do veículo
+Outra despesa
+Inspeção
+Pneu
+Garantia
+Orçamento de reparo
+Cada quilômetro, melhor registrado.
+Reúna manutenção, custos e histórico do veículo. Os dados ficam neste dispositivo. Não precisa de conta.
+Adicionar veículo
+Editar veículo
+Apelido do veículo
+Fabricante
+Modelo
+Ano do modelo
+Código da moeda (GBP, EUR, USD…)
+Data da compra (AAAA-MM-DD, opcional)
+Salvar
+Cancelar
+Excluir
+Arquivar veículo / restaurar
+Arquivado
+Adicionar registro
+Editar registro
+Serviço realizado / descrição
+Data (AAAA-MM-DD)
+Valor (opcional)
+Litros / kWh
+Tanque cheio
+Notas privadas (nunca exportadas)
+Motivo de leitura inferior / troca do hodômetro
+Confira data, moeda, valor, hodômetro e quantidade. Explique leituras inferiores.
+Última quilometragem registrada
+Não registrado
+O status reflete apenas os planos registrados. Não certifica as condições mecânicas nem a aptidão para circulação.
+Vencendo ou vencido
+Agendado
+Custos de uso registrados
+Todo o histórico registrado
+Estimativa anualizada
+Custo por distância registrada
+Adicione duas leituras crescentes do hodômetro para calcular o custo por distância.
+Transforme seus registros em um histórico claro e profissional.
+Preparar relatório de revenda
+Escolha o que compartilhar
+Os campos sensíveis ficam desativados por padrão. Títulos e descrições são compartilhados sem alterações: revise os dados pessoais. A exportação cria um PDF sem criptografia fora do cofre protegido.
+Incluir valores e custos de uso
+Incluir placa
+Incluir VIN
+Incluir preço de compra
+Incluir índice de documentos (nomes dos arquivos)
+Incluir planos de manutenção
+Gerar prévia
+Prévia do relatório
+Salvar PDF
+Compartilhar PDF
+Fechar
+Não foi possível gerar ou salvar o relatório. Seus registros não foram alterados.
+Salvo
+Adicionar plano
+Tarefa de manutenção
+Vencimento (AAAA-MM-DD, opcional)
+Hodômetro previsto (opcional)
+Fonte do intervalo (manual / mecânico / plano próprio)
+Informe seu próprio intervalo. O Carmaintro não inventa recomendações do fabricante.
+A entrada por voz não está disponível neste dispositivo. Use o formulário.
+O serviço de voz do dispositivo pode processar áudio online. O ditado preenche apenas a descrição; revise antes de salvar.
+Preferências e privacidade
+Idioma do aplicativo
+Idioma do dispositivo
+Aparência escura
+Ler resumo do relatório em voz alta
+A leitura em voz alta não está disponível para este idioma neste dispositivo.
+Seus dados ficam neste dispositivo. Sem anúncios, análise de uso ou envio para a nuvem. O backup do Android está desativado. PDFs salvos ou compartilhados saem do armazenamento do aplicativo.
+Excluir todos os dados locais
+Excluir este item permanentemente?
+Excluir todos os veículos, registros e documentos criptografados deste dispositivo? Os PDFs exportados não serão excluídos.
+Carmaintro Premium
+As compras Premium não estão configuradas nesta versão de desenvolvimento. Preço, SKU e limites são provisórios. Nenhuma cobrança é feita.
+Versão de desenvolvimento · não pronta para envio às lojas
+Traduções em rascunho. Revisão linguística e testes em dispositivos ainda pendentes.
+Documentos criptografados
+Importar documento (até 20 MB)
+Documento importado para o armazenamento local criptografado.
+Falha ao importar documento. Confira o arquivo e seu tamanho.
+Cada custo é contado uma vez a partir do registro original. Sem conversão automática de moedas.
+Consumo entre tanques cheios (L/100 km)
+Nenhum intervalo completo entre tanques cheios registrado.
+Custo de recarga por kWh
+Compare também o escopo e a garantia. O orçamento mais barato não é automaticamente o melhor.
+Orçamentos de reparo
+Nenhum plano configurado
+Histórico registrado
+Seu relatório está pronto para revisão.
+Anterior
+Próximo
+Página %1$d de %2$d
+De (AAAA-MM-DD, opcional)
+Até (AAAA-MM-DD, opcional)
+Os registros existentes continuarão acessíveis independentemente da disponibilidade futura do Premium.
+Excluir documento criptografado
+Ditar descrição de um registro
+Revise todas as páginas antes de compartilhar. O relatório se baseia nos seus dados registrados.
+Cobertura do hodômetro: %1$d / %2$d. Dados ausentes não comprovam falta de manutenção.
+Há uma exceção documentada do hodômetro associada a este registro. A continuidade não foi verificada.
+Ativar lembretes de manutenção
+Revise seus planos de manutenção registrados.
+Verificação aproximadamente diária, conforme as configurações de energia. Lembretes de quilometragem usam leituras salvas. Notificações ocultam dados do veículo.
+Este mês
+Mês anterior
+Este ano
+Troca de peças
+Escolher foto do veículo
+Incluir foto selecionada do veículo
+Foto fornecida pelo proprietário. A data e a identidade do veículo não foram verificadas.
+Salvar registros selecionados como CSV
+Ajustar página
+Ajustar à largura
+Carregando página
+Serviço realizado / escopo
+Nome da oficina / prestador
+Referência da nota fiscal
+Peças e materiais
+Custo de mão de obra
+Custo de peças
+Impostos / cobranças adicionais
+Quando os custos são detalhados, o total é calculado a partir desses componentes. O total informado deve corresponder.
+Vencimento / renovação (AAAA-MM-DD)
+Resultado de inspeção registrado pelo proprietário
+Aprovação registrada
+Reprovação registrada
+Resultado não registrado
+Observações / defeitos registrados
+Posição do pneu
+Profundidade registrada dos sulcos (mm)
+Pressão registrada do pneu (kPa)
+São observações do proprietário, não uma avaliação de segurança. Use a pressão especificada pelo fabricante.
+Cobertura / exclusões da garantia / condições do orçamento
+Diferença entre o maior e o menor orçamento
+Escopo do serviço não registrado
+Condições da garantia não registradas
+Custo econômico estimado de propriedade
+Depreciação / valorização estimada pelo proprietário
+Juros totais do financiamento (período de propriedade)
+Principal do financiamento quitado (somente fluxo de caixa)
+Custos de uso + juros + depreciação estimada
+A avaliação é sua estimativa. O custo econômico exclui preço de compra e principal do financiamento para evitar duplicidade. Registre juros apenas aqui, sem repetir como despesa. Outras moedas ficam separadas.
+Registrar conclusão
+Registrar venda do veículo
+Categoria (carro, van, moto…)
+Combustível / tipo de propulsão
+Transmissão
+País / jurisdição de registro
+Sua estimativa do valor atual
+Repetir a cada N meses (opcional)
+Repetir a cada N milhas / km (unidade do veículo)
+Salvar cria um registro de revisão. Planos recorrentes avançam a partir da data e do hodômetro reais. Planos únicos são removidos; o histórico permanece.
+Data da venda (AAAA-MM-DD)
+O veículo será arquivado. Seus registros e relatórios de revenda continuarão acessíveis. Arquivar por si só não indica venda.
+Galões americanos
+Galões imperiais
+Litros
+Referências dos documentos comprobatórios
+Incluir nomes de oficinas / prestadores
+Incluir referências de notas fiscais
+Renomear documento
+Nome do documento
+Vincular a um registro
+Sem vínculo com um registro
+Buscar documentos
+Backup criptografado portátil
+Salve uma cópia criptografada dos registros e documentos (até 64 MB). Sem envio para a nuvem. Guarde a frase-senha separadamente; ela não pode ser recuperada.
+Criar backup criptografado
+Restaurar backup criptografado
+Frase-senha (12–256 caracteres)
+Use uma frase-senha forte e única. Ela fica apenas na memória e nunca é armazenada nem enviada a um servidor.
+A restauração substitui todos os veículos, registros e documentos locais após autenticação e validação. PDFs exportados não são afetados. Faça antes um backup dos dados atuais.
+Operação de backup concluída.
+Não foi possível salvar ou restaurar o backup. Confira frase-senha, arquivo e espaço disponível. Os registros existentes foram preservados se a validação falhou.
+Detalhes do documento / vínculo com registro
+Um documento vinculado só é listado quando seu registro é incluído e o índice está ativado. Nomes de arquivos e referências de notas fiscais podem conter dados privados.
+As compras não estão configuradas nesta versão. Nenhum pagamento pode ser feito.
+Verificando compras da Amazon…
+Não foi possível confirmar a compra. O Premium não foi ativado. Tente Restaurar compras novamente.
+O Premium não está disponível no catálogo atual da Amazon.
+Aguardando aprovação da Amazon. O Premium será liberado apenas após aprovação e verificação.
+Compra Premium verificada para a conta Amazon atual.
+Nenhuma compra Premium ativa encontrada para esta conta Amazon.
+Upgrade Premium com pagamento único. O preço da Amazon aparece antes da compra. Sem assinatura.
+Fazer upgrade — %1$s
+Restaurar compras
+A verificação envia apenas identificadores da conta e do recibo Amazon ao serviço de verificação. Os dados do veículo ficam no dispositivo. É necessário ter internet para verificar o acesso.

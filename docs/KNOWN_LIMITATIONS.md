@@ -1,49 +1,33 @@
 # Known limitations and remaining implementation
 
-This is a report-first development milestone. The complete master brief has **not** been implemented. Build success and the test evidence do not imply production or submission readiness.
+The complete master brief has **not** been implemented. Test results do not establish production or store readiness. See `MILESTONE_2_VALIDATION.md` for current evidence; older delivery reports concern the earlier milestone.
 
-## Records and specialist workflows
+## Implemented development workflows
 
-Vehicle profiles, dated categorized records, amounts, quantities, mileage, notes, explicit schedules and encrypted attachments persist locally. Specialist categories use a shared record form. They do not yet implement every service/repair/inspection/insurance/warranty/tyre/garage field in the master brief. In particular, relational parts and labour breakdowns, structured garage details, invoice associations, inspection outcomes/advisories, warranty coverage and expiry, tyre positions/pressures and insurance renewal workflows remain to be built.
+Vehicle profiles, records, itemised labour/parts/tax costs, public work descriptions, garage/invoice fields, inspection outcomes/advisories, warranty terms/expiry, tyre measurements, renewal schedules, quote scope comparison and evidence links persist locally. Sale-date entry archives the vehicle and preserves its history. Profile fields include vehicle/powertrain/transmission/jurisdiction and owner-entered finance/valuation estimates. Fields remain owner-supplied and unverified. Not every specialist field from the brief is implemented.
 
-Archiving preserves records and does not infer a sale date. The data model can retain an ownership end date, but a dedicated sale-date entry flow remains to be implemented. Manufacturer, model and vehicle identity are owner-entered and unverified. Vehicle classes, fuel types and transmission metadata need richer profile fields.
+Recurring schedules advance from actual completion date and mileage, creating a service record; one-time schedules are removed while the record remains. Effective-dated recurrence policies, due-soon windows and all background notification permission/delivery scenarios remain incomplete. Background checking is approximately daily and subject to device restrictions.
 
-Schedules use explicit due dates and odometer thresholds. Recurrence, effective-dated rules, completion links, due-soon windows and interval-based scheduling remain incomplete. Background reminders are approximately daily and subject to device power restrictions. Actual background notification delivery and notification-denial behavior still need device tests.
+Recorded costs, currency separation, time filters, per-distance costs, full-to-full fuel consumption including US/Imperial gallon entry, charging rates, quote price differences and estimated ownership costs are implemented. Comprehensive vehicle-to-vehicle comparison remains incomplete. Finance estimates require the owner to avoid recording interest twice; valuation is an estimate, not a market valuation.
 
-## Costs, fuel and quotations
+## Reports, documents and backup
 
-Recorded spending, currency separation, category breakdowns, periods, observed cost-per-distance, full-to-full fuel intervals and charging rates are implemented. Finance entry, estimated valuation entry, economic ownership dashboards and vehicle-to-vehicle comparison are incomplete. Depreciation/economic-cost arithmetic helpers are tested; those helpers alone do not constitute the full ownership workflow.
+Reports include selected history, public work/provider details, optional invoice references, itemised costs, evidence references, disclosures, ownership period, optional photo and document index. Private notes have no renderer path. Filenames and public text may contain personal data and require review. There is no independent verification, signature or roadworthiness certification. Original invoice contents are not merged into reports. Saved presets and advanced zoom gestures remain enhancements.
 
-Fuel entry currently records litres and charging entry records kWh. US/Imperial gallon conversion factors exist in the tested calculation engine but are not exposed as complete entry preferences. Repair quotations can be recorded; a structured scope/parts/warranty comparison matrix and price-difference interface remain to be implemented.
+Documents support encrypted import, open, delete, search, rename and record linking. Replacement, camera capture and OCR remain incomplete. Photo EXIF rotation, corrupt/extreme media, hostile-file tests and broad low-memory testing are pending.
 
-## Reports and documents
+Portable backup uses passphrase-derived AES-GCM encryption. Device tests cover linked-document roundtrip, authentication failures and tampering. Restoration replaces local data only after validation. Android automatic backup remains disabled; passphrases cannot be recovered. Optional app lock is absent. Database version 2 has a tested non-destructive migration from version 1. Backup capacity is capped at 64 MB and individual documents at 20 MB. Preferences and purchased entitlements are not included in backups.
 
-The report includes selected record categories, ownership dates, odometer values and exceptions, source disclosures, optional amounts, schedules, optional vehicle photo and document-name index. It does not independently verify evidence or merge invoice contents. Advanced tables, linked evidence references, garage/invoice breakdowns, richer ownership analytics, manual page zoom gestures and reusable saved report configurations remain enhancements.
+## Localization and voice
 
-The selected vehicle-photo path is implemented but still needs end-to-end device tests with representative images, EXIF rotations, corrupt media and extreme sizes. Document import/open/delete and encryption are implemented; full rename, replace, search, camera capture, OCR and attachment-to-record relationships remain incomplete. Preview bitmaps are bounded, but parser fuzzing and hostile-document tests have not been performed.
+English/French resources and Codex-written Spanish, German, Italian, Brazilian/European Portuguese, Dutch and Swedish drafts exist. Structural coverage is measured across 22 regional targets with inherited resources and plural/placeholder checks. Polish, Arabic, Hindi, Japanese, Korean, Simplified/Traditional Chinese, Turkish and Indonesian string drafts remain. Human terminology review, RTL qualification, expanded-text and screen-reader testing, region-specific wording and all-language screenshot/store assets are incomplete. Translations are drafts, not language certification.
 
-Portable encrypted backup/restore and optional app lock are not implemented. Uninstalling/clearing the app can irreversibly lose locally stored records and attachment keys. Android automatic backup is disabled. Future schema versions require tested migrations; the current fresh database is version 1.
+Voice is limited to optional description dictation and report-readiness speech. The tested Fire tablet lacks a recognition activity; touch fallback works. Successful speech input, audible TTS, language availability and broader device support need testing. Voice commands/onboarding/navigation, mechanic enquiry drafting, conversational assistant and remote AI remain incomplete. No remote AI processing is active.
 
-## Voice, AI and localization
+## Purchasing and release
 
-Voice is limited to optional description dictation and explicit report-readiness speech. The tested Fire device has no recognition activity. The full localized command parser, voice navigation/onboarding, mechanic enquiry drafting, conversational assistant and remote AI are not implemented. No remote AI key or cloud processing is active.
+Amazon SDK 3.0.9 purchase/restore callbacks, localized catalog prices and server receipt verification are implemented. Server tests use mocked upstream responses. The default build cannot charge. The owner confirmed no catalog or verification backend is configured. The approved SKU, app public key, server-only shared secret and HTTPS deployment are essential prerequisites to Amazon sandbox/LAT tests. Premium limits and enforcement need final configuration; development workflows remain open for testing. Session-based access requires online verification; signed offline entitlements are absent.
 
-English and French resource coverage is measurable; translation quality still requires review. Other target languages, regional terminology variants, RTL behavior, expanded-text layouts and language-specific speech compatibility are not complete. Translation staging and placeholder/plural validation tools do not replace human review or store-language qualification.
+Only KFTRWI/API 28 has device evidence. Other Fire/Android versions, phones, portrait layouts, foldables, large fonts, screen readers, performance/crash profiling and low-memory behavior need testing. Unsaved forms can reset on activity recreation. No remote monitoring, analytics, cloud recovery or official vehicle API is configured.
 
-## Commercial release
-
-Amazon SDK purchasing, entitlement validation, revoked purchases, catalog lookup, restore and sandbox tests are not implemented. Price, SKU and tier limits remain provisional. No payment is accepted by the development build.
-
-Original icon/vector assets exist. The full lifestyle/illustration/promotional package, eight screenshots per approved listing locale, phone screenshot variants and approved localized store metadata are incomplete. Existing screenshots are QA captures of real implemented UI with fictional test data, not a finished store package.
-
-Only the connected KFTRWI/API 28 configuration has device evidence. Other Fire versions, phones, portrait layouts, foldables, large fonts, screen readers, contrast auditing, crash/performance profiling and low-memory behavior need validation. Unsaved forms and view selections use transient state and may reset on activity recreation; persisted records survive. The GitHub Actions workflow is written but has not run on GitHub.
-
-Release signing, privacy/support identity, brand clearance, official API permissions, legal review, marketplace qualification and commercial demand validation remain dependencies. Non-Amazon Android distribution requires a separate route because Amazon discontinued its third-party Android Appstore.
-
-## Next priorities
-
-1. Enrich the resale dossier with structured garage/invoice/parts relationships and test photo/document evidence flows.
-2. Add a validated portable backup and restore workflow before relying on long-term local history.
-3. Complete recurring maintenance, renewals, warranties, tyres and quote comparisons.
-4. Complete and review the target-language resources and accessibility/device matrix.
-5. Integrate and sandbox-test Amazon purchasing, then prepare approved signing and localized submission assets.
+Original icon/vector assets and English/French QA screenshots exist. The full illustration/promotional package, eight approved screenshots per listing locale, phone variants and final localized metadata remain incomplete. QA screenshots show real UI with fictional data, not finished marketing packages. Trademark clearance, commercial demand, final pricing, legal review, privacy controller details, signing, store accounts and external submissions remain dependencies. No release has been submitted or approved.

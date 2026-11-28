@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="one">%1$d vastgelegde registratie</item><item quantity="other">%1$d vastgelegde registraties</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="one">%1$d lokaal opgeslagen bewijsstuk</item><item quantity="other">%1$d lokaal opgeslagen bewijsstukken</item></plurals>
+</resources>

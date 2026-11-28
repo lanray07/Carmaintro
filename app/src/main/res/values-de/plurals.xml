@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="one">%1$d erfasster Eintrag</item><item quantity="other">%1$d erfasste Einträge</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="one">%1$d lokal gespeicherter Beleg</item><item quantity="other">%1$d lokal gespeicherte Belege</item></plurals>
+</resources>

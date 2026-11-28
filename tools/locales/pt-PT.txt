@@ -1,0 +1,224 @@
+Carmaintro
+Visão geral
+Manutenção
+Despesas
+Garagem
+Mais
+Relatório do histórico do veículo para revenda
+SEU VEÍCULO. SUA HISTÓRIA REGISTRADA.
+Gerado
+Visão geral do veículo
+Período de propriedade
+Matrícula
+VIN
+Preço de compra
+Registos em resumo
+Fonte: dados inseridos pelo proprietário no Carmaintro. A integridade e a precisão não foram verificadas de forma independente.
+Notas privadas, contatos da oficina, endereços, dados de seguro e conteúdo dos documentos são excluídos. Revise os títulos antes de partilhar.
+Este relatório contém dados inseridos ou importados pelo proprietário. Não é um histórico verificado de forma independente, uma inspeção mecânica nem um certificado de aptidão para circulação.
+Histórico cronológico do veículo
+Nenhum registo nesta seleção. Adicione os dados do seu veículo para começar.
+Conta-quilómetros
+REGISTRADO PELO PROPRIETÁRIO · SEM VERIFICAÇÃO INDEPENDENTE
+Resumo dos planos de manutenção
+Intervalo não configurado
+Custos de uso registados
+Somente as despesas incluídas são somadas. Orçamentos, garantias e leituras do conta-quilómetros são excluídos. As moedas permanecem separadas.
+Documentos comprobatórios
+O conteúdo dos documentos não é anexado. Os nomes dos ficheiros são fornecidos pelo proprietário e não comprovam autenticidade.
+Revisão
+Reparação
+Combustível
+Carregamento elétrica
+Seguro
+Imposto do veículo
+Outra despesa
+Inspeção
+Pneu
+Garantia
+Orçamento de reparação
+Cada quilómetro, melhor registado.
+Reúna manutenção, custos e histórico do veículo. Os dados ficam neste dispositivo. Não precisa de conta.
+Adicionar veículo
+Editar veículo
+Apelido do veículo
+Fabricante
+Modelo
+Ano do modelo
+Código da moeda (GBP, EUR, USD…)
+Data da compra (AAAA-MM-DD, opcional)
+Guardar
+Cancelar
+Excluir
+Arquivar veículo / restaurar
+Arquivado
+Adicionar registo
+Editar registo
+Serviço realizado / descrição
+Data (AAAA-MM-DD)
+Valor (opcional)
+Litros / kWh
+Depósito cheio
+Notas privadas (nunca exportadas)
+Motivo de leitura inferior / troca do conta-quilómetros
+Confira data, moeda, valor, conta-quilómetros e quantidade. Explique leituras inferiores.
+Última quilometragem registada
+Não registado
+O status reflete apenas os planos registados. Não certifica as condições mecânicas nem a aptidão para circulação.
+Vencendo ou vencido
+Agendado
+Custos de uso registados
+Todo o histórico registado
+Estimativa anualizada
+Custo por distância registada
+Adicione duas leituras crescentes do conta-quilómetros para calcular o custo por distância.
+Transforme seus registos em um histórico claro e profissional.
+Preparar relatório de revenda
+Escolha o que partilhar
+Os campos sensíveis ficam desativados por padrão. Títulos e descrições são partilhados sem alterações: revise os dados pessoais. A exportação cria um PDF sem cifra fora do cofre protegido.
+Incluir valores e custos de uso
+Incluir matrícula
+Incluir VIN
+Incluir preço de compra
+Incluir índice de documentos (nomes dos ficheiros)
+Incluir planos de manutenção
+Gerar prévia
+Prévia do relatório
+Guardar PDF
+Compartilhar PDF
+Fechar
+Não foi possível gerar ou guardar o relatório. Seus registos não foram alterados.
+Guardado
+Adicionar plano
+Tarefa de manutenção
+Vencimento (AAAA-MM-DD, opcional)
+Conta-quilómetros previsto (opcional)
+Fonte do intervalo (manual / mecânico / plano próprio)
+Informe seu próprio intervalo. O Carmaintro não inventa recomendações do fabricante.
+A entrada por voz não está disponível neste dispositivo. Use o formulário.
+O serviço de voz do dispositivo pode processar áudio online. O ditado preenche apenas a descrição; revise antes de guardar.
+Preferências e privacidade
+Idioma do aplicação
+Idioma do dispositivo
+Aparência escura
+Ler resumo do relatório em voz alta
+A leitura em voz alta não está disponível para este idioma neste dispositivo.
+Seus dados ficam neste dispositivo. Sem anúncios, análise de uso ou envio para a nuvem. O backup do Android está desativado. PDFs guardados ou partilhados saem do armazenamento do aplicação.
+Excluir todos os dados locais
+Excluir este item permanentemente?
+Excluir todos os veículos, registos e documentos cifrados deste dispositivo? Os PDFs exportados não serão excluídos.
+Carmaintro Premium
+As compras Premium não estão configuradas nesta versão de desenvolvimento. Preço, SKU e limites são provisórios. Nenhuma cobrança é feita.
+Versão de desenvolvimento · não pronta para envio às lojas
+Traduções em rascunho. Revisão linguística e testes em dispositivos ainda pendentes.
+Documentos cifrados
+Importar documento (até 20 MB)
+Documento importado para o armazenamento local cifrado.
+Falha ao importar documento. Confira o ficheiro e seu tamanho.
+Cada custo é contado uma vez a partir do registo original. Sem conversão automática de moedas.
+Consumo entre depósitos cheios (L/100 km)
+Nenhum intervalo completo entre depósitos cheios registado.
+Custo de carregamento por kWh
+Compare também o escopo e a garantia. O orçamento mais barato não é automaticamente o melhor.
+Orçamentos de reparação
+Nenhum plano configurado
+Histórico registado
+Seu relatório está pronto para revisão.
+Anterior
+Próximo
+Página %1$d de %2$d
+De (AAAA-MM-DD, opcional)
+Até (AAAA-MM-DD, opcional)
+Os registos existentes continuarão acessíveis independentemente da disponibilidade futura do Premium.
+Excluir documento cifrado
+Ditar descrição de um registo
+Revise todas as páginas antes de partilhar. O relatório se baseia nos seus dados registados.
+Cobertura do conta-quilómetros: %1$d / %2$d. Dados ausentes não comprovam falta de manutenção.
+Há uma exceção documentada do conta-quilómetros associada a este registo. A continuidade não foi verificada.
+Ativar lembretes de manutenção
+Revise seus planos de manutenção registados.
+Verificação aproximadamente diária, conforme as configurações de energia. Lembretes de quilometragem usam leituras salvas. Notificações ocultam dados do veículo.
+Este mês
+Mês anterior
+Este ano
+Troca de peças
+Escolher foto do veículo
+Incluir foto selecionada do veículo
+Foto fornecida pelo proprietário. A data e a identidade do veículo não foram verificadas.
+Guardar registos selecionados como CSV
+Ajustar página
+Ajustar à largura
+Carregando página
+Serviço realizado / escopo
+Nome da oficina / fornecedor
+Referência da fatura
+Peças e materiais
+Custo de mão de obra
+Custo de peças
+Impostos / cobranças adicionais
+Quando os custos são detalhados, o total é calculado a partir desses componentes. O total informado deve corresponder.
+Vencimento / renovação (AAAA-MM-DD)
+Resultado de inspeção registado pelo proprietário
+Aprovação registada
+Reprovação registada
+Resultado não registado
+Observações / defeitos registados
+Posição do pneu
+Profundidade registada dos sulcos (mm)
+Pressão registada do pneu (kPa)
+São observações do proprietário, não uma avaliação de segurança. Use a pressão especificada pelo fabricante.
+Cobertura / exclusões da garantia / condições do orçamento
+Diferença entre o maior e o menor orçamento
+Escopo do serviço não registado
+Condições da garantia não registadas
+Custo econômico estimado de propriedade
+Depreciação / valorização estimada pelo proprietário
+Juros totais do financiamento (período de propriedade)
+Capital do financiamento amortizado (apenas fluxo de caixa)
+Custos de uso + juros + depreciação estimada
+A avaliação é sua estimativa. O custo econômico exclui preço de compra e capital do financiamento para evitar duplicidade. Registre juros apenas aqui, sem repetir como despesa. Outras moedas ficam separadas.
+Registar conclusão
+Registar venda do veículo
+Categoria (carro, van, moto…)
+Combustível / tipo de propulsão
+Transmissão
+País / jurisdição de registo
+Sua estimativa do valor atual
+Repetir a cada N meses (opcional)
+Repetir a cada N milhas / km (unidade do veículo)
+Guardar cria um registo de revisão. Planos recorrentes avançam a partir da data e do conta-quilómetros reais. Planos únicos são removidos; o histórico permanece.
+Data da venda (AAAA-MM-DD)
+O veículo será arquivado. Seus registos e relatórios de revenda continuarão acessíveis. Arquivar por si só não indica venda.
+Galões americanos
+Galões imperiais
+Litros
+Referências dos documentos comprobatórios
+Incluir nomes de oficinas / fornecedores
+Incluir referências de faturas
+Renomear documento
+Nome do documento
+Vincular a um registo
+Sem vínculo com um registo
+Procurar documentos
+Cópia de segurança cifrada portátil
+Guarde uma cópia cifrada dos registos e documentos (até 64 MB). Sem envio para a nuvem. Guarde a frase de acesso separadamente; não pode ser recuperada.
+Criar cópia de segurança cifrada
+Restaurar cópia de segurança cifrada
+Frase de acesso (12–256 caracteres)
+Use uma frase de acesso forte e única. Ela fica apenas na memória e nunca é armazenada nem enviada a um servidor.
+O restauro substitui todos os veículos, registos e documentos locais após autenticação e validação. Os PDFs exportados não são afetados. Crie primeiro uma cópia de segurança dos dados atuais.
+Operação de cópia de segurança concluída.
+Não foi possível guardar ou restaurar a cópia de segurança. Verifique a frase de acesso, o ficheiro e o espaço livre. Os registos existentes foram preservados se a validação falhou.
+Detalhes do documento / vínculo com registo
+Um documento vinculado só é listado quando seu registo é incluído e o índice está ativado. Nomes de ficheiros e referências de faturas podem conter dados privados.
+As compras não estão configuradas nesta versão. Nenhum pagamento pode ser feito.
+Verificando compras da Amazon…
+Não foi possível confirmar a compra. O Premium não foi ativado. Tente Restaurar compras novamente.
+O Premium não está disponível no catálogo atual da Amazon.
+Aguardando aprovação da Amazon. O Premium será liberado apenas após aprovação e verificação.
+Compra Premium verificada para a conta Amazon atual.
+Nenhuma compra Premium ativa encontrada para esta conta Amazon.
+Upgrade Premium com pagamento único. O preço da Amazon aparece antes da compra. Sem subscrição.
+Fazer upgrade — %1$s
+Restaurar compras
+A verificação envia apenas identificadores da conta e do recibo Amazon ao serviço de verificação. Os dados do veículo ficam no dispositivo. É necessário ter internet para verificar o acesso.

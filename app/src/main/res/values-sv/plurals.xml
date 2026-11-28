@@ -1,0 +1,4 @@
+<resources>
+    <plurals name="record_count"><item quantity="one">%1$d registrerad post</item><item quantity="other">%1$d registrerade poster</item></plurals>
+    <plurals name="supporting_document_count"><item quantity="one">%1$d underlag sparat lokalt</item><item quantity="other">%1$d underlag sparade lokalt</item></plurals>
+</resources>

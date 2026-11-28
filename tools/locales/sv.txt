@@ -1,0 +1,224 @@
+Carmaintro
+Översikt
+Underhåll
+Utgifter
+Garage
+Mer
+Fordonshistorik inför försäljning
+DITT FORDON. DESS DOKUMENTERADE HISTORIA.
+Skapad
+Fordonsöversikt
+Ägarperiod
+Registreringsnummer
+VIN
+Inköpspris
+Poster i korthet
+Källa: uppgifter som ägaren angett i Carmaintro. Fullständighet och riktighet har inte kontrollerats oberoende.
+Privata anteckningar, verkstadskontakter, adresser, försäkringsuppgifter och dokumentinnehåll utelämnas. Kontrollera rubriker för personuppgifter.
+Rapporten innehåller uppgifter som ägaren angett eller importerat. Den är ingen oberoende verifierad fordonshistorik, teknisk besiktning eller intyg om trafiksäkerhet.
+Kronologisk fordonshistorik
+Inga poster i urvalet. Lägg till dina fordonsuppgifter för att börja.
+Vägmätare
+REGISTRERAT AV ÄGAREN · INTE OBEROENDE KONTROLLERAT
+Sammanfattning av underhållsplaner
+Intervall inte inställt
+Registrerade driftskostnader
+Endast inkluderade utgifter räknas. Offerter, garantier och mätarställningar undantas. Valutor hålls åtskilda.
+Underlag
+Dokumentinnehåll bifogas inte. Filnamn kommer från ägaren och bevisar inte äkthet.
+Service
+Reparation
+Bränsle
+Elbilsladdning
+Försäkring
+Fordonsskatt
+Övrig utgift
+Besiktning
+Däck
+Garanti
+Reparationsoffert
+Varje kilometer bättre dokumenterad.
+Samla underhåll, kostnader och fordonshistorik. Uppgifter stannar på enheten. Inget konto behövs.
+Lägg till fordon
+Redigera fordon
+Fordonets smeknamn
+Tillverkare
+Modell
+Modellår
+Valutakod (GBP, EUR, USD…)
+Inköpsdatum (ÅÅÅÅ-MM-DD, valfritt)
+Spara
+Avbryt
+Radera
+Arkivera fordon / återställ
+Arkiverat
+Lägg till post
+Redigera post
+Utfört arbete / beskrivning
+Datum (ÅÅÅÅ-MM-DD)
+Belopp (valfritt)
+Liter / kWh
+Full tank
+Privata anteckningar (exporteras aldrig)
+Orsak till lägre mätarställning / mätarbyte
+Kontrollera datum, valuta, belopp, mätarställning och mängd. Förklara lägre mätarställningar.
+Senast registrerade mätarställning
+Inte registrerat
+Status bygger bara på registrerade planer. Den intygar inte mekaniskt skick eller trafiksäkerhet.
+Förfallet eller dags nu
+Planerat
+Registrerade driftskostnader
+All registrerad historik
+Årsberäknad uppskattning
+Kostnad per registrerad sträcka
+Lägg till två ökande mätarställningar för att beräkna kostnad per sträcka.
+Gör dina poster till en tydlig, professionell historik.
+Förbered försäljningsrapport
+Välj vad du delar
+Känsliga fält är avstängda som standard. Rubriker och beskrivningar delas ordagrant: kontrollera personuppgifter. Export skapar en okrypterad PDF utanför det skyddade dokumentvalvet.
+Ta med belopp och driftskostnader
+Ta med registreringsnummer
+Ta med VIN
+Ta med inköpspris
+Ta med dokumentförteckning (filnamn)
+Ta med underhållsplaner
+Skapa förhandsvisning
+Förhandsvisa rapport
+Spara PDF
+Dela PDF
+Stäng
+Rapporten kunde inte skapas eller sparas. Dina poster är oförändrade.
+Sparat
+Lägg till plan
+Underhållsuppgift
+Förfallodatum (ÅÅÅÅ-MM-DD, valfritt)
+Mätarställning när det är dags (valfritt)
+Intervallkälla (handbok / mekaniker / egen plan)
+Ange ditt eget intervall. Carmaintro hittar inte på tillverkarrekommendationer.
+Röstinmatning saknas på enheten. Använd formuläret.
+Enhetens rösttjänst kan behandla ljud online. Diktering fyller bara beskrivningen; kontrollera före sparande.
+Inställningar och integritet
+Appspråk
+Enhetens språk
+Mörkt utseende
+Läs upp rapportsammanfattning
+Uppläsning saknas för detta språk på enheten.
+Uppgifter stannar på enheten. Ingen reklam, analys eller molnuppladdning. Android-säkerhetskopiering är avstängd. Sparade eller delade PDF-filer lämnar appens lagring.
+Radera alla lokala data
+Radera objektet permanent?
+Radera alla fordon, poster och krypterade dokument från enheten? Exporterade PDF-filer raderas inte.
+Carmaintro Premium
+Premiumköp är inte inställda i utvecklingsversionen. Pris, SKU och gränser är preliminära. Ingen betalning tas ut.
+Utvecklingsversion · inte redo för butik
+Översättningsutkast. Språkgranskning och enhetstester återstår.
+Krypterade dokument
+Importera dokument (högst 20 MB)
+Dokumentet importerades till krypterad lokal lagring.
+Import misslyckades. Kontrollera fil och storlek.
+Kostnader räknas en gång från originalposten. Ingen automatisk valutaomvandling.
+Förbrukning mellan fulla tankar (L/100 km)
+Inget fullständigt intervall mellan fulla tankar registrerat.
+Laddkostnad per kWh
+Jämför även arbetsomfattning och garanti. Billigast offert är inte automatiskt bäst.
+Reparationsofferter
+Ingen plan inställd
+Registrerad historik
+Rapporten är klar att granska.
+Föregående
+Nästa
+Sida %1$d av %2$d
+Från (ÅÅÅÅ-MM-DD, valfritt)
+Till (ÅÅÅÅ-MM-DD, valfritt)
+Befintliga poster förblir tillgängliga oavsett framtida tillgång till Premium.
+Radera krypterat dokument
+Diktera postbeskrivning
+Granska varje sida före delning. Rapporten bygger på dina registrerade uppgifter.
+Mätartäckning: %1$d / %2$d. Saknade uppgifter bevisar inte utebliven service.
+Ett dokumenterat mätarundantag hör till posten. Kontinuiteten har inte kontrollerats.
+Aktivera underhållspåminnelser
+Granska dina registrerade underhållsplaner.
+Kontroll ungefär dagligen, beroende på ströminställningar. Körsträckepåminnelser använder sparade värden. Aviseringar döljer fordonsuppgifter.
+Denna månad
+Föregående månad
+Detta år
+Byte av delar
+Välj fordonsfoto
+Ta med valt fordonsfoto
+Foto från ägaren. Datum och fordonsidentitet är inte kontrollerade.
+Spara valda poster som CSV
+Anpassa sida
+Anpassa till bredd
+Laddar sida
+Utfört arbete / omfattning
+Verkstadens / leverantörens namn
+Fakturareferens
+Delar och material
+Arbetskostnad
+Reservdelskostnad
+Skatter / tilläggsavgifter
+När kostnader specificeras beräknas summan från dessa delar. En angiven totalsumma måste stämma.
+Utgångsdatum / förnyelse (ÅÅÅÅ-MM-DD)
+Besiktningsresultat registrerat av ägaren
+Godkänt registrerat
+Underkänt registrerat
+Resultat saknas
+Registrerade anmärkningar / fel
+Däckposition
+Registrerat mönsterdjup (mm)
+Registrerat däcktryck (kPa)
+Detta är ägarens observationer, ingen säkerhetsbedömning av däcken. Använd tillverkarens angivna tryck.
+Garantitäckning / undantag / offertvillkor
+Skillnad mellan högsta och lägsta offert
+Arbetsomfattning saknas
+Garantivillkor saknas
+Uppskattad ekonomisk ägandekostnad
+Ägarens uppskattade värdeminskning / värdeökning
+Total finansieringsränta (ägarperiod)
+Amorterat kapital (endast kassaflöde)
+Driftskostnader + ränta + uppskattad värdeminskning
+Värderingen är din uppskattning. Inköpspris och amortering undantas för att undvika dubbelräkning. Registrera ränta bara här, inte även som utgift. Valutor hålls åtskilda.
+Registrera utfört arbete
+Registrera fordonsförsäljning
+Fordonskategori (bil, skåpbil, motorcykel…)
+Bränsle / drivlina
+Växellåda
+Registreringsland / jurisdiktion
+Ditt uppskattade nuvärde
+Upprepa var N:e månad (valfritt)
+Upprepa efter N miles / km (fordonets enhet)
+Sparande skapar en servicepost. Återkommande planer räknas från verkligt datum och mätarställning. Engångsplaner tas bort; historiken bevaras.
+Försäljningsdatum (ÅÅÅÅ-MM-DD)
+Fordonet arkiveras. Poster och försäljningsrapporter förblir tillgängliga. Arkivering ensam innebär ingen försäljning.
+Amerikanska gallon
+Brittiska gallon
+Liter
+Hänvisningar till underlag
+Ta med verkstads- / leverantörsnamn
+Ta med fakturareferenser
+Byt namn på dokument
+Dokumentnamn
+Länka till en post
+Inte länkat till en post
+Sök dokument
+Portabel krypterad säkerhetskopia
+Spara en krypterad kopia av poster och dokument (högst 64 MB). Ingen molnuppladdning. Förvara lösenfrasen separat; den kan inte återställas.
+Skapa krypterad säkerhetskopia
+Återställ krypterad säkerhetskopia
+Lösenfras (12–256 tecken)
+Använd en stark, unik lösenfras. Den finns bara i minnet och sparas eller skickas aldrig till en server.
+Återställning ersätter alla lokala fordon, poster och dokument efter autentisering och kontroll. Exporterade PDF-filer påverkas inte. Säkerhetskopiera aktuella data först.
+Säkerhetskopieringsåtgärden slutförd.
+Kopian kunde inte sparas eller återställas. Kontrollera lösenfras, fil och ledigt utrymme. Befintliga poster bevaras om kontrollen misslyckas.
+Dokumentdetaljer / postlänk
+Ett länkat dokument visas bara om posten ingår och förteckningen är aktiverad. Filnamn och fakturareferenser kan innehålla privata uppgifter.
+Köp är inte inställda. Ingen betalning kan tas ut.
+Kontrollerar Amazon-köp…
+Köpet kunde inte bekräftas. Premium har inte aktiverats. Försök med Återställ köp igen.
+Premium saknas i aktuell Amazon-katalog.
+Väntar på Amazons godkännande. Premium aktiveras först efter godkännande och kontroll.
+Premiumköp verifierat för aktuellt Amazon-konto.
+Inget aktivt Premiumköp hittades för Amazon-kontot.
+Premiumuppgradering som engångsköp. Amazon-priset visas före köp. Ingen prenumeration.
+Uppgradera — %1$s
+Återställ köp
+Köpkontroll skickar bara Amazon-konto- och kvittoidentifierare till kontrolltjänsten. Fordonsuppgifter stannar på enheten. Internet krävs för att verifiera åtkomst.
