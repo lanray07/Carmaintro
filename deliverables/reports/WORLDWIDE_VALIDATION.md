@@ -5,10 +5,12 @@ The development milestone is verified on the connected KFTRWI Fire tablet, API 2
 | Check | Result |
 |---|---|
 | Debug APK and instrumentation APK | PASS |
+| Unsigned release APK assembly | PASS, 2m 53s; not signed, installed or store-qualified |
 | Android lint | PASS, no errors; dependency and other warnings remain |
 | JVM tests | PASS, 23 tests |
 | Device tests | PASS, 11 tests; final run 125.204 seconds |
 | Amazon verifier and Cloudflare adapter | PASS, 27 Node tests using mocked upstream receipts |
+| Source delivery exclusions | PASS, 3 tests covering private environment files, signing material and runtime caches |
 | Localization structure | PASS, 227 strings and 2 plurals across 22 regional targets |
 | Native PDF generation/rendering | PASS, all 22 locales, 3–4 page structured-record fixtures |
 | PDF privacy and page bounds | PASS, all 22 locales; private VIN, registration, invoice and notes excluded |

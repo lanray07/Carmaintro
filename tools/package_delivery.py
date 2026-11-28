@@ -7,6 +7,7 @@ import shutil
 import xml.etree.ElementTree as ET
 import os
 import zipfile
+import re
 
 ROOT=Path(__file__).resolve().parents[1]
 DEST=ROOT/'deliverables'
@@ -46,11 +47,20 @@ def collect():
         directory=ROOT/folder
         if directory.exists():
             for path in directory.rglob('TEST-*.xml'):
+                # Old connected-test XML must not be presented as evidence for a newer APK.
+                apk=ROOT/'app/build/outputs/apk/debug/app-debug.apk'
+                if apk.exists() and path.stat().st_mtime<apk.stat().st_mtime:continue
                 try:
                     root=ET.parse(path).getroot()
                     tests.append({'source':str(path.relative_to(ROOT)),'tests':int(root.attrib.get('tests',0)),'failures':int(root.attrib.get('failures',0)),'errors':int(root.attrib.get('errors',0)),'skipped':int(root.attrib.get('skipped',0))})
                 except ET.ParseError:
                     tests.append({'source':str(path.relative_to(ROOT)),'status':'FAIL','reason':'Malformed test XML'})
+    device_log=DEST/'reports/worldwide-device-tests.log'
+    apk=ROOT/'app/build/outputs/apk/debug/app-debug.apk'
+    if device_log.exists() and apk.exists() and device_log.stat().st_mtime>=apk.stat().st_mtime:
+        output=device_log.read_text(encoding='utf-8-sig',errors='replace')
+        result=re.search(r'OK \((\d+) tests?\)',output)
+        tests.append({'source':str(device_log.relative_to(ROOT)),'tests':int(result.group(1)) if result else 0,'status':'PASS' if result and 'FAILURES!!!' not in output else 'FAIL','apk_sha256':hashlib.sha256(apk.read_bytes()).hexdigest()})
     (DEST/'reports/test-summary.json').write_text(json.dumps(tests,indent=2),encoding='utf-8')
     rows=[]
     for path in sorted(DEST.rglob('*')):

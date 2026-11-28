@@ -1,5 +1,19 @@
 [
   {
+    "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.ExportTests.xml",
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  {
+    "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.WorkflowTests.xml",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  {
     "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.CalculationsTest.xml",
     "tests": 16,
     "failures": 0,
@@ -7,10 +21,9 @@
     "skipped": 0
   },
   {
-    "source": "app\\build\\outputs\\androidTest-results\\connected\\debug\\TEST-KFTRWI - 9-_app-.xml",
-    "tests": 5,
-    "failures": 0,
-    "errors": 0,
-    "skipped": 0
+    "source": "deliverables\\reports\\worldwide-device-tests.log",
+    "tests": 11,
+    "status": "PASS",
+    "apk_sha256": "dffafb2bfcab8cf1fa156c9d1ee9abb76890f18fa2563d7c2d083c704599e6ac"
   }
 ]
