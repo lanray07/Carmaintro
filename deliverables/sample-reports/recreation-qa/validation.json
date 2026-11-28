@@ -1,0 +1,15 @@
+{
+  "variant": "qa",
+  "package": "com.carmaintro.app.qa",
+  "versionName": "0.2.2",
+  "versionCode": 4,
+  "deviceModel": "KFTRWI",
+  "androidApi": 28,
+  "instrumentation": "PASS_1_TEST",
+  "redReproduction": "FAIL_DIALOG_MISSING_AFTER_RECREATE",
+  "privacy": "PASS_VIN_REG_PROVIDER_EXCLUDED",
+  "amounts": "PASS_180_GBP_INCLUDED",
+  "pages": 2,
+  "qaApkSha256": "78e41cb72405faf65310498b573ffa812f0bb6e8c1a5cb74717d1bdbb0d48788",
+  "scope": "Isolated QA variant, not Amazon-distributed LAT billing evidence"
+}

@@ -24,7 +24,10 @@ Evidence: `deliverables/reports/LAT_RELEASE_VALIDATION.md`, `AMAZON_SANDBOX_VALI
 - [x] Amazon-distributed LAT installation verified on Fire API 28: Amazon installer, non-debuggable, correct public key, LAT endpoint and sandbox disabled. Catalog, empty restore and checkout cancellation passed; these do not establish successful purchase.
 - [x] Actual LAT purchase, manual Restore, empty restore and checkout cancellation on the Amazon-distributed 0.2.0 app.
 - [x] Amazon-distributed 0.2.1: seven installation/configuration checks, reinstall entitlement recovery, manual Restore and two cold process restarts with no additional purchase.
-- [ ] Remaining LAT matrix: pending approval, offline recovery, duplicate callbacks, paginated restores, account switching and revocation.
+- [x] LAT 0.2.1 offline error/online recovery and scoped entitlement reset/revocation, with public evidence.
+- [x] 0.2.2 isolated QA: 14 device tests, including report settings/preview recreation, 22 locale targets and backup/migration regressions.
+- [x] Signed 0.2.2/code 4 uploaded, download-back hash matched and Test 1 shows Test in-progress.
+- [ ] Remaining LAT matrix: approved reacquisition on distributed 0.2.2; actual provider duplicate callbacks/multi-page receipts; pending parent approval and account switching (no additional account/profile available).
 - [ ] Approved Premium limits and complete enforcement; development workflows remain available without final gating.
 - [ ] Owner signing-key/password backup that survives loss of the current Windows account/profile.
 - [ ] Owner-approved published privacy policy, controller identity and applicable regional disclosures. Billing IDs/receipts are disclosed as collected in LAT metadata.

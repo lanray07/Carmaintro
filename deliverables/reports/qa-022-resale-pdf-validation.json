@@ -1,0 +1,35 @@
+[
+  {
+    "locale": "en-GB",
+    "pages": 7,
+    "privacy": "PASS",
+    "photo": "PASS",
+    "bounds": "PASS",
+    "footer_every_page": "PASS",
+    "csv_currency_and_evidence": "PASS",
+    "schedule_unit": "PASS",
+    "linguistic_review": "DRAFT_NOT_CERTIFIED"
+  },
+  {
+    "locale": "ar",
+    "pages": 7,
+    "privacy": "PASS",
+    "photo": "PASS",
+    "bounds": "PASS",
+    "footer_every_page": "PASS",
+    "csv_currency_and_evidence": "PASS",
+    "schedule_unit": "PASS",
+    "linguistic_review": "DRAFT_NOT_CERTIFIED"
+  },
+  {
+    "locale": "ja-JP",
+    "pages": 7,
+    "privacy": "PASS",
+    "photo": "PASS",
+    "bounds": "PASS",
+    "footer_every_page": "PASS",
+    "csv_currency_and_evidence": "PASS",
+    "schedule_unit": "PASS",
+    "linguistic_review": "DRAFT_NOT_CERTIFIED"
+  }
+]

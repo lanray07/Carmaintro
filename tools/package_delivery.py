@@ -36,7 +36,11 @@ def collect():
             if path.exists():archive.write(path,path.relative_to(ROOT))
         for path in (DEST/'brand-assets/icons').rglob('*'):
             if path.is_file():archive.write(path,path.relative_to(ROOT))
-        for path in (DEST/'sample-reports/release-qa').glob('*'):
+        for folder in ['release-qa','recreation-qa']:
+            for path in (DEST/'sample-reports'/folder).glob('*'):
+                if path.is_file():archive.write(path,path.relative_to(ROOT))
+        for name in ['LAT_BILLING_EDGES.md','REPORT_RECREATION_QA.md']:
+            path=DEST/'reports'/name
             if path.is_file():archive.write(path,path.relative_to(ROOT))
     for source,destination in [
         ('app/build/outputs/apk/debug/app-debug.apk','android/debug/Carmaintro-debug.apk'),

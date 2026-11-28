@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-11-28T11:22:52.501374+00:00",
+  "versionName": "0.2.2",
+  "versionCode": 4,
+  "submittedApkSha256": "1594668ddc7e72a056dba56419455a7a5db9a3cbbfd144f90dce4e0a52421374",
+  "ownerCertificateSha256": "e50bf5015b9cab40ea0c076fe890ef65548fbada8b81bc9ecd13aa1750ecfd96",
+  "signatureVerification": "PASS",
+  "releaseBuild": "PASS",
+  "track": "Test 1",
+  "releaseId": "amzn1.devportal.apprelease.3e0e7c20e4cd4445bbf991a743f7a213",
+  "downloadBackComparison": "PASS_EXACT_SHA256_MATCH",
+  "amazonDistributedDeviceTests": "PENDING",
+  "downloadedApkSha256": "1594668ddc7e72a056dba56419455a7a5db9a3cbbfd144f90dce4e0a52421374",
+  "trackStatus": "TEST_IN_PROGRESS"
+}

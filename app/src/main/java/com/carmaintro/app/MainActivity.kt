@@ -22,6 +22,10 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.Saver
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -85,9 +89,9 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
     var reminders by remember {mutableStateOf(prefs.getBoolean("reminders",false))}
     val notificationPermission=rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted -> reminders=granted;Reminders.configure(context,granted) }
     val state by model.state.collectAsState()
-    var selectedId by remember { mutableStateOf<String?>(null) }
+    var selectedId by rememberSaveable { mutableStateOf<String?>(null) }
     val vehicle = state.vehicles.find { it.id == selectedId } ?: state.vehicles.firstOrNull()
-    var tab by remember { mutableIntStateOf(0) }
+    var tab by rememberSaveable { mutableIntStateOf(0) }
     var expensePeriod by remember {mutableIntStateOf(0)}
     var vehicleForm by remember { mutableStateOf(false) }
     var editingVehicle by remember { mutableStateOf<Vehicle?>(null) }
@@ -97,8 +101,10 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
     var editingSchedule by remember {mutableStateOf<Schedule?>(null)}
     var completing by remember {mutableStateOf<Schedule?>(null)}
     var saleForm by remember {mutableStateOf(false)}
-    var reportOptions by remember { mutableStateOf(false) }
-    var preview by remember { mutableStateOf<File?>(null) }
+    var reportOptions by rememberSaveable { mutableStateOf(false) }
+    var previewName by rememberSaveable { mutableStateOf<String?>(null) }
+    // Save only a generated basename; never restore an arbitrary path or decrypted document.
+    val preview=previewName?.takeIf {it.matches(Regex("[0-9a-fA-F-]{36}\\.pdf"))}?.let {File(context.cacheDir,"reports/$it")}?.takeIf {it.isFile}
     var busy by remember { mutableStateOf(false) }
     var notice by remember { mutableStateOf<String?>(null) }
     val scope = rememberCoroutineScope()
@@ -260,11 +266,11 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
                         File(target.parentFile,target.nameWithoutExtension+".csv").writeText(ReportCsv.render(snapshot,listOf(context.getString(R.string.date),context.getString(R.string.record_history),context.getString(R.string.title),context.getString(R.string.odometer),context.getString(R.string.amount),context.getString(R.string.currency),context.getString(R.string.work_details),context.getString(R.string.provider_name),context.getString(R.string.invoice_reference),context.getString(R.string.evidence_references))) {context.getString(kindLabel(it))})
                         target
                     }
-                    preview=file;reportOptions=false
+                    previewName=file.name;reportOptions=false
                 } catch(_:Exception) { notice=context.getString(R.string.report_error) } finally { busy=false }
             }
         }
-        preview?.let { file -> ReportPreview(file) { preview=null } }
+        preview?.let { file -> ReportPreview(file) { previewName=null } }
         if(notice!=null || model.error) AlertDialog(onDismissRequest={notice=null;model.error=false},text={Text(notice ?: s(R.string.validation_error))},confirmButton={TextButton(onClick={notice=null;model.error=false}) { Text(s(R.string.close)) }})
     }
 }
@@ -292,7 +298,7 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
 @Composable private fun EntryCard(entry:LogEntry,onClick:()->Unit) {
     OutlinedCard(onClick=onClick,modifier=Modifier.fillMaxWidth()) { Row(Modifier.padding(18.dp),horizontalArrangement=Arrangement.spacedBy(14.dp)) { Icon(if(entry.kind==RecordKind.ODOMETER) AppIcons.Speed else AppIcons.Document,null,tint=MaterialTheme.colorScheme.primary); Column(Modifier.weight(1f)) { Text(entry.title,fontWeight=FontWeight.SemiBold); Text(displayDate(entry.date)+" · "+s(kindLabel(entry.kind)),style=MaterialTheme.typography.bodySmall); if(entry.odometer.isNotBlank()) Text("${NumberFormat.getNumberInstance().format(entry.odometer.toBigDecimal())} ${entry.unit.name.lowercase()}",style=MaterialTheme.typography.bodySmall) }; if(entry.amount.isNotBlank()) Text(money(entry.amount.toBigDecimal(),entry.currency),style=MaterialTheme.typography.labelLarge) } }
 }
-@Composable private fun Toggle(label:String,value:Boolean,change:(Boolean)->Unit) { Row(Modifier.fillMaxWidth().defaultMinSize(minHeight=48.dp),verticalAlignment=Alignment.CenterVertically) { Text(label,Modifier.weight(1f)); Switch(checked=value,onCheckedChange=change) } }
+@Composable private fun Toggle(label:String,value:Boolean,change:(Boolean)->Unit) { Row(Modifier.fillMaxWidth().defaultMinSize(minHeight=48.dp),verticalAlignment=Alignment.CenterVertically) { Text(label,Modifier.weight(1f)); Switch(checked=value,onCheckedChange=change,modifier=Modifier.semantics {contentDescription=label}) } }
 @Composable private fun ConfirmDelete(label:Int=R.string.delete,body:Int=R.string.confirm_delete,action:()->Unit) {
     var show by remember { mutableStateOf(false) }
     TextButton(onClick={show=true}) { Text(s(label),color=MaterialTheme.colorScheme.error) }
@@ -441,7 +447,7 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
 @Composable private fun ReportOptionsDialog(onDismiss:()->Unit,busy:Boolean,onGenerate:(ReportOptions,String,String)->Unit) {
     val prefs=LocalContext.current.getSharedPreferences("report_presets",Context.MODE_PRIVATE)
     var presetAvailable by remember {mutableStateOf(prefs.contains("choices"))}
-    var options by remember { mutableStateOf(ReportOptions()) }; var from by remember { mutableStateOf("") }; var to by remember { mutableStateOf("") }; var error by remember { mutableStateOf(false) }
+    var options by rememberSaveable(stateSaver=Saver<ReportOptions,String>(save={ReportPreset.encode(it)},restore={ReportPreset.decode(it) ?: ReportOptions()})) { mutableStateOf(ReportOptions()) }; var from by rememberSaveable { mutableStateOf("") }; var to by rememberSaveable { mutableStateOf("") }; var error by remember { mutableStateOf(false) }
     AlertDialog(onDismissRequest={if(!busy) onDismiss()},title={Text(s(R.string.report_options))},text={Column(Modifier.verticalScroll(rememberScrollState()),verticalArrangement=Arrangement.spacedBy(8.dp)) {
         Text(s(R.string.report_privacy),style=MaterialTheme.typography.bodySmall)
         TextButton(onClick={prefs.edit().putString("choices",ReportPreset.encode(options)).apply();presetAvailable=true}) {Text(s(R.string.save_report_settings))}
@@ -458,13 +464,13 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
 
 @Composable private fun ReportPreview(file:File,onDismiss:()->Unit) {
     val context=LocalContext.current
-    var index by remember { mutableIntStateOf(0) }; var count by remember { mutableIntStateOf(0) }; var bitmap by remember { mutableStateOf<Bitmap?>(null) }; var error by remember { mutableStateOf(false) }; var saved by remember { mutableStateOf(false) };var speechError by remember {mutableStateOf(false)}
+    var index by rememberSaveable(file.name) { mutableIntStateOf(0) }; var count by remember { mutableIntStateOf(0) }; var bitmap by remember { mutableStateOf<Bitmap?>(null) }; var error by remember { mutableStateOf(false) }; var saved by remember { mutableStateOf(false) };var speechError by remember {mutableStateOf(false)}
     val scope=rememberCoroutineScope()
     val export=rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/pdf")) { uri -> if(uri!=null) scope.launch { try { withContext(Dispatchers.IO) { context.contentResolver.openOutputStream(uri)?.use { output -> file.inputStream().use { it.copyTo(output) } } ?: error("No output") };saved=true } catch(_:Exception) { error=true } } }
     val csvFile=File(file.parentFile,file.nameWithoutExtension+".csv")
     val csvExport=rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("text/csv")) {uri -> if(uri!=null) scope.launch {try {withContext(Dispatchers.IO) {context.contentResolver.openOutputStream(uri)?.use {output -> csvFile.inputStream().use {it.copyTo(output)}} ?: error("No output")};saved=true} catch(_:Exception) {error=true}}}
     var tts by remember { mutableStateOf<TextToSpeech?>(null) };var ttsReady by remember {mutableStateOf(false)}
-    var zoom by remember {mutableStateOf(false)}
+    var zoom by rememberSaveable(file.name) {mutableStateOf(false)}
     var renderedIndex by remember {mutableIntStateOf(-1)}
     val pageScroll=remember(index,zoom) {ScrollState(0)}
     DisposableEffect(Unit) { val engine=TextToSpeech(context) { status -> ttsReady=status==TextToSpeech.SUCCESS };tts=engine;onDispose {engine.stop();engine.shutdown()} }
@@ -488,7 +494,7 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
                     else Image(page.asImageBitmap(),description,modifier=Modifier.fillMaxSize().padding(8.dp),contentScale=androidx.compose.ui.layout.ContentScale.Fit)
                 } else if(!error) Column(Modifier.align(Alignment.Center),horizontalAlignment=Alignment.CenterHorizontally) {CircularProgressIndicator();Text(s(R.string.loading_page))}
             }
-            Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween,verticalAlignment=Alignment.CenterVertically) { TextButton(enabled=index>0,onClick={index--}) {Text(s(R.string.previous))}; Text(s(R.string.page_of,index+1,count));TextButton(enabled=index+1<count,onClick={index++}) {Text(s(R.string.next))} }
+            Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween,verticalAlignment=Alignment.CenterVertically) { TextButton(enabled=index>0,onClick={index--}) {Text(s(R.string.previous))}; Text(if(count>0) s(R.string.page_of,index+1,count) else s(R.string.loading_page));TextButton(enabled=index+1<count,onClick={index++}) {Text(s(R.string.next))} }
             Row(horizontalArrangement=Arrangement.spacedBy(10.dp)) { Button(onClick={export.launch("Carmaintro-history.pdf")}) {Text(s(R.string.export))};OutlinedButton(onClick={try { val uri=FileProvider.getUriForFile(context,"${context.packageName}.files",file);context.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("application/pdf").putExtra(Intent.EXTRA_STREAM,uri).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION),context.getString(R.string.share))) } catch(_:Exception) {error=true}}) {Text(s(R.string.share))} }
             if(csvFile.exists()) TextButton(onClick={csvExport.launch("Carmaintro-history.csv")}) {Text(s(R.string.save_csv))}
             TextButton(onClick={ val engine=tts; if(ttsReady && engine!=null && engine.setLanguage(Locale.getDefault())>=TextToSpeech.LANG_AVAILABLE) speechError=engine.speak(context.getString(R.string.report_ready),TextToSpeech.QUEUE_FLUSH,null,"report")==TextToSpeech.ERROR else speechError=true }) {Icon(AppIcons.Sound,null);Text(s(R.string.spoken_feedback))}

@@ -48,3 +48,8 @@ After the owner unlocked the restarted tablet and authorized USB debugging, the 
 The fresh installation automatically recovered the existing Premium entitlement. Manual Restore also returned verified Premium. Two separate `am force-stop com.carmaintro.app` / launcher cold-start cycles each recovered verified Premium without manual retry. No new purchase was made. A portrait-to-landscape recreation during the checks also returned to verified Premium; this does not certify form-state preservation, which remains a separate known limitation.
 
 Evidence: `lat-installed-preflight.json`, `lat-021-device-validation.json` and `deliverables/amazon/lat-evidence/lat-021-*.png`. The specific cold-start failure did not recur in these two updated-build runs. The SDK configuration-timeout condition was not forced on-device, so deterministic bounded-retry tests provide the separate failure-path evidence. No public production submission was made. Remaining LAT cases are pending approval, offline recovery, duplicate callbacks, paginated restores, account switching and revocation.
+
+
+## 0.2.2 report continuity and billing boundaries
+
+The signed code 4 update is Test in-progress on Test 1. Amazon download-back hash matched the owner-signed artifact. Isolated QA passed 14 physical-device tests; local JVM coverage is 36 passing tests, Android lint passed, and 43 server tests passed. Structural localization checks cover 227 strings across 22 target locales with zero placeholder errors. See `REPORT_RECREATION_QA.md`, `LAT_BILLING_EDGES.md` and `lat-022-artifact-verification.json`. The Amazon-distributed update and the single authorized reacquisition are still being checked; do not infer their outcome from the isolated QA tests.

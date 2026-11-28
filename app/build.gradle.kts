@@ -11,8 +11,8 @@ android {
         applicationId = "com.carmaintro.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 3
-        versionName = "0.2.1"
+        versionCode = 4
+        versionName = "0.2.2"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         fun configured(name:String,fallback:String="")=providers.gradleProperty(name).orNull.orEmpty().ifBlank {fallback}.also { require(it.matches(Regex("[A-Za-z0-9._:/-]*"))) }
         val environment=configured("carmaintro.amazonEnvironment","sandbox")
@@ -37,7 +37,17 @@ android {
             storeFile=file(signingValues[0]!!);keyAlias=signingValues[1];storePassword=signingValues[2];keyPassword=signingValues[3]
         }
     }
-    buildTypes { release { isMinifyEnabled = false; signingConfig=signingConfigs.findByName("ownerRelease") } }
+    buildTypes {
+        release { isMinifyEnabled = false; signingConfig=signingConfigs.findByName("ownerRelease") }
+        create("qa") {
+            initWith(getByName("debug"))
+            applicationIdSuffix=".qa"
+            matchingFallbacks+=listOf("debug")
+            // Report/workflow instrumentation must not replace or purchase through the LAT app.
+            buildConfigField("String","AMAZON_VERIFICATION_URL","\"\"")
+        }
+    }
+    testBuildType=if(providers.gradleProperty("carmaintro.qaTests").orNull=="true") "qa" else "debug"
     testOptions { unitTests.isReturnDefaultValues = true }
     packaging { resources.excludes += "/META-INF/{AL2.0,LGPL2.1}" }
 }
@@ -61,4 +71,5 @@ dependencies {
     androidTestImplementation(platform("androidx.compose:compose-bom:2024.12.01"))
     androidTestImplementation("androidx.compose.ui:ui-test-junit4")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
+    "qaImplementation"("androidx.compose.ui:ui-test-manifest")
 }

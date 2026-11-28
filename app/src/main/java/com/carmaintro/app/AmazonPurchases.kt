@@ -22,8 +22,12 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
     private var generation=0
     private var user:String?=null
     private val requests=mutableMapOf<RequestId,Int>()
-    private val receipts=linkedMapOf<String,Receipt>()
-    private var purchaseRequest:RequestId?=null
+    private val receipts=ReceiptPages<Receipt>({it.receiptId})
+    private val purchaseAttempt=PurchaseAttempt<RequestId> {millis,action ->
+        val job=scope.launch {delay(millis);action()}
+        val cancelJob:()->Unit={job.cancel()}
+        cancelJob
+    }
     private val refreshWatchdog=RefreshWatchdog {millis,action ->
         val job=scope.launch {delay(millis);action()}
         val cancelJob:()->Unit={job.cancel()}
@@ -39,17 +43,17 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
     fun refresh() {
         if(!started || mutable.value.busy) return
         refreshWatchdog.start(onRetry={
-            if(mutable.value.busy && purchaseRequest==null) requestRefresh() else refreshWatchdog.cancel()
+            if(mutable.value.busy && !purchaseAttempt.isPending) requestRefresh() else refreshWatchdog.cancel()
         },onTimeout={
-            if(mutable.value.busy && purchaseRequest==null) {
-                generation++;requests.clear();receipts.clear();user=null
+            if(mutable.value.busy && !purchaseAttempt.isPending) {
+                generation++;requests.clear();receipts.reset();user=null
                 mutable.value=PurchaseState(configured=true,message=R.string.purchase_error)
             }
         })
         requestRefresh()
     }
     private fun requestRefresh() {
-        generation++;user=null;receipts.clear();requests.clear()
+        generation++;user=null;receipts.reset();requests.clear()
         mutable.value=PurchaseState(configured=true,busy=true,message=R.string.purchase_loading)
         try {requests[PurchasingService.getUserData()]=generation} catch(_:Exception) {failure()}
     }
@@ -57,16 +61,22 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
     fun purchase() {
         if(!started || user==null || mutable.value.busy || mutable.value.price==null || mutable.value.premium) return
         mutable.value=mutable.value.copy(busy=true,message=R.string.purchase_loading)
-        try {purchaseRequest=PurchasingService.purchase(sku)} catch(_:Exception) {failure()}
+        try {
+            purchaseAttempt.start(PurchasingService.purchase(sku)) {
+                // The order may have completed. Never automatically purchase again.
+                mutable.value=mutable.value.copy(busy=false,message=R.string.purchase_error)
+            }
+        } catch(_:Exception) {failure()}
     }
     private fun current(id:RequestId)=requests.remove(id)==generation
-    private fun failure() {refreshWatchdog.cancel();mutable.value=mutable.value.copy(busy=false,message=R.string.purchase_error)}
+    private fun failure() {refreshWatchdog.cancel();purchaseAttempt.cancel();mutable.value=mutable.value.copy(busy=false,message=R.string.purchase_error)}
     private fun trace(value:String) {if(BuildConfig.DEBUG) android.util.Log.d("CarmaintroBilling",value)}
     override fun onUserDataResponse(response:UserDataResponse) {
         trace("user status=${response.requestStatus}")
         if(!current(response.requestId)) return
         if(response.requestStatus!=UserDataResponse.RequestStatus.SUCCESSFUL) {failure();return}
         user=response.userData.userId
+        receipts.reset(user)
         try {requests[PurchasingService.getProductData(setOf(sku))]=generation;requests[PurchasingService.getPurchaseUpdates(true)]=generation} catch(_:Exception) {failure()}
     }
     override fun onProductDataResponse(response:ProductDataResponse) {
@@ -79,14 +89,13 @@ class AmazonPurchases private constructor(private val context:Context):Purchasin
     override fun onPurchaseUpdatesResponse(response:PurchaseUpdatesResponse) {
         trace("updates status=${response.requestStatus} rows=${response.receipts?.size?:0} more=${response.hasMore()}")
         if(!current(response.requestId)) return
-        if(response.requestStatus!=PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL || response.userData.userId!=user) {failure();return}
-        response.receipts.filter {it.sku==sku && it.productType==ProductType.ENTITLED}.forEach {receipts[it.receiptId]=it}
+        if(response.requestStatus!=PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL) {failure();return}
+        try {receipts.append(response.userData.userId,response.receipts.filter {it.sku==sku && it.productType==ProductType.ENTITLED})} catch(_:IllegalArgumentException) {failure();return}
         if(response.hasMore()) {try {requests[PurchasingService.getPurchaseUpdates(false)]=generation} catch(_:Exception) {failure()};return}
-        verify(receipts.values.toList())
+        verify(receipts.values())
     }
     override fun onPurchaseResponse(response:PurchaseResponse) {
-        if(response.requestId!=purchaseRequest) return
-        purchaseRequest=null
+        if(!purchaseAttempt.accept(response.requestId)) return
         if(response.requestStatus==PurchaseResponse.RequestStatus.ALREADY_PURCHASED) {mutable.value=mutable.value.copy(busy=false);restore();return}
         if(response.requestStatus.name=="PENDING") {mutable.value=mutable.value.copy(busy=false,message=R.string.purchase_pending);return}
         if(response.requestStatus!=PurchaseResponse.RequestStatus.SUCCESSFUL || response.userData.userId!=user) {failure();return}
