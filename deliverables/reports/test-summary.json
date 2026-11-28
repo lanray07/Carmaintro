@@ -21,9 +21,9 @@
     "skipped": 0
   },
   {
-    "source": "deliverables\\reports\\worldwide-device-tests.log",
-    "tests": 11,
+    "source": "deliverables\\reports\\premium-icon-device-tests.log",
+    "tests": 12,
     "status": "PASS",
-    "apk_sha256": "dffafb2bfcab8cf1fa156c9d1ee9abb76890f18fa2563d7c2d083c704599e6ac"
+    "apk_sha256": "1278613e87ce66d03402e33ab4be8417a0c54a75614b03ee4ef779b7ffdb3ff4"
   }
 ]
