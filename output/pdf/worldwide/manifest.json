@@ -1,0 +1,156 @@
+[
+  {
+    "locale": "en-GB",
+    "title": "Vehicle Resale History Report",
+    "file": "en-GB.pdf",
+    "pages": 3,
+    "disclosure": "This report contains records entered or imported by the vehicle owner. It is not an independently verified vehicle history, mechanical inspection, or roadworthiness certificate."
+  },
+  {
+    "locale": "en-US",
+    "title": "Vehicle Resale History Report",
+    "file": "en-US.pdf",
+    "pages": 3,
+    "disclosure": "This report contains records entered or imported by the vehicle owner. It is not an independently verified vehicle history, mechanical inspection, or roadworthiness certificate."
+  },
+  {
+    "locale": "en-AU",
+    "title": "Vehicle Resale History Report",
+    "file": "en-AU.pdf",
+    "pages": 3,
+    "disclosure": "This report contains records entered or imported by the vehicle owner. It is not an independently verified vehicle history, mechanical inspection, or roadworthiness certificate."
+  },
+  {
+    "locale": "fr-FR",
+    "title": "Rapport d’historique du véhicule",
+    "file": "fr-FR.pdf",
+    "pages": 4,
+    "disclosure": "Ce rapport contient des données saisies ou importées par le propriétaire du véhicule. Il ne constitue ni un historique vérifié indépendamment, ni une inspection mécanique, ni un certificat d’aptitude à la circulation."
+  },
+  {
+    "locale": "fr-CA",
+    "title": "Rapport d’historique du véhicule",
+    "file": "fr-CA.pdf",
+    "pages": 4,
+    "disclosure": "Ce rapport contient des données saisies ou importées par le propriétaire du véhicule. Il ne constitue ni un historique vérifié indépendamment, ni une inspection mécanique, ni un certificat d’aptitude à la circulation."
+  },
+  {
+    "locale": "es-ES",
+    "title": "Informe del historial del vehículo para su venta",
+    "file": "es-ES.pdf",
+    "pages": 3,
+    "disclosure": "Este informe contiene registros introducidos o importados por el propietario. No es un historial verificado de forma independiente, una inspección mecánica ni un certificado de aptitud para circular."
+  },
+  {
+    "locale": "es-419",
+    "title": "Informe del historial del vehículo para su venta",
+    "file": "es-419.pdf",
+    "pages": 3,
+    "disclosure": "Este informe contiene registros introducidos o importados por el propietario. No es un historial verificado de forma independiente, una inspección mecánica ni un certificado de aptitud para circular."
+  },
+  {
+    "locale": "de-DE",
+    "title": "Fahrzeughistorie für den Wiederverkauf",
+    "file": "de-DE.pdf",
+    "pages": 4,
+    "disclosure": "Dieser Bericht enthält vom Halter eingegebene oder importierte Daten. Er ist keine unabhängig geprüfte Fahrzeughistorie, technische Untersuchung oder Bescheinigung der Verkehrssicherheit."
+  },
+  {
+    "locale": "it-IT",
+    "title": "Rapporto dello storico del veicolo per la vendita",
+    "file": "it-IT.pdf",
+    "pages": 3,
+    "disclosure": "Questo rapporto contiene dati inseriti o importati dal proprietario. Non è uno storico verificato in modo indipendente, un’ispezione meccanica o un certificato di idoneità alla circolazione."
+  },
+  {
+    "locale": "pt-BR",
+    "title": "Relatório do histórico do veículo para revenda",
+    "file": "pt-BR.pdf",
+    "pages": 3,
+    "disclosure": "Este relatório contém dados inseridos ou importados pelo proprietário. Não é um histórico verificado de forma independente, uma inspeção mecânica nem um certificado de aptidão para circulação."
+  },
+  {
+    "locale": "pt-PT",
+    "title": "Relatório do histórico do veículo para revenda",
+    "file": "pt-PT.pdf",
+    "pages": 3,
+    "disclosure": "Este relatório contém dados inseridos ou importados pelo proprietário. Não é um histórico verificado de forma independente, uma inspeção mecânica nem um certificado de aptidão para circulação."
+  },
+  {
+    "locale": "nl-NL",
+    "title": "Voertuighistorie voor verkoop",
+    "file": "nl-NL.pdf",
+    "pages": 4,
+    "disclosure": "Dit rapport bevat door de eigenaar ingevoerde of geïmporteerde gegevens. Het is geen onafhankelijk gecontroleerde voertuighistorie, technische keuring of bewijs van verkeersveiligheid."
+  },
+  {
+    "locale": "pl-PL",
+    "title": "Historia pojazdu do sprzedaży",
+    "file": "pl-PL.pdf",
+    "pages": 3,
+    "disclosure": "Raport zawiera dane wprowadzone lub zaimportowane przez właściciela. Nie jest niezależnie zweryfikowaną historią pojazdu, badaniem technicznym ani świadectwem dopuszczenia do ruchu."
+  },
+  {
+    "locale": "ar",
+    "title": "تقرير سجل المركبة لإعادة البيع",
+    "file": "ar.pdf",
+    "pages": 3,
+    "disclosure": "يتضمن التقرير سجلات أدخلها المالك أو استوردها. وهو ليس سجلًا مستقل التحقق، ولا فحصًا ميكانيكيًا، ولا شهادة صلاحية للسير."
+  },
+  {
+    "locale": "hi-IN",
+    "title": "वाहन पुनर्विक्रय इतिहास रिपोर्ट",
+    "file": "hi-IN.pdf",
+    "pages": 3,
+    "disclosure": "रिपोर्ट में मालिक द्वारा दर्ज या आयात किए रिकॉर्ड हैं। यह स्वतंत्र रूप से सत्यापित वाहन इतिहास, यांत्रिक जाँच या सड़क पर चलने की योग्यता का प्रमाणपत्र नहीं है।"
+  },
+  {
+    "locale": "ja-JP",
+    "title": "売却用車両履歴レポート",
+    "file": "ja-JP.pdf",
+    "pages": 3,
+    "disclosure": "本レポートは所有者が入力または取り込んだ記録です。第三者が検証した車両履歴、機械的点検、走行適合証明ではありません。"
+  },
+  {
+    "locale": "ko-KR",
+    "title": "차량 판매용 이력 보고서",
+    "file": "ko-KR.pdf",
+    "pages": 3,
+    "disclosure": "이 보고서는 소유자가 입력하거나 가져온 기록입니다. 독립적으로 검증된 차량 이력, 기계 검사 또는 도로 운행 적합 증명서가 아닙니다."
+  },
+  {
+    "locale": "zh-Hans",
+    "title": "车辆转售历史报告",
+    "file": "zh-Hans.pdf",
+    "pages": 3,
+    "disclosure": "本报告包含车主输入或导入的记录，不是经独立核实的车辆历史、机械检查或道路适行证明。"
+  },
+  {
+    "locale": "zh-Hant",
+    "title": "車輛轉售歷史報告",
+    "file": "zh-Hant.pdf",
+    "pages": 3,
+    "disclosure": "本報告包含車主輸入或匯入的記錄，不是經獨立核實的車輛歷史、機械檢查或道路適行證明。"
+  },
+  {
+    "locale": "tr-TR",
+    "title": "Araç Satış Geçmişi Raporu",
+    "file": "tr-TR.pdf",
+    "pages": 4,
+    "disclosure": "Bu rapor sahibinin girdiği veya aktardığı kayıtları içerir. Bağımsız doğrulanmış araç geçmişi, mekanik muayene veya trafiğe uygunluk belgesi değildir."
+  },
+  {
+    "locale": "id-ID",
+    "title": "Laporan Riwayat Kendaraan untuk Dijual",
+    "file": "id-ID.pdf",
+    "pages": 4,
+    "disclosure": "Laporan ini berisi catatan yang dimasukkan atau diimpor pemilik. Bukan riwayat terverifikasi independen, pemeriksaan mekanis, atau sertifikat kelayakan jalan."
+  },
+  {
+    "locale": "sv-SE",
+    "title": "Fordonshistorik inför försäljning",
+    "file": "sv-SE.pdf",
+    "pages": 3,
+    "disclosure": "Rapporten innehåller uppgifter som ägaren angett eller importerat. Den är ingen oberoende verifierad fordonshistorik, teknisk besiktning eller intyg om trafiksäkerhet."
+  }
+]

@@ -1,5 +1,8 @@
 # Carmaintro release readiness — 27 November 2026
 
+> Historical milestone evidence below. Current worldwide/report/Cloudflare results are in [WORLDWIDE_VALIDATION.md](WORLDWIDE_VALIDATION.md). This table does not describe every newer change.
+
+
 **Overall status: BLOCKED. The full master brief is not complete and this build is not ready for Amazon submission.**
 
 The delivered scope is a native, offline-first, report-first development milestone. It provides real local records and a working resale-document workflow. It is not a finished commercial application. `docs/KNOWN_LIMITATIONS.md` lists remaining implementation separately from external dependencies.

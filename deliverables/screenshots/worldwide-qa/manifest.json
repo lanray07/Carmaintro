@@ -1,0 +1,486 @@
+[
+  {
+    "file": "ar-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "e920b37f390f5d0554562c91fa975d19a83c5f00a68ebf5928270f7987653900",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "ar-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "f1ef3f0cecdc12ab691ab73e3960f913d687ac5d0cce7abd6aaee9037c3e8b24",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "de-DE-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "5bc185c5ee747242c07441aa01732416ac7f1ad0e6febcb3187ce3e6ef32dde7",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "de-DE-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "c8faf381ea839bf79ec5429290ef7c011b7bbac4669f75b890f3c7de737ae957",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "en-AU-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "2a21ac7b30cb8cc2c5018856cdb29190d104289d3970470b1381709d76458b31",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "en-AU-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "2280682963aefdedf02b1c06db0198db62aa63c887aa4b76a4b1b82785dac217",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "en-GB-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "c00ce782c3ff470acad2224c7979fc7b3229d4b172d1e510f325eccd7f303727",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "en-GB-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "2280682963aefdedf02b1c06db0198db62aa63c887aa4b76a4b1b82785dac217",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "en-US-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "2a21ac7b30cb8cc2c5018856cdb29190d104289d3970470b1381709d76458b31",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "en-US-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "2280682963aefdedf02b1c06db0198db62aa63c887aa4b76a4b1b82785dac217",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "es-419-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "b6901b05afd9b57551c7183b24e4c74cd29a961bc923790e6f7e03baa7a658c4",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "es-419-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "dd4ca08bf12614378806161cf9b3ed13bab984a2ebe056ea189410362db430b8",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "es-ES-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "a3be9d7a3d8c90593e7fbd37043890962fc2e12b278eb19e725103e75ecc9923",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "es-ES-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "350eb39d9916a49716bd35f161046fdaa15d7c605c144eab27790f3b0ae8d187",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "fr-CA-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "0553dbe0fbc951aa5bbdbdf4820816079e2257cb669e81615c2b6f013c858e2a",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "fr-CA-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "b8413c26a0f9a7e5ebbb888f86cf793178a8268514e1e3b0264d21700d843f2e",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "fr-FR-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "0553dbe0fbc951aa5bbdbdf4820816079e2257cb669e81615c2b6f013c858e2a",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "fr-FR-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "b8413c26a0f9a7e5ebbb888f86cf793178a8268514e1e3b0264d21700d843f2e",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "hi-IN-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "604efa40584d9340a363cdcfb4acdae0d192fd7068208f49774386ef0d4b3683",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "hi-IN-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "3fbf0843afd5bf77b9348686827c1968e70d7b561ea64c4540237e3566c2341a",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "id-ID-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "236b900df36ef3acf4fe53d62ba5cab3dc88054092d10107c766b89a29a2a4dd",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "id-ID-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "9ac366d30ad88cd14966df89e81bee9201422cb4c400636e71ecf6b737d2ac20",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "it-IT-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "45ed8fd35d38a04bc7d25abf4b26b8a1bf15a05857e4504981e06572aca83721",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "it-IT-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "5079f029c791c80cfe9b40f6df6302d5e0b0720cb00caeddac71a1a2ae51b8ea",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "ja-JP-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "8c40295cec054bd5de503bb9e41260fcd2c944e4710d64d13d42805eaba5ae1d",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "ja-JP-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "780fb5abcfb6c9234a0a42cbf84ae6d2aec01293578ca03770aa98f59f1a6cfe",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "ko-KR-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "007d21643d8a53bd3547287737921746521bc2e8c33ee52a7264f269aa8c1d7f",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "ko-KR-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "599088a482a7e7539cfca1909971cbb7b39e2ff18bf7c79ea6e926567fb46426",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "nl-NL-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "c81a5dcd56da368c27caba323e7381c0de21079e4d572f94553cb63a9772fb52",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "nl-NL-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "7f10fbeadfd3dddc8570ade027e02c3d3d49b82d7666a84219c346b4bf54334f",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "pl-PL-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "cd2c0cf7fc584525bada4980d8337be011c621f22aae5b4429335689f6dede5c",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "pl-PL-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "2f02c1bdd6664cb437d083d992910506964d9f3136842bc94e5f01945f937d46",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "pt-BR-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "afebeba05c81244f4eb6f8b947c10fd9446dda269a98a3a2b9871b417ad865cb",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "pt-BR-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "ece08a85ad6c74e458162dc9291fd5945d67d80f82d5700d8ab6301bf6e70d27",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "pt-PT-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "6c6253b58c80f1eae102872ab4a7aee05bf767c8aaa57fd55f610be0872073d7",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "pt-PT-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "da46596083ce9258b1fd66a850f95e321f1ba27556acb2a478218921d8abe000",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "sv-SE-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "ffa6ae2f9a7c12463959c09afdbf9b25e44a657407d0e6522306f31cbde61455",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "sv-SE-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "e2f54d3cbf182c50561726204818626aadff60ac2430c6fb0d4070c70014ece7",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "tr-TR-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "d5c3357ca42dac53756cc64b2b6c51e41177e10f74c3b6f7c803e246cf474113",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "tr-TR-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "91b26039eed98e6bb0cc3168febd8ef12a6f8bbcf857b842b93292abff803baa",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "zh-Hans-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "c053402be811cae17b4ff2b6e950d1086d5ce02b4620e2316814629bb822d49d",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "zh-Hans-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "2f8ee318f4d574bc10beac69b2b10cae4c7aa1186385f171863a599bbb079aad",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "zh-Hant-dashboard.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "cccc07aa3b92e75d3b0afd778d58a6a7070cc231c9ac0a0922795cfe42c3814c",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  },
+  {
+    "file": "zh-Hant-sharing.png",
+    "size": [
+      1920,
+      1200
+    ],
+    "sha256": "fe8e8cddf1edc5a8b73637caa44cf2028520dd4bd62cc638d2d191e111b80c76",
+    "source": "KFTRWI API 28 device capture; fictional fixture",
+    "linguistic_review": "NOT TESTED",
+    "marketing_approved": false
+  }
+]

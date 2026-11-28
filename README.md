@@ -41,13 +41,13 @@ Speech dictation uses an available device recognition activity, fills the descri
 
 ## Monetization
 
-Premium pricing, SKU and limits are provisional. The Amazon SDK client and receipt verification service are implemented, with purchase/restore callbacks and server receipt checks. Configuration and Amazon sandbox testing remain incomplete. The default build takes no payment and does not simulate a purchased entitlement. See [Amazon setup](docs/AMAZON_PURCHASING.md). Existing records must stay accessible if Premium becomes unavailable. No ongoing paid AI entitlement is promised.
+Premium pricing, SKU and limits are provisional. The Amazon SDK client and receipt verification service are implemented, with purchase/restore callbacks and server receipt checks. The Cloudflare Worker is deployed and live configuration guards are verified. Amazon catalog credentials and Amazon sandbox testing remain incomplete. The default build takes no payment and does not simulate a purchased entitlement. See [Amazon setup](docs/AMAZON_PURCHASING.md). Existing records must stay accessible if Premium becomes unavailable. No ongoing paid AI entitlement is promised.
 
 ## Current development work
 
 Structured work details, itemised costs, evidence links, recurring schedule completion, sale archiving, ownership estimates and encrypted portable backup have been added. Database version 2 includes a non-destructive migration. Migration and backup tests passed on the connected Fire tablet. See [current validation](docs/MILESTONE_2_VALIDATION.md). Prior delivery reports describe the earlier English/French milestone; they are not proof of all newer source changes. The current application is not production-ready.
 
-Run server checks with `node --test server/amazon-verification.test.mjs` (19 checks passed locally). Android validation uses `./gradlew :app:assembleDebug :app:testDebugUnitTest :app:connectedDebugAndroidTest :app:lintDebug`; connected tests require a compatible device. Build artifacts and local environment files are excluded from Git.
+Run server checks with `node --test server/amazon-verification.test.mjs` (27 verifier and Cloudflare adapter checks passed locally). Android validation uses `./gradlew :app:assembleDebug :app:testDebugUnitTest :app:connectedDebugAndroidTest :app:lintDebug`; connected tests require a compatible device. Build artifacts and local environment files are excluded from Git.
 
 ## Delivery and limitations
 

@@ -26,7 +26,7 @@ Voice is limited to optional description dictation and report-readiness speech. 
 
 ## Purchasing and release
 
-Amazon SDK 3.0.9 purchase/restore callbacks, localized catalog prices and server receipt verification are implemented. Server tests use mocked upstream responses. The default build cannot charge. The owner confirmed no catalog or verification backend is configured. The approved SKU, app public key, server-only shared secret and HTTPS deployment are essential prerequisites to Amazon sandbox/LAT tests. Premium limits and enforcement need final configuration; development workflows remain open for testing. Session-based access requires online verification; signed offline entitlements are absent.
+Amazon SDK 3.0.9 purchase/restore callbacks, localized catalog prices and server receipt verification are implemented. Server tests use mocked upstream responses. The default build cannot charge. The Cloudflare verification backend is deployed; live configuration guards pass. The Amazon catalog and backend Amazon secrets remain unconfigured. The approved SKU, app public key, server-only shared secret and HTTPS deployment are essential prerequisites to Amazon sandbox/LAT tests. Premium limits and enforcement need final configuration; development workflows remain open for testing. Session-based access requires online verification; signed offline entitlements are absent.
 
 Only KFTRWI/API 28 has device evidence. Other Fire/Android versions, phones, portrait layouts, foldables, large fonts, screen readers, performance/crash profiling and low-memory behavior need testing. Unsaved forms can reset on activity recreation. No remote monitoring, analytics, cloud recovery or official vehicle API is configured.
 
