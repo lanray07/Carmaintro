@@ -31,7 +31,7 @@ def collect():
                 path=Path(directory)/name
                 if not include_source(path):continue
                 archive.write(path,path.relative_to(ROOT))
-        for relative in ['deliverables/reports/RELEASE_READINESS.md','deliverables/reports/WORLDWIDE_VALIDATION.md','deliverables/reports/DEVICE_COMPATIBILITY.md','deliverables/reports/SECURITY_REPORT.md','deliverables/reports/VOICE_AND_AI.md','deliverables/localization/coverage.json']:
+        for relative in ['deliverables/reports/RELEASE_READINESS.md','deliverables/reports/WORLDWIDE_VALIDATION.md','deliverables/reports/AMAZON_SANDBOX_VALIDATION.md','deliverables/amazon/amazon.sdktester.json','deliverables/amazon/app-record-plan.json','deliverables/reports/DEVICE_COMPATIBILITY.md','deliverables/reports/SECURITY_REPORT.md','deliverables/reports/VOICE_AND_AI.md','deliverables/localization/coverage.json']:
             path=ROOT/relative
             if path.exists():archive.write(path,path.relative_to(ROOT))
         for path in (DEST/'brand-assets/icons').rglob('*'):
@@ -55,7 +55,7 @@ def collect():
                     tests.append({'source':str(path.relative_to(ROOT)),'tests':int(root.attrib.get('tests',0)),'failures':int(root.attrib.get('failures',0)),'errors':int(root.attrib.get('errors',0)),'skipped':int(root.attrib.get('skipped',0))})
                 except ET.ParseError:
                     tests.append({'source':str(path.relative_to(ROOT)),'status':'FAIL','reason':'Malformed test XML'})
-    device_logs=[DEST/'reports/worldwide-device-tests.log',DEST/'reports/premium-icon-device-tests.log']
+    device_logs=[DEST/'reports/worldwide-device-tests.log',DEST/'reports/premium-icon-device-tests.log',DEST/'reports/amazon-key-regression-device-tests.log']
     device_log=max((path for path in device_logs if path.exists()),key=lambda path:path.stat().st_mtime,default=device_logs[0])
     apk=ROOT/'app/build/outputs/apk/debug/app-debug.apk'
     if device_log.exists() and apk.exists() and device_log.stat().st_mtime>=apk.stat().st_mtime:

@@ -1,0 +1,5 @@
+action=revoked
+configured=true
+price=US$6.54
+premium=false
+message=2131427533

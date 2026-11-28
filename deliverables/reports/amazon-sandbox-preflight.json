@@ -37,5 +37,15 @@
       }
     }
   ],
-  "positive_purchase": "NOT_TESTED_APP_PUBLIC_KEY_UNAVAILABLE"
+  "positive_purchase": "PASSED_REAL_APP_TESTER_RECEIPT_THROUGH_DEPLOYED_SANDBOX_VERIFIER",
+  "device_cases": [
+    "catalog retrieval",
+    "cancel dialog leaves Premium inactive",
+    "successful purchase verified and fulfilled",
+    "restore verified entitlement",
+    "cancelled transaction leaves Premium inactive"
+  ],
+  "device": "KFTRWI / Fire OS API 28",
+  "device_cleanup": "Original User 1, US marketplace, previous catalog and sandbox mode none restored",
+  "deviceValidatedAt": "2026-11-28T08:37:38Z"
 }

@@ -56,7 +56,7 @@ for name,d,fill in LAYERS:
     paths.append(f'<path id="{name}" d="{d}" fill="{color}"{opacity}/>')
 svg='<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 108 108">'+defs+'<path fill="url(#bg)" d="M0 0 L108 0 L108 108 L0 108Z"/><g transform="translate(3.24 3.24) scale(.94)">'+''.join(paths)+'</g></svg>\n'
 (OUT/'carmaintro-premium-master.svg').write_text(svg,encoding='utf-8')
-for size in [1024,512,192,96,48]:png(size*2).resize((size,size),Image.Resampling.LANCZOS).save(OUT/f'carmaintro-premium-{size}.png')
+for size in [1024,512,192,114,96,48]:png(size*2).resize((size,size),Image.Resampling.LANCZOS).save(OUT/f'carmaintro-premium-{size}.png')
 diamond='M3 8 L7 3 L17 3 L21 8 L12 22 Z M3 8 L21 8 M7 3 L9 8 L12 22 L15 8 L17 3'
 (OUT/'premium-diamond.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="256" height="256"><path d="'+diamond+'" fill="none" stroke="#99712B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>\n',encoding='utf-8')
 
@@ -83,4 +83,4 @@ outer=LAYERS[0][1]+' '+LAYERS[1][1]+' '+LAYERS[2][1]
 path(g,outer,'#FFFFFF').set(f'{{{ANDROID}}}fillType','evenOdd')
 path(g,LAYERS[7][1]+' '+LAYERS[9][1]+' '+LAYERS[10][1],'#FFFFFF').set(f'{{{ANDROID}}}fillType','evenOdd');save(mono,'ic_brand_monochrome_premium.xml')
 (OUT/'DESIGN.md').write_text('# Carmaintro premium icon v2\n\nOriginal vector-first artwork: ivory vehicle, teal enamel front and warm-gold history document on deep navy. The document is a record motif, not a verification badge. No text, stock assets or third-party logo is used. SVG, Android adaptive layers, monochrome mask and PNGs share the same paths. No image-generation model was used.\n\nThe app store PNG is full-bleed and opaque; the launcher applies its own mask. Existing v1 master assets are retained.\n',encoding='utf-8')
-print('Exported premium v2 SVG, Android layers and five PNG sizes.')
+print('Exported premium v2 SVG, Android layers and six PNG sizes.')
