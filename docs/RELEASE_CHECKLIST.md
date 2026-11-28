@@ -6,7 +6,7 @@ Checked items cover their stated scope only. The full master brief and public pr
 
 - [x] Database v1-to-v2 migration and encrypted portable backup/restore regressions.
 - [x] Original adaptive/themed icon and premium listing icons.
-- [x] Structural localization: 227 source strings, 22 regional targets, 17 languages; native worldwide UI/PDF regression fixtures.
+- [x] Structural localization: 228 source strings, 22 regional targets, 17 languages; native worldwide UI/PDF regression fixtures.
 - [x] Resale release fixtures: three actual native PDF/CSV pairs, 21 pages, privacy, mixed-currency totals, selected photo, schedule units, evidence links and repeated disclosure checks.
 - [x] Physical Fire API 28 regression: 13 passing tests; report and actual sandbox-restore targeted checks also passed.
 - [x] JVM tests, Android lint, 43 Node verifier/Worker tests and three delivery privacy checks passed locally.
@@ -28,8 +28,10 @@ Evidence: `deliverables/reports/LAT_RELEASE_VALIDATION.md`, `AMAZON_SANDBOX_VALI
 - [x] 0.2.2 isolated QA: 14 device tests, including report settings/preview recreation, 22 locale targets and backup/migration regressions.
 - [x] Signed 0.2.2/code 4 uploaded, download-back hash matched and Test 1 shows Test in-progress.
 - [x] Amazon-distributed 0.2.2: in-place update, seven preflight checks, one approved reacquisition, two manual Restores and two cold process restarts.
-- [ ] Remaining LAT matrix: actual provider duplicate callbacks/multi-page receipts; pending parent approval and account switching (no additional account/profile available).
-- [ ] Approved Premium limits and complete enforcement; development workflows remain available without final gating.
+- [ ] Actual provider duplicate callbacks/multi-page receipt streams remain unforced; deterministic production-helper tests cover their boundaries.
+- [ ] Deferred by owner: account-switch testing; Amazon Kids parent approval also remains untested because no profile is available. No additional test account is required to continue development.
+- [x] Owner-approved Premium policy v1 and candidate enforcement, with four JVM policy tests and three physical free-path/database checks.
+- [ ] Verify approved paid actions in the Amazon-distributed policy build; publication remains pending.
 - [ ] Owner signing-key/password backup that survives loss of the current Windows account/profile.
 - [ ] Owner-approved published privacy policy, controller identity and applicable regional disclosures. Billing IDs/receipts are disclosed as collected in LAT metadata.
 - [ ] Human automotive terminology review, screen readers, large fonts, portrait and broader supported-device QA. Console-selected compatibility is not device-test certification.

@@ -102,7 +102,7 @@
     <string name="language">لغة التطبيق</string>
     <string name="system_language">لغة الجهاز</string>
     <string name="dark_mode">المظهر الداكن</string>
-    <string name="spoken_feedback">قراءة ملخص التقرير بصوت عالٍ</string>
+    <string name="spoken_feedback">الإعلان عن جاهزية التقرير</string>
     <string name="tts_unavailable">القراءة الصوتية غير متاحة لهذه اللغة على هذا الجهاز.</string>
     <string name="privacy">تبقى السجلات على الجهاز. لا إعلانات ولا تحليلات ولا رفع سحابي. النسخ الاحتياطي لنظام Android معطل. ملفات PDF المحفوظة أو المشتركة تغادر مساحة التطبيق.</string>
     <string name="delete_all">حذف جميع البيانات المحلية</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">حفظ خيارات المشاركة</string>
     <string name="load_report_settings">تحميل خيارات المشاركة المحفوظة</string>
     <string name="replace_document">استبدال المستند</string>
+    <string name="premium_access_note">تشمل النسخة المجانية مركبة واحدة ومعاينة التقارير. يتيح Premium إضافة مركبات أخرى وتصدير PDF وCSV وإنشاء نسخ احتياطية مشفرة. تظل السجلات الحالية واستعادة النسخ الاحتياطية متاحة دون Premium.</string>
 </resources>

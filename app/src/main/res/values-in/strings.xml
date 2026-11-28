@@ -102,7 +102,7 @@
     <string name="language">Bahasa aplikasi</string>
     <string name="system_language">Bahasa perangkat</string>
     <string name="dark_mode">Tampilan gelap</string>
-    <string name="spoken_feedback">Bacakan ringkasan laporan</string>
+    <string name="spoken_feedback">Umumkan laporan siap</string>
     <string name="tts_unavailable">Pembacaan tidak tersedia untuk bahasa ini di perangkat ini.</string>
     <string name="privacy">Catatan tetap di perangkat. Tanpa iklan, analitik, atau unggahan cloud. Cadangan Android dinonaktifkan. PDF yang disimpan atau dibagikan keluar dari penyimpanan aplikasi.</string>
     <string name="delete_all">Hapus semua data lokal</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">Simpan pilihan berbagi</string>
     <string name="load_report_settings">Muat pilihan berbagi tersimpan</string>
     <string name="replace_document">Ganti dokumen</string>
+    <string name="premium_access_note">Versi gratis mencakup satu kendaraan dan pratinjau laporan. Premium menambahkan kendaraan lainnya, ekspor PDF/CSV, dan pembuatan cadangan terenkripsi. Catatan yang sudah ada dan pemulihan cadangan tetap tersedia tanpa Premium.</string>
 </resources>

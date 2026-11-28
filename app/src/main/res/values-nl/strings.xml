@@ -102,7 +102,7 @@
     <string name="language">App-taal</string>
     <string name="system_language">Apparaattaal</string>
     <string name="dark_mode">Donkere weergave</string>
-    <string name="spoken_feedback">Rapportsamenvatting voorlezen</string>
+    <string name="spoken_feedback">Melden dat het rapport klaar is</string>
     <string name="tts_unavailable">Voorlezen is op dit apparaat niet beschikbaar voor deze taal.</string>
     <string name="privacy">Gegevens blijven op dit apparaat. Geen reclame, analyses of cloudupload. Android-back-up staat uit. Opgeslagen of gedeelde PDFs verlaten de app-opslag.</string>
     <string name="delete_all">Alle lokale gegevens verwijderen</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">Deelkeuzes opslaan</string>
     <string name="load_report_settings">Opgeslagen deelkeuzes laden</string>
     <string name="replace_document">Document vervangen</string>
+    <string name="premium_access_note">Gratis omvat één voertuig en rapportvoorbeelden. Premium voegt meer voertuigen, PDF-/CSV-export en het maken van versleutelde back-ups toe. Bestaande gegevens en het herstellen van back-ups blijven zonder Premium beschikbaar.</string>
 </resources>

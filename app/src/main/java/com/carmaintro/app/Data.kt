@@ -63,6 +63,11 @@ class Converters {
     @Query("SELECT * FROM Schedule ORDER BY dueDate") fun schedules(): Flow<List<Schedule>>
     @Query("SELECT * FROM Attachment ORDER BY name") fun attachments(): Flow<List<Attachment>>
     @Upsert suspend fun save(vehicle: Vehicle)
+    @Query("SELECT COUNT(*) FROM Vehicle") suspend fun vehicleCount():Int
+    @Transaction suspend fun saveVehicleWithPolicy(vehicle:Vehicle,verifiedPremium:Boolean) {
+        if(vehicleById(vehicle.id)==null) PremiumPolicy.requireAccess(PremiumAction.ADD_VEHICLE,verifiedPremium,vehicleCount())
+        save(vehicle)
+    }
     @Upsert suspend fun upsertEntry(entry: LogEntry)
     @Upsert suspend fun save(schedule: Schedule)
     @Upsert suspend fun upsertAttachment(attachment: Attachment)

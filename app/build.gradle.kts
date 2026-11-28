@@ -1,3 +1,5 @@
+import java.net.URI
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -11,8 +13,8 @@ android {
         applicationId = "com.carmaintro.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 4
-        versionName = "0.2.2"
+        versionCode = 5
+        versionName = "0.2.3"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         fun configured(name:String,fallback:String="")=providers.gradleProperty(name).orNull.orEmpty().ifBlank {fallback}.also { require(it.matches(Regex("[A-Za-z0-9._:/-]*"))) }
         val environment=configured("carmaintro.amazonEnvironment","sandbox")
@@ -22,9 +24,13 @@ android {
             "lat" -> "https://carmaintro-amazon-lat-verification.lanraybanks.workers.dev/verify-amazon"
             else -> ""
         }
+        val verificationUrl=configured("carmaintro.verificationUrl",verificationDefault)
+        if(environment=="production") require(runCatching {URI(verificationUrl).let {
+            it.scheme=="https" && !it.host.isNullOrBlank() && it.userInfo==null && it.host !in setOf("carmaintro-amazon-verification.lanraybanks.workers.dev","carmaintro-amazon-lat-verification.lanraybanks.workers.dev")
+        }}.getOrDefault(false)) {"Production requires an explicit HTTPS production verifier; sandbox/LAT hosts are forbidden"}
         buildConfigField("String","AMAZON_ENVIRONMENT","\"$environment\"")
         buildConfigField("String","AMAZON_SKU","\"${configured("carmaintro.amazonSku","carmaintro_premium_lifetime")}\"")
-        buildConfigField("String","AMAZON_VERIFICATION_URL","\"${configured("carmaintro.verificationUrl",verificationDefault)}\"")
+        buildConfigField("String","AMAZON_VERIFICATION_URL","\"$verificationUrl\"")
     }
     buildFeatures { compose = true; buildConfig = true }
     bundle { language { enableSplit = false } }

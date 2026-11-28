@@ -19,7 +19,7 @@ These helper tests do not establish that Amazon delivered duplicate callbacks, m
 
 ## Unavailable provider scenarios
 
-The owner confirmed no second Amazon account or Amazon Kids profile is available. Real in-session account switching and parent-approval/pending purchases remain untested. Do not infer these results from the helper tests or App Tester simulations. No additional account or child profile was created.
+The owner confirmed no second Amazon account or Amazon Kids profile is available. Real in-session account switching and parent-approval/pending purchases remain untested. Do not infer these results from the helper tests or App Tester simulations. No additional account or child profile was created. On 28 November 2026 the owner explicitly deferred second-account work and requested progress with the next steps; no further account setup is required for ongoing development.
 
 ## Reacquisition
 

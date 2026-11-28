@@ -107,7 +107,7 @@
     <string name="language">Langue de l’application</string>
     <string name="system_language">Langue de l’appareil</string>
     <string name="dark_mode">Apparence sombre</string>
-    <string name="spoken_feedback">Lire le résumé du rapport</string>
+    <string name="spoken_feedback">Annoncer que le rapport est prêt</string>
     <string name="tts_unavailable">La synthèse vocale est indisponible pour cette langue sur cet appareil.</string>
     <string name="privacy">Vos données restent sur cet appareil. Aucune publicité, analyse d’usage ou transmission au cloud. La sauvegarde Android est désactivée. Les PDF enregistrés ou partagés quittent le stockage de l’application.</string>
     <string name="delete_all">Supprimer toutes les données locales</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">Enregistrer les choix de partage</string>
     <string name="load_report_settings">Charger les choix de partage enregistrés</string>
     <string name="replace_document">Remplacer le document</string>
+    <string name="premium_access_note">La version gratuite inclut un véhicule et les aperçus des rapports. Premium ajoute des véhicules, les exports PDF/CSV et la création de sauvegardes chiffrées. Les données existantes et la restauration restent accessibles sans Premium.</string>
 </resources>

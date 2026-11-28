@@ -102,7 +102,7 @@
     <string name="language">Język aplikacji</string>
     <string name="system_language">Język urządzenia</string>
     <string name="dark_mode">Ciemny wygląd</string>
-    <string name="spoken_feedback">Odczytaj podsumowanie raportu</string>
+    <string name="spoken_feedback">Odczytaj informację o gotowości raportu</string>
     <string name="tts_unavailable">Odczyt jest niedostępny dla tego języka na urządzeniu.</string>
     <string name="privacy">Dane pozostają na urządzeniu. Bez reklam, analityki i wysyłania do chmury. Kopia Androida jest wyłączona. Zapisane i udostępnione PDF-y opuszczają pamięć aplikacji.</string>
     <string name="delete_all">Usuń wszystkie dane lokalne</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">Zapisz wybór udostępniania</string>
     <string name="load_report_settings">Wczytaj zapisany wybór udostępniania</string>
     <string name="replace_document">Zastąp dokument</string>
+    <string name="premium_access_note">Wersja bezpłatna obejmuje jeden pojazd i podgląd raportów. Premium dodaje kolejne pojazdy, eksport PDF/CSV i tworzenie zaszyfrowanych kopii zapasowych. Istniejące dane i przywracanie pozostają dostępne bez Premium.</string>
 </resources>

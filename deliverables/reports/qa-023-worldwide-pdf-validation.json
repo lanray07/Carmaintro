@@ -1,0 +1,200 @@
+[
+  {
+    "locale": "en-GB",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "en-US",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "en-AU",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "fr-FR",
+    "pages": 4,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "fr-CA",
+    "pages": 4,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "es-ES",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "es-419",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "de-DE",
+    "pages": 4,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "it-IT",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "pt-BR",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "pt-PT",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "nl-NL",
+    "pages": 4,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "pl-PL",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "ar",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "hi-IN",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "ja-JP",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "ko-KR",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "zh-Hans",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "zh-Hant",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "tr-TR",
+    "pages": 4,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "id-ID",
+    "pages": 4,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  },
+  {
+    "locale": "sv-SE",
+    "pages": 3,
+    "privacy": "PASS",
+    "page_bounds": "PASS",
+    "native_rendering": "PASS",
+    "linguistic_review": "NOT TESTED",
+    "visual_review": "NOT TESTED"
+  }
+]

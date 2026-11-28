@@ -1,0 +1,14 @@
+{
+  "versionName": "0.2.3",
+  "versionCode": 5,
+  "submittedApkSha256": "c29f425e5bc1ce29af2629b3877b44a4b3260e0267beafe3fb8ba994a21043d7",
+  "downloadedApkSha256": "c29f425e5bc1ce29af2629b3877b44a4b3260e0267beafe3fb8ba994a21043d7",
+  "downloadBackComparison": "PASS_EXACT_SHA256_MATCH",
+  "ownerCertificateSha256": "e50bf5015b9cab40ea0c076fe890ef65548fbada8b81bc9ecd13aa1750ecfd96",
+  "signatureVerification": "PASS",
+  "releaseBuild": "PASS",
+  "releaseId": "amzn1.devportal.apprelease.60c25c8423a2448eb8e9ff1c648f34e9",
+  "track": "Test 1",
+  "trackStatus": "TEST_IN_PROGRESS",
+  "distributedPaidPath": "PENDING"
+}

@@ -102,7 +102,7 @@
     <string name="language">Appspråk</string>
     <string name="system_language">Enhetens språk</string>
     <string name="dark_mode">Mörkt utseende</string>
-    <string name="spoken_feedback">Läs upp rapportsammanfattning</string>
+    <string name="spoken_feedback">Läs upp att rapporten är klar</string>
     <string name="tts_unavailable">Uppläsning saknas för detta språk på enheten.</string>
     <string name="privacy">Uppgifter stannar på enheten. Ingen reklam, analys eller molnuppladdning. Android-säkerhetskopiering är avstängd. Sparade eller delade PDF-filer lämnar appens lagring.</string>
     <string name="delete_all">Radera alla lokala data</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">Spara delningsval</string>
     <string name="load_report_settings">Läs in sparade delningsval</string>
     <string name="replace_document">Ersätt dokument</string>
+    <string name="premium_access_note">Gratisversionen omfattar ett fordon och förhandsvisning av rapporter. Premium ger fler fordon, PDF-/CSV-export och möjlighet att skapa krypterade säkerhetskopior. Befintliga uppgifter och återställning är tillgängliga utan Premium.</string>
 </resources>

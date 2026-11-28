@@ -1,0 +1,25 @@
+{
+  "scope": "Gradle configuration only; no production deployment or real endpoint claimed",
+  "results": [
+    {
+      "case": "missing endpoint",
+      "expectedConfigurationAccepted": false,
+      "passed": true
+    },
+    {
+      "case": "sandbox host",
+      "expectedConfigurationAccepted": false,
+      "passed": true
+    },
+    {
+      "case": "LAT host",
+      "expectedConfigurationAccepted": false,
+      "passed": true
+    },
+    {
+      "case": "distinct HTTPS host, syntax only",
+      "expectedConfigurationAccepted": true,
+      "passed": true
+    }
+  ]
+}

@@ -102,7 +102,7 @@
     <string name="language">ऐप की भाषा</string>
     <string name="system_language">डिवाइस की भाषा</string>
     <string name="dark_mode">गहरा रंग रूप</string>
-    <string name="spoken_feedback">रिपोर्ट का सारांश पढ़कर सुनाएँ</string>
+    <string name="spoken_feedback">रिपोर्ट तैयार होने की सूचना सुनाएँ</string>
     <string name="tts_unavailable">इस डिवाइस पर इस भाषा में पढ़कर सुनाना उपलब्ध नहीं है।</string>
     <string name="privacy">रिकॉर्ड डिवाइस पर रहते हैं। विज्ञापन, विश्लेषण या क्लाउड अपलोड नहीं होता। Android बैकअप बंद है। सहेजे या साझा किए PDF ऐप के भंडार से बाहर जाते हैं।</string>
     <string name="delete_all">सभी स्थानीय डेटा मिटाएँ</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">साझा करने के विकल्प सहेजें</string>
     <string name="load_report_settings">सहेजे साझाकरण विकल्प लोड करें</string>
     <string name="replace_document">दस्तावेज़ बदलें</string>
+    <string name="premium_access_note">मुफ़्त संस्करण में एक वाहन और रिपोर्ट का पूर्वावलोकन शामिल है। Premium से अधिक वाहन, PDF/CSV निर्यात और एन्क्रिप्टेड बैकअप बनाना उपलब्ध होता है। मौजूदा रिकॉर्ड और बैकअप बहाल करना Premium के बिना भी उपलब्ध रहते हैं।</string>
 </resources>

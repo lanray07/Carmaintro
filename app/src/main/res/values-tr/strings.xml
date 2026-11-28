@@ -102,7 +102,7 @@
     <string name="language">Uygulama dili</string>
     <string name="system_language">Cihaz dili</string>
     <string name="dark_mode">Koyu görünüm</string>
-    <string name="spoken_feedback">Rapor özetini sesli oku</string>
+    <string name="spoken_feedback">Raporun hazır olduğunu seslendir</string>
     <string name="tts_unavailable">Bu cihazda bu dil için sesli okuma yok.</string>
     <string name="privacy">Kayıtlar cihazda kalır. Reklam, analiz veya bulut yüklemesi yoktur. Android yedeklemesi kapalıdır. Kaydedilen veya paylaşılan PDF’ler uygulama alanından çıkar.</string>
     <string name="delete_all">Tüm yerel verileri sil</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">Paylaşım seçimlerini kaydet</string>
     <string name="load_report_settings">Kayıtlı paylaşım seçimlerini yükle</string>
     <string name="replace_document">Belgeyi değiştir</string>
+    <string name="premium_access_note">Ücretsiz sürüm bir araç ve rapor önizlemelerini içerir. Premium ile daha fazla araç, PDF/CSV dışa aktarma ve şifreli yedek oluşturma sunulur. Mevcut kayıtlar ve yedek geri yükleme Premium olmadan da kullanılabilir.</string>
 </resources>

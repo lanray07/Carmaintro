@@ -1,0 +1,20 @@
+{
+  "versionName": "0.2.3",
+  "versionCode": 5,
+  "applicationId": "com.carmaintro.app.qa",
+  "deviceModel": "KFTRWI",
+  "androidApi": 28,
+  "deviceTests": 22,
+  "failures": 0,
+  "jvmTests": 40,
+  "androidLint": "PASS",
+  "qaApkSha256": "7ec15d0dfac4bfd73e1c2364737fe545dd300d8df0adb8052a179a06c0d6b7a6",
+  "testApkSha256": "a05e4168741365e07aae02e70083719748054ef4a0289fe8a46f9a7d11aef11d",
+  "localization": {
+    "sourceStrings": 228,
+    "regionalTargets": 22,
+    "languages": 17,
+    "humanReview": "DRAFT_NOT_CERTIFIED"
+  },
+  "scope": "Isolated QA app; purchasing unconfigured. Paid UI needs Amazon-distributed verification. Phone-width case constrains a component on the tablet; not phone hardware certification."
+}

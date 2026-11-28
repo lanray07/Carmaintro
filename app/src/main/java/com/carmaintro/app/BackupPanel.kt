@@ -17,12 +17,16 @@ import kotlinx.coroutines.withContext
 @Composable fun BackupPanel() {
     val context=LocalContext.current
     val scope=rememberCoroutineScope()
+    val purchases=remember(context) {AmazonPurchases.get(context)}
+    var premiumRequired by remember {mutableStateOf(false)}
+    fun canCreate():Boolean=PremiumPolicy.allows(PremiumAction.CREATE_BACKUP,purchases.state.value.premium).also {if(!it) premiumRequired=true}
     var mode by remember {mutableStateOf<String?>(null)}
     var password by remember {mutableStateOf("")}
     var uri by remember {mutableStateOf<android.net.Uri?>(null)}
     var busy by remember {mutableStateOf(false)}
     var message by remember {mutableStateOf<String?>(null)}
     fun execute(target:android.net.Uri,restore:Boolean) {
+        if(!restore && !canCreate()) {password="";mode=null;return}
         busy=true
         val pass=password.toCharArray();password="";mode=null
         scope.launch {
@@ -37,12 +41,13 @@ import kotlinx.coroutines.withContext
     Column(verticalArrangement=Arrangement.spacedBy(8.dp)) {
         Text(s(R.string.encrypted_backup),style=MaterialTheme.typography.titleLarge)
         Text(s(R.string.backup_note),style=MaterialTheme.typography.bodySmall)
-        Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {OutlinedButton(enabled=!busy,onClick={mode="export"}) {Text(s(R.string.create_backup))};OutlinedButton(enabled=!busy,onClick={open.launch(arrayOf("*/*"))}) {Text(s(R.string.restore_backup))}}
+        Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {OutlinedButton(enabled=!busy,onClick={if(canCreate()) mode="export"}) {Text(s(R.string.create_backup))};OutlinedButton(enabled=!busy,onClick={open.launch(arrayOf("*/*"))}) {Text(s(R.string.restore_backup))}}
         if(busy) CircularProgressIndicator()
         message?.let {Text(it)}
     }
+    if(premiumRequired) PremiumRequiredDialog {premiumRequired=false}
     if(mode!=null) AlertDialog(onDismissRequest={password="";mode=null;uri=null},title={Text(s(if(mode=="restore") R.string.restore_backup else R.string.create_backup))},text={Column(verticalArrangement=Arrangement.spacedBy(12.dp)) {
         Text(s(R.string.backup_password_note));OutlinedTextField(password,onValueChange={password=it},label={Text(s(R.string.backup_password))},visualTransformation=PasswordVisualTransformation(),singleLine=true,modifier=Modifier.fillMaxWidth())
         if(mode=="restore") Text(s(R.string.restore_replace_warning),color=MaterialTheme.colorScheme.error)
-    }},confirmButton={Button(enabled=password.length in 12..256,onClick={if(mode=="restore") execute(requireNotNull(uri),true) else create.launch("Carmaintro-encrypted-backup.crmbackup")}) {Text(s(if(mode=="restore") R.string.restore_backup else R.string.create_backup))}},dismissButton={TextButton(onClick={password="";mode=null;uri=null}) {Text(s(R.string.cancel))}})
+    }},confirmButton={Button(enabled=password.length in 12..256,onClick={if(mode=="restore") execute(requireNotNull(uri),true) else if(canCreate()) create.launch("Carmaintro-encrypted-backup.crmbackup")}) {Text(s(if(mode=="restore") R.string.restore_backup else R.string.create_backup))}},dismissButton={TextButton(onClick={password="";mode=null;uri=null}) {Text(s(R.string.cancel))}})
 }

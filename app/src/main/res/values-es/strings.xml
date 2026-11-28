@@ -102,7 +102,7 @@
     <string name="language">Idioma de la aplicación</string>
     <string name="system_language">Idioma del dispositivo</string>
     <string name="dark_mode">Aspecto oscuro</string>
-    <string name="spoken_feedback">Leer el resumen del informe en voz alta</string>
+    <string name="spoken_feedback">Anunciar que el informe está listo</string>
     <string name="tts_unavailable">La lectura en voz alta no está disponible para este idioma en este dispositivo.</string>
     <string name="privacy">Los registros permanecen en este dispositivo. Sin publicidad, analítica ni carga en la nube. La copia de Android está desactivada. Los PDF guardados o compartidos salen del almacenamiento de la aplicación.</string>
     <string name="delete_all">Eliminar todos los datos locales</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">Guardar opciones de uso compartido</string>
     <string name="load_report_settings">Cargar opciones de uso compartido guardadas</string>
     <string name="replace_document">Reemplazar documento</string>
+    <string name="premium_access_note">La versión gratuita incluye un vehículo y vistas previas de informes. Premium añade más vehículos, exportaciones PDF/CSV y copias de seguridad cifradas. Los registros existentes y la restauración siguen disponibles sin Premium.</string>
 </resources>

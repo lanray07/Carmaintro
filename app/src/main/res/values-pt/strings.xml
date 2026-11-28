@@ -102,7 +102,7 @@
     <string name="language">Idioma do aplicação</string>
     <string name="system_language">Idioma do dispositivo</string>
     <string name="dark_mode">Aparência escura</string>
-    <string name="spoken_feedback">Ler resumo do relatório em voz alta</string>
+    <string name="spoken_feedback">Anunciar que o relatório está pronto</string>
     <string name="tts_unavailable">A leitura em voz alta não está disponível para este idioma neste dispositivo.</string>
     <string name="privacy">Seus dados ficam neste dispositivo. Sem anúncios, análise de uso ou envio para a nuvem. O backup do Android está desativado. PDFs guardados ou partilhados saem do armazenamento do aplicação.</string>
     <string name="delete_all">Excluir todos os dados locais</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">Guardar escolhas de partilha</string>
     <string name="load_report_settings">Carregar escolhas de partilha guardadas</string>
     <string name="replace_document">Substituir documento</string>
+    <string name="premium_access_note">A versão gratuita inclui um veículo e pré-visualizações dos relatórios. Premium acrescenta mais veículos, exportações PDF/CSV e a criação de cópias de segurança encriptadas. Os registos existentes e o restauro continuam disponíveis sem Premium.</string>
 </resources>

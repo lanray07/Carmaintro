@@ -24,3 +24,5 @@ local.properties
 tmp/
 output/amazon-sandbox/
 output/pdf/qa-022*/
+output/pdf/qa-023*/
+output/report-accessibility/

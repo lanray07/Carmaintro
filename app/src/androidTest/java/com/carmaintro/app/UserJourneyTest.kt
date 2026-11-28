@@ -29,7 +29,7 @@ class UserJourneyTest {
             ui.onNodeWithText("Manufacturer").performTextInput("Example")
             ui.onNodeWithText("Model").performTextInput("Tourer")
             ui.onNodeWithText("Save").performClick()
-            ui.waitUntil(10000) { ui.onAllNodesWithText("Fictional journey vehicle").fetchSemanticsNodes().isNotEmpty() }
+            ui.waitUntil(10000) { ui.onAllNodesWithText("Add record").fetchSemanticsNodes().isNotEmpty() && ui.onAllNodesWithText("Vehicle nickname").fetchSemanticsNodes().isEmpty() }
             id=runBlocking { dao.vehicles().first().first {it.name=="Fictional journey vehicle"}.id }
             ui.onNodeWithText("Add record").performScrollTo().performClick()
             val recognition=android.content.Intent(android.speech.RecognizerIntent.ACTION_RECOGNIZE_SPEECH)

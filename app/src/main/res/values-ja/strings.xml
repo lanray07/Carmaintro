@@ -102,7 +102,7 @@
     <string name="language">アプリの言語</string>
     <string name="system_language">端末の言語</string>
     <string name="dark_mode">ダーク表示</string>
-    <string name="spoken_feedback">レポート概要を読み上げる</string>
+    <string name="spoken_feedback">レポートの準備完了を読み上げる</string>
     <string name="tts_unavailable">この端末では、この言語の読み上げを利用できません。</string>
     <string name="privacy">記録は端末内に保存されます。広告、利用分析、クラウド送信はありません。Androidのバックアップは無効です。保存・共有したPDFはアプリの保管領域から外に出ます。</string>
     <string name="delete_all">すべての端末内データを削除</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">共有設定を保存</string>
     <string name="load_report_settings">保存した共有設定を読み込む</string>
     <string name="replace_document">書類を差し替え</string>
+    <string name="premium_access_note">無料版では車両1台とレポートのプレビューを利用できます。Premiumでは車両の追加、PDF・CSVの書き出し、暗号化バックアップの作成が可能です。既存の記録とバックアップの復元はPremiumなしでも利用できます。</string>
 </resources>

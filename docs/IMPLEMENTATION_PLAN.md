@@ -23,10 +23,24 @@ The user's latest instruction makes the Vehicle Resale History Report the first 
 - Original lifestyle artwork, localized real-device screenshots, verified metadata and store requirements.
 - Accessibility, security, performance and multi-device release validation, approved signing and submission.
 
-## Architecture
+## Architecture — current
 
-Single Android Gradle app module with separated domain, Room data, PDF renderer, encrypted document vault and Compose UI. Room Flow feeds the ViewModel. Core storage is local; no network permission, backend, account, ad SDK, analytics, API key or Google Play dependency. PDF renderer can only see the filtered report snapshot. Database version 1 schema is exported; future changes require explicit migrations (no destructive fallback).
+Single native Kotlin/Compose Android app module. Room v2 stores structured vehicle data and exports migration schemas; v1-to-v2 migration has physical-device evidence. Domain calculations, report snapshots, PDF/CSV exporters, encrypted document storage and portable backup are separate modules within the app. Database changes require non-destructive migrations.
 
-## Provisional decisions
+The app uses INTERNET for Amazon purchasing and HTTPS receipt verification. There is no app account, advertising SDK, product analytics, Google Play dependency, remote AI or official vehicle lookup. Vehicle data and documents stay local unless the user explicitly saves/shares an export or uses an external speech provider. Amazon billing sends only account/receipt/SKU identifiers to a separate Cloudflare verifier. Sandbox, private LAT and production verification modes are distinct.
 
-Brand, palette, one-time Premium pricing, SKU and tier limits are proposals. No real purchasing is enabled. No assertion of trademark clearance, current legal compliance, official vehicle API authorization, global compatibility or commercial demand is made.
+`qa` is an isolated application ID with purchasing unconfigured. It supports physical report/workflow instrumentation without replacing the Amazon-installed app. Owner signing material remains outside the repository.
+
+## Current release position
+
+Amazon private LAT 0.2.2/code 4 passed in-place installation, verified reacquisition, repeated Restore and cold-start recovery. This is not public production approval. The original icon, SKU and GBP 4.99 one-time base price are configured. Premium policy v1 is now owner approved and implemented in candidate 0.2.3, with distributed paid-path QA still pending. Public policy/controller details, owner signing backup and public submission authorization remain separate release dependencies.
+
+On 28 November 2026, the owner deferred second-account testing and asked to progress. Account-switch and Amazon Kids parent-approval scenarios remain untested and documented; no additional account is required to continue development.
+
+## Next implementation sequence
+
+1. Resale preview accessibility: portrait, large text, long translations, RTL, reachable export controls and usable page area.
+2. Close remaining first-use, record-editing and document workflows; retain existing data when entitlement verification is unavailable.
+3. Prepare reviewable Premium enforcement and public privacy configuration, then obtain only the essential owner decisions needed to activate them.
+4. Finish localized store assets and wording review, broader device/voice/accessibility checks and production verification configuration.
+5. Production submission only after explicit owner authorization and documented remaining limitations.

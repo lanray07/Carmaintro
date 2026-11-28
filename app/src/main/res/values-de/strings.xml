@@ -102,7 +102,7 @@
     <string name="language">App-Sprache</string>
     <string name="system_language">Gerätesprache</string>
     <string name="dark_mode">Dunkle Darstellung</string>
-    <string name="spoken_feedback">Berichtszusammenfassung vorlesen</string>
+    <string name="spoken_feedback">Berichtsbereitschaft ansagen</string>
     <string name="tts_unavailable">Vorlesen ist für diese Sprache auf diesem Gerät nicht verfügbar.</string>
     <string name="privacy">Ihre Daten bleiben auf diesem Gerät. Keine Werbung, Analyse oder Cloud-Uploads. Android-Sicherung ist deaktiviert. Gespeicherte oder geteilte PDFs verlassen den App-Speicher.</string>
     <string name="delete_all">Alle lokalen Daten löschen</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">Freigabeauswahl speichern</string>
     <string name="load_report_settings">Gespeicherte Freigabeauswahl laden</string>
     <string name="replace_document">Dokument ersetzen</string>
+    <string name="premium_access_note">Kostenlos sind ein Fahrzeug und Berichtsvorschauen enthalten. Premium bietet weitere Fahrzeuge, PDF-/CSV-Exporte und das Erstellen verschlüsselter Sicherungen. Vorhandene Einträge und das Wiederherstellen bleiben ohne Premium verfügbar.</string>
 </resources>

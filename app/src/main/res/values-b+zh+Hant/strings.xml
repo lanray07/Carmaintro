@@ -102,7 +102,7 @@
     <string name="language">應用語言</string>
     <string name="system_language">裝置語言</string>
     <string name="dark_mode">深色外觀</string>
-    <string name="spoken_feedback">朗讀報告摘要</string>
+    <string name="spoken_feedback">播報報告已準備就緒</string>
     <string name="tts_unavailable">此裝置不支援該語言的朗讀。</string>
     <string name="privacy">記錄儲存在本機，無廣告、使用分析或雲端上傳。Android 備份已禁用。儲存或分享的 PDF 會離開應用儲存空間。</string>
     <string name="delete_all">刪除全部本地資料</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">儲存分享選項</string>
     <string name="load_report_settings">載入已儲存的分享選項</string>
     <string name="replace_document">取代檔案</string>
+    <string name="premium_access_note">免費版支援一輛車及報告預覽。Premium 支援新增更多車輛、匯出 PDF/CSV 及建立加密備份。無需 Premium 也可存取現有紀錄及還原備份。</string>
 </resources>

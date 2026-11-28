@@ -102,7 +102,7 @@
     <string name="language">Lingua dell’app</string>
     <string name="system_language">Lingua del dispositivo</string>
     <string name="dark_mode">Aspetto scuro</string>
-    <string name="spoken_feedback">Leggi ad alta voce il riepilogo del rapporto</string>
+    <string name="spoken_feedback">Annuncia che il rapporto è pronto</string>
     <string name="tts_unavailable">La lettura vocale non è disponibile per questa lingua su questo dispositivo.</string>
     <string name="privacy">I dati restano sul dispositivo. Nessuna pubblicità, analisi o caricamento nel cloud. Il backup Android è disattivato. I PDF salvati o condivisi escono dall’archivio dell’app.</string>
     <string name="delete_all">Elimina tutti i dati locali</string>
@@ -226,4 +226,5 @@
     <string name="save_report_settings">Salva scelte di condivisione</string>
     <string name="load_report_settings">Carica scelte di condivisione salvate</string>
     <string name="replace_document">Sostituisci documento</string>
+    <string name="premium_access_note">La versione gratuita include un veicolo e le anteprime dei rapporti. Premium aggiunge altri veicoli, esportazioni PDF/CSV e la creazione di backup cifrati. I dati esistenti e il ripristino restano disponibili senza Premium.</string>
 </resources>

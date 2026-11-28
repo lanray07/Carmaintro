@@ -1,5 +1,12 @@
 [
   {
+    "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.ExportTests.xml",
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  {
     "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.WorkflowTests.xml",
     "tests": 6,
     "failures": 0,
@@ -14,14 +21,7 @@
     "skipped": 0
   },
   {
-    "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.ExportTests.xml",
-    "tests": 1,
-    "failures": 0,
-    "errors": 0,
-    "skipped": 0
-  },
-  {
-    "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.RefreshWatchdogTest.xml",
+    "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.PremiumPolicyTest.xml",
     "tests": 4,
     "failures": 0,
     "errors": 0,
@@ -30,6 +30,13 @@
   {
     "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.BillingEdgesTest.xml",
     "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  {
+    "source": "app\\build\\test-results\\testDebugUnitTest\\TEST-com.carmaintro.app.RefreshWatchdogTest.xml",
+    "tests": 4,
     "failures": 0,
     "errors": 0,
     "skipped": 0
