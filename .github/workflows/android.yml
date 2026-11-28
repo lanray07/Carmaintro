@@ -17,6 +17,7 @@ jobs:
       - run: chmod +x gradlew
       - run: ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug :app:assembleDebugAndroidTest
       - run: python3 tools/localize.py
+      - run: python3 tools/test_delivery.py
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

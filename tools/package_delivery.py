@@ -11,17 +11,26 @@ import zipfile
 ROOT=Path(__file__).resolve().parents[1]
 DEST=ROOT/'deliverables'
 
+def include_source(path):
+    relative=path.relative_to(ROOT)
+    if set(relative.parts)&{'.git','.gradle','.kotlin','.wrangler','node_modules','build','deliverables','tmp','output','__pycache__'}:return False
+    name=path.name
+    if name=='local.properties' or (name.startswith('.env') and name!='.env.example') or name.startswith('.dev.vars'):return False
+    if path.suffix.lower() in {'.jks','.keystore','.p12','.pfx','.key'}:return False
+    if path.suffix.lower()=='.pem' and name!='AppstoreAuthenticationKey.pem':return False
+    return True
+
 def collect():
     source_zip=DEST/'android/Carmaintro-source.zip'
     source_zip.parent.mkdir(parents=True,exist_ok=True)
     with zipfile.ZipFile(source_zip,'w',zipfile.ZIP_DEFLATED) as archive:
         for directory,folders,files in os.walk(ROOT):
-            folders[:]=[folder for folder in folders if folder not in {'.git','.gradle','build','deliverables','tmp','__pycache__'}]
+            folders[:]=[folder for folder in folders if folder not in {'.git','.gradle','.kotlin','.wrangler','node_modules','build','deliverables','tmp','output','__pycache__'}]
             for name in sorted(files):
                 path=Path(directory)/name
-                if name in {'local.properties','.env'} or path.suffix in {'.jks','.keystore'}:continue
+                if not include_source(path):continue
                 archive.write(path,path.relative_to(ROOT))
-        for relative in ['deliverables/reports/RELEASE_READINESS.md','deliverables/reports/DEVICE_COMPATIBILITY.md','deliverables/reports/SECURITY_REPORT.md','deliverables/reports/VOICE_AND_AI.md','deliverables/localization/coverage.json']:
+        for relative in ['deliverables/reports/RELEASE_READINESS.md','deliverables/reports/WORLDWIDE_VALIDATION.md','deliverables/reports/DEVICE_COMPATIBILITY.md','deliverables/reports/SECURITY_REPORT.md','deliverables/reports/VOICE_AND_AI.md','deliverables/localization/coverage.json']:
             path=ROOT/relative
             if path.exists():archive.write(path,path.relative_to(ROOT))
         for path in (DEST/'brand-assets/icons').glob('*'):
