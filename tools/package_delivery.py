@@ -39,7 +39,7 @@ def collect():
         for folder in ['release-qa','recreation-qa']:
             for path in (DEST/'sample-reports'/folder).glob('*'):
                 if path.is_file():archive.write(path,path.relative_to(ROOT))
-        for name in ['LAT_BILLING_EDGES.md','REPORT_RECREATION_QA.md','REPORT_ACCESSIBILITY_QA.md','PREMIUM_ENFORCEMENT_VALIDATION.md']:
+        for name in ['LAT_BILLING_EDGES.md','REPORT_RECREATION_QA.md','REPORT_ACCESSIBILITY_QA.md','PREMIUM_ENFORCEMENT_VALIDATION.md','LOCALIZATION_024_QA.md']:
             path=DEST/'reports'/name
             if path.is_file():archive.write(path,path.relative_to(ROOT))
     for source,destination in [

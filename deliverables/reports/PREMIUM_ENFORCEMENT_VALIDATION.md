@@ -1,6 +1,6 @@
 # Premium enforcement — approved policy v1
 
-The owner approved `docs/PREMIUM_RELEASE_POLICY.md` on 28 November 2026. The implementation targets 0.2.3/code 5; the installed 0.2.2 LAT build predates it until its update is verified.
+The owner approved `docs/PREMIUM_RELEASE_POLICY.md` on 28 November 2026. Enforcement is implemented in 0.2.3/code 5, now installed through Amazon's private LAT.
 
 ## Boundaries
 
@@ -18,4 +18,12 @@ Four JVM policy tests cover free/paid decisions and retained-data access. Physic
 
 Android's documented [activity interception API](https://developer.android.com/reference/android/app/Instrumentation.ActivityMonitor#onStartActivity(android.content.Intent)) is used by the probes. Paid UI behavior must also be checked against the actual Amazon-distributed build and existing verified entitlement; a Boolean in a policy test is not Amazon purchase evidence.
 
-Local results: **40 JVM tests passed**, Android lint passed, and the final isolated-QA run passed **22 device tests**, including all three policy scenarios. Four production Gradle configuration probes passed; the accepted distinct HTTPS host was a syntax-only example, not a deployed service. See `qa-023-device-validation.json`, `qa-023-regression-device-tests.log` and `production-config-guard-validation.json`. Distributed paid-path QA remains pending; no new purchase is needed for the owner's existing lifetime entitlement.
+Local results: **40 JVM tests passed**, Android lint passed, and the final isolated-QA run passed **22 device tests**, including all three policy scenarios. Four production Gradle configuration probes passed; the accepted distinct HTTPS host was a syntax-only example, not a deployed service. See `qa-023-device-validation.json`, `qa-023-regression-device-tests.log` and `production-config-guard-validation.json`.
+
+## Actual distributed paid checks
+
+The Amazon-installed 0.2.3/code 5 passed all seven installation/configuration checks and automatically verified the existing lifetime entitlement. Two fictional vehicles (`qaone`, `qatwo`) saved successfully, confirming additional-profile access. A fictional service entry (`qaserviice`, including the literal spelling typed during QA) was saved on `qatwo`.
+
+The native document picker saved a two-page PDF and one-record CSV. Both actual files were pulled for inspection: vehicle, description, date, ten CSV columns, page bounds and disclosure on every PDF page passed `tools/validate_lat_paid_exports.py`. Share opened the system PDF chooser and was cancelled without choosing a recipient. Paid encrypted backup creation opened its passphrase form and was cancelled; a complete backup export through LAT is still untested. These checks required no new checkout or entitlement reset.
+
+Evidence: `lat-023-paid-export-validation.json`, `lat-installed-preflight.json` and `deliverables/amazon/lat-evidence/lat-023-*.png`. The two fictional profiles and their export files remain on the tablet for update-continuity checks; no owner records were overwritten. Separate-account and Kids-profile tests remain deferred as instructed.

@@ -1,6 +1,6 @@
 # Premium release policy — owner approved 28 November 2026
 
-The SKU and GBP 4.99 one-time base price are already approved. The owner approved this exact feature split on 28 November 2026. Enforcement is being integrated for the next release; the installed 0.2.2 LAT build predates it.
+The SKU and GBP 4.99 one-time base price are already approved. The owner approved this exact feature split on 28 November 2026. Enforcement shipped to private LAT in 0.2.3/code 5, and the Amazon-distributed build passed the paid report export checks. See `deliverables/reports/PREMIUM_ENFORCEMENT_VALIDATION.md` for scope.
 
 | Capability | Free | Verified Premium |
 | --- | --- | --- |

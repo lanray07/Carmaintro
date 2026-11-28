@@ -25,8 +25,8 @@
   "sandbox_purchase_status": "PURCHASE_RESTORE_CANCEL_AND_REVOCATION_PASSED_ON_FIRE_API_28",
   "test_device_configuration_restored": true,
   "lat": {
-    "name": "Resale accessibility and approved Premium 0.2.3",
-    "release_id": "amzn1.devportal.apprelease.60c25c8423a2448eb8e9ff1c648f34e9",
+    "name": "Regional speech label correction 0.2.4",
+    "release_id": "amzn1.devportal.apprelease.7469615408e046869b3bd22fafc29a70",
     "channel_id": "amzn1.channel.b48c8e5ced4d4433acdab45a6cb25ea5",
     "status": "TEST_IN_PROGRESS",
     "tester_group": "Carmaintro Resale Report LAT",
@@ -43,11 +43,11 @@
     "cold_start_result": "PASSED_TWO_COLD_PROCESS_RESTARTS_ON_AMAZON_0.2.2",
     "actual_charge": "NOT_INDEPENDENTLY_CONFIRMED_CHECKOUT_GBP_4.99_AUTHORIZED",
     "initial_release_id": "amzn1.devportal.apprelease.3b2c5540c3f647e582b73ec0e02c4aee",
-    "current_version": "0.2.3 (5)",
+    "current_version": "0.2.4 (6)",
     "recovery_device_result": "PASSED_AMAZON_REINSTALL_MANUAL_RESTORE_AND_TWO_COLD_STARTS",
     "initial_cold_start_result": "FIRST_REFRESH_TIMED_OUT_MANUAL_RETRY_RECOVERED",
     "reinstall_restore_result": "PASSED_EXISTING_ENTITLEMENT_NO_NEW_PURCHASE",
-    "installed_version": "0.2.2 (4); update pending",
+    "installed_version": "0.2.3 (5)",
     "offline_recovery_result": "PASSED_ON_AMAZON_0.2.1",
     "revocation_result": "PASSED_SCOPED_TEST_1_RESET_AND_EMPTY_RESTORE",
     "reacquisition_result": "PASSED_SINGLE_AUTHORIZED_REACQUISITION_AFTER_RESET",
@@ -55,16 +55,16 @@
       "second-account switch",
       "Amazon Kids parent approval"
     ],
-    "update_installation_result": "PASSED_IN_PLACE_NO_UNINSTALL",
-    "previous_release_id": "amzn1.devportal.apprelease.3e0e7c20e4cd4445bbf991a743f7a213",
-    "current_paid_policy_result": "PENDING"
+    "update_installation_result": "0.2.3_PASSED_0.2.4_DELIVERY_REQUESTED",
+    "previous_release_id": "amzn1.devportal.apprelease.60c25c8423a2448eb8e9ff1c648f34e9",
+    "current_paid_policy_result": "PASS_ADDITIONAL_VEHICLE_PDF_CSV_SHARE_CHOOSER_BACKUP_FORM_ONLY"
   },
   "premium_policy": {
     "version": 1,
     "owner_approved": "2026-11-28",
     "document": "docs/PREMIUM_RELEASE_POLICY.md",
-    "candidate_version": "0.2.3 (5)",
+    "candidate_version": "0.2.4 (6)",
     "qa_device_tests": "PASS_22_TESTS",
-    "distributed_paid_path": "PENDING"
+    "distributed_paid_path": "PASS_REPORT_EXPORTS_AND_ADDITIONAL_PROFILE_BACKUP_FORM_ONLY"
   }
 }

@@ -31,7 +31,7 @@ Evidence: `deliverables/reports/LAT_RELEASE_VALIDATION.md`, `AMAZON_SANDBOX_VALI
 - [ ] Actual provider duplicate callbacks/multi-page receipt streams remain unforced; deterministic production-helper tests cover their boundaries.
 - [ ] Deferred by owner: account-switch testing; Amazon Kids parent approval also remains untested because no profile is available. No additional test account is required to continue development.
 - [x] Owner-approved Premium policy v1 and candidate enforcement, with four JVM policy tests and three physical free-path/database checks.
-- [ ] Verify approved paid actions in the Amazon-distributed policy build; publication remains pending.
+- [x] Amazon-distributed 0.2.3: existing entitlement recovery, additional vehicle, PDF/CSV picker saves and share chooser. Paid backup form opens; full LAT backup export remains untested. Publication remains pending.
 - [ ] Owner signing-key/password backup that survives loss of the current Windows account/profile.
 - [ ] Owner-approved published privacy policy, controller identity and applicable regional disclosures. Billing IDs/receipts are disclosed as collected in LAT metadata.
 - [ ] Human automotive terminology review, screen readers, large fonts, portrait and broader supported-device QA. Console-selected compatibility is not device-test certification.

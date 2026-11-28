@@ -1,5 +1,13 @@
 # LAT release validation — 28 November 2026
 
+## Latest policy and localization update
+
+Private Test 1 now runs 0.2.4/code 6, release `amzn1.devportal.apprelease.7469615408e046869b3bd22fafc29a70`, following the 0.2.3 policy/accessibility release. The owner signature passed and the Amazon draft download matched SHA-256 `91e61e3d830fb71ad888a8eb6fe2eefa3f2866399c6085a1b8a57165d7b8c70e`. Only the existing Carmaintro tester group was selected. No public production submission was made.
+
+Actual Amazon-distributed 0.2.3 automatically verified the existing entitlement and passed additional-vehicle access, native PDF/CSV saving, file-content inspection and PDF share-chooser launch/cancellation. Paid backup access was checked through its passphrase form only. No new purchase was made. See `PREMIUM_ENFORCEMENT_VALIDATION.md`, `lat-023-installed-preflight.json` and `lat-023-paid-export-validation.json`.
+
+The 0.2.4 correction aligns the en-US speech label with the implemented report-readiness message. Local build/lint, 40 JVM tests, 43 server tests and seven targeted physical QA cases passed. The full 22-case device regression belongs to 0.2.3. See `LOCALIZATION_024_QA.md` for the initial device timeout, test synchronization fix, final pass and exact artifacts. GitHub CI reads require connection reauthentication; no current CI success is claimed.
+
 ## Completed
 
 - Created and submitted private LAT track **Resale Report QA 2026-11-28**. Amazon advanced from Test submitted to **Test in-progress**.

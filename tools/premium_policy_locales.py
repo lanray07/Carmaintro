@@ -45,8 +45,16 @@ if __name__=='__main__':
         'values-ja':'レポートの準備完了を読み上げる','values-ko':'보고서 준비 완료 알림 읽기',
         'values-b+zh+Hans':'播报报告已准备就绪','values-b+zh+Hant':'播報報告已準備就緒',
         'values-tr':'Raporun hazır olduğunu seslendir','values-in':'Umumkan laporan siap'}
+    # Regional overlays can override the base label even when the device uses
+    # the same language. Keep any existing override aligned with its parent.
+    for folder,parent in {'values-en-rUS':'values','values-en-rGB':'values',
+                          'values-en-rAU':'values','values-fr-rCA':'values-fr',
+                          'values-b+es+419':'values-es'}.items():
+        voice[folder]=voice[parent]
     for folder,value in voice.items():
         path=RES/folder/'strings.xml'
+        if not path.exists():
+            continue
         text=path.read_text(encoding='utf-8')
         row=f'<string name="spoken_feedback">{escape(value)}</string>'
         path.write_text(re.sub(r'<string name="spoken_feedback">.*?</string>',lambda _:row,text),encoding='utf-8')

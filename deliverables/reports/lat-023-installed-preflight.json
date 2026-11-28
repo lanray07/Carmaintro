@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-11-28T12:30:21.941056+00:00",
+  "versionName": "0.2.3",
+  "versionCode": 5,
+  "installer": "com.amazon.venezia",
+  "apkSha256": "4dc14c481564b3811f818f90f763baff02d7faeca858512b51eb88413541871e",
+  "checks": {
+    "amazonInstaller": true,
+    "nonDebuggable": true,
+    "sandboxDisabled": true,
+    "latEndpointEmbedded": true,
+    "sandboxEndpointAbsent": true,
+    "publicKeyMatches": true,
+    "expectedVersionCode": true
+  },
+  "passed": true,
+  "scope": "Installation provenance/configuration only; does not certify purchase or restore."
+}

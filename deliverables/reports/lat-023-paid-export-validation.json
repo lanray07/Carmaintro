@@ -1,0 +1,17 @@
+{
+  "version": "0.2.3 (5)",
+  "source": "Actual Amazon-distributed LAT on KFTRWI API 28; verified existing entitlement",
+  "pdfPages": 2,
+  "csvRecords": 1,
+  "csvColumns": 10,
+  "fictionalVehicle": "qatwo",
+  "fictionalService": "qaserviice",
+  "pdfAndCsvContent": "PASS",
+  "pdfBounds": "PASS",
+  "disclosureEveryPage": "PASS",
+  "files": {
+    "paid-history.pdf": "ca48c2a82af1472a5a16bc177c82f5dd45fb44c783b5e5c8c586dde646e7b7db",
+    "paid-history.csv": "1d0abed91237b0a1b6268ed2f014fac0db373f776be8cdda5e8c7ab77a645849"
+  },
+  "scope": "Manual native picker saves plus artifact inspection; no new checkout. Share chooser opened and cancelled; no recipient delivery. Paid backup form opened and cancelled; full LAT backup export remains untested."
+}

@@ -1,0 +1,27 @@
+
+com.carmaintro.app.ReportAccessibilityTest:
+Error in landscapeLargeTextKeepsReportAndActionsReachable(com.carmaintro.app.ReportAccessibilityTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 15000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.carmaintro.app.ReportAccessibilityTest.check(ReportAccessibilityTest.kt:75)
+	at com.carmaintro.app.ReportAccessibilityTest.check$default(ReportAccessibilityTest.kt:40)
+	at com.carmaintro.app.ReportAccessibilityTest.landscapeLargeTextKeepsReportAndActionsReachable(ReportAccessibilityTest.kt:33)
+....
+com.carmaintro.app.ResaleReleaseTest:.
+com.carmaintro.app.WorldwideUiTests:.
+
+Time: 106.563
+There was 1 failure:
+1) landscapeLargeTextKeepsReportAndActionsReachable(com.carmaintro.app.ReportAccessibilityTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 15000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.carmaintro.app.ReportAccessibilityTest.check(ReportAccessibilityTest.kt:75)
+	at com.carmaintro.app.ReportAccessibilityTest.check$default(ReportAccessibilityTest.kt:40)
+	at com.carmaintro.app.ReportAccessibilityTest.landscapeLargeTextKeepsReportAndActionsReachable(ReportAccessibilityTest.kt:33)
+
+FAILURES!!!
+Tests run: 7,  Failures: 1
+
+

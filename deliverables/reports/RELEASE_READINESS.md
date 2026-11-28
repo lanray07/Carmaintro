@@ -2,6 +2,8 @@
 
 > Historical milestone evidence below. Current worldwide/report/Cloudflare results are in [WORLDWIDE_VALIDATION.md](WORLDWIDE_VALIDATION.md). This table does not describe every newer change.
 
+Latest 28 November update: private LAT 0.2.3 added the approved Premium policy and accessible resale-preview layout, with 40 JVM and 22 physical QA tests passing. The actual Amazon-distributed build verified the existing entitlement and passed additional-vehicle, PDF/CSV saving and share-chooser checks. The 0.2.4 regional speech-label correction passed seven targeted physical cases; its signed private LAT submission is Test in-progress. See [PREMIUM_ENFORCEMENT_VALIDATION.md](PREMIUM_ENFORCEMENT_VALIDATION.md) and [LOCALIZATION_024_QA.md](LOCALIZATION_024_QA.md). Public production remains unsubmitted; human language/accessibility review and the other documented release requirements remain open.
+
 
 **Overall status: BLOCKED. The full master brief is not complete and this build is not ready for Amazon submission.**
 

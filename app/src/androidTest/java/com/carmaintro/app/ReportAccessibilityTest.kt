@@ -44,12 +44,15 @@ class ReportAccessibilityTest {
         val expected=if(portrait) Configuration.ORIENTATION_PORTRAIT else Configuration.ORIENTATION_LANDSCAPE
         ui.runOnUiThread {ui.activity.requestedOrientation=if(portrait) ActivityInfo.SCREEN_ORIENTATION_PORTRAIT else ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE}
         ui.waitUntil(10000){ui.activity.resources.configuration.orientation==expected}
+        // The configuration value can change before the recreated activity's
+        // initial composition has settled. Do not replace its content mid-launch.
+        ui.waitForIdle()
         val locale=Locale.forLanguageTag(tag)
         val config=Configuration(ui.activity.resources.configuration).apply {setLocale(locale);setLayoutDirection(locale);fontScale=2f}
         val owner=ui.activity
         val originalConfig=Configuration(owner.resources.configuration)
         @Suppress("DEPRECATION")
-        val local=owner.also {it.resources.updateConfiguration(config,it.resources.displayMetrics)}
+        val local=owner.also {ui.runOnUiThread {it.resources.updateConfiguration(config,it.resources.displayMetrics)}}
         Locale.setDefault(locale)
         val folder=File(ui.activity.getExternalFilesDir(null),"report-accessibility").apply {mkdirs()}
         val stem="${if(compact) "compact-" else ""}$tag-${if(portrait) "portrait" else "landscape"}-2x"
@@ -72,7 +75,13 @@ class ReportAccessibilityTest {
                 }
             }
             val page=local.getString(R.string.page_of,1,2)
-            ui.waitUntil(15000){ui.onAllNodesWithContentDescription(page).fetchSemanticsNodes().isNotEmpty()}
+            try {
+                ui.waitUntil(15000){ui.onAllNodesWithContentDescription(page).fetchSemanticsNodes().isNotEmpty()}
+            } catch(error:Throwable) {
+                capture(folder,"$stem-failure.png")
+                File(folder,"$stem-failure-semantics.txt").writeText(ui.onRoot(useUnmergedTree=true).printToString())
+                throw error
+            }
             assertTrue("Dialog did not apply 200% text",ui.onNodeWithText(local.getString(R.string.preview)).fetchSemanticsNode().boundsInRoot.height>=50f)
             val image=ui.onNodeWithContentDescription(page)
             runCatching {image.performScrollTo()}

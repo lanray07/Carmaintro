@@ -1,0 +1,11 @@
+{
+  "versionName": "0.2.4",
+  "versionCode": 6,
+  "signedApkSha256": "91e61e3d830fb71ad888a8eb6fe2eefa3f2866399c6085a1b8a57165d7b8c70e",
+  "ownerCertificateSha256": "e50bf5015b9cab40ea0c076fe890ef65548fbada8b81bc9ecd13aa1750ecfd96",
+  "signatureVerified": true,
+  "amazonDraftDownloadMatches": true,
+  "status": "TEST_IN_PROGRESS",
+  "releaseId": "amzn1.devportal.apprelease.7469615408e046869b3bd22fafc29a70",
+  "publicProductionSubmitted": false
+}
