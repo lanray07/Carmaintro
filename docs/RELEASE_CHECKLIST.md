@@ -32,6 +32,8 @@ Evidence: `deliverables/reports/LAT_RELEASE_VALIDATION.md`, `AMAZON_SANDBOX_VALI
 - [ ] Deferred by owner: account-switch testing; Amazon Kids parent approval also remains untested because no profile is available. No additional test account is required to continue development.
 - [x] Owner-approved Premium policy v1 and candidate enforcement, with four JVM policy tests and three physical free-path/database checks.
 - [x] Amazon-distributed 0.2.3: existing entitlement recovery, additional vehicle, PDF/CSV picker saves and share chooser. Paid backup form opens; full LAT backup export remains untested. Publication remains pending.
+- [x] Amazon-distributed 0.2.4: seven preflight checks, two cold starts, two manual Restores, retained fictional vehicles/service record and byte-identical prior PDF/CSV exports. Regional speech label verified.
+- [ ] Hosted CI after authentication recovery: Git pushes work; GitHub rejects workflow dispatch with HTTP 422, “Actions has been disabled for this user”. Repository Actions is enabled. Owner account access must be restored before hosted validation can be certified.
 - [ ] Owner signing-key/password backup that survives loss of the current Windows account/profile.
 - [ ] Owner-approved published privacy policy, controller identity and applicable regional disclosures. Billing IDs/receipts are disclosed as collected in LAT metadata.
 - [ ] Human automotive terminology review, screen readers, large fonts, portrait and broader supported-device QA. Console-selected compatibility is not device-test certification.

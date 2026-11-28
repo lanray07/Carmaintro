@@ -6,7 +6,9 @@ Private Test 1 now runs 0.2.4/code 6, release `amzn1.devportal.apprelease.746961
 
 Actual Amazon-distributed 0.2.3 automatically verified the existing entitlement and passed additional-vehicle access, native PDF/CSV saving, file-content inspection and PDF share-chooser launch/cancellation. Paid backup access was checked through its passphrase form only. No new purchase was made. See `PREMIUM_ENFORCEMENT_VALIDATION.md`, `lat-023-installed-preflight.json` and `lat-023-paid-export-validation.json`.
 
-The 0.2.4 correction aligns the en-US speech label with the implemented report-readiness message. Local build/lint, 40 JVM tests, 43 server tests and seven targeted physical QA cases passed. The full 22-case device regression belongs to 0.2.3. See `LOCALIZATION_024_QA.md` for the initial device timeout, test synchronization fix, final pass and exact artifacts. GitHub CI reads require connection reauthentication; no current CI success is claimed.
+The 0.2.4 correction aligns the en-US speech label with the implemented report-readiness message. Local build/lint, 40 JVM tests, 43 server tests and seven targeted physical QA cases passed. The full 22-case device regression belongs to 0.2.3. See `LOCALIZATION_024_QA.md` for the initial device timeout, test synchronization fix, final pass and exact artifacts. Git pushes now succeed. Hosted CI dispatch is blocked by GitHub HTTP 422: Actions has been disabled for this user. No current CI success is claimed. See CI_RECOVERY_024.md.
+
+Actual Amazon-distributed 0.2.4 passed all seven preflight checks, two cold starts, two manual Restores, retained fictional profiles/service history and unchanged prior PDF/CSV exports. The corrected regional speech label is visible. See LAT_024_RESTORE_RETENTION.md for scope and evidence.
 
 ## Completed
 

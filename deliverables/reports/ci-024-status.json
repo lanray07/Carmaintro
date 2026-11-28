@@ -1,0 +1,23 @@
+{
+  "hosted": "BLOCKED",
+  "httpStatus": 422,
+  "message": "Actions has been disabled for this user",
+  "repositoryActionsEnabled": true,
+  "workflowActive": true,
+  "historicalCheckoutFailureRun": 46144647487,
+  "historicalRetryAttempt": 2,
+  "retryLastObserved": "QUEUED",
+  "localGradleValidation": "PASS_WITH_UP_TO_DATE_TASK_REUSE",
+  "jvmTests": 40,
+  "androidLint": "PASS",
+  "instrumentationApkCompilation": "PASS",
+  "sourceStrings": 228,
+  "localeTargets": 22,
+  "placeholderErrors": 0,
+  "deliveryTests": 3,
+  "serverTests": 43,
+  "nativeResaleFixturePairs": 3,
+  "nativeResaleFixturePages": 21,
+  "reasonForAccountRestriction": "NOT_CONFIRMED",
+  "billingChangesMade": false
+}

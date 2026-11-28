@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-11-28T13:41:01.534368+00:00",
+  "versionName": "0.2.4",
+  "versionCode": 6,
+  "installer": "com.amazon.venezia",
+  "apkSha256": "ab801ada0dd6f308b09d3d25bfa70f1bf1d91db08c48c5eee094ec2b30c8f067",
+  "checks": {
+    "amazonInstaller": true,
+    "nonDebuggable": true,
+    "sandboxDisabled": true,
+    "latEndpointEmbedded": true,
+    "sandboxEndpointAbsent": true,
+    "publicKeyMatches": true,
+    "expectedVersionCode": true
+  },
+  "passed": true,
+  "scope": "Installation provenance/configuration only; does not certify purchase or restore."
+}

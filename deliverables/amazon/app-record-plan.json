@@ -39,15 +39,15 @@
     "catalog_result": "GBP_4.99_RETURNED_BY_AMAZON",
     "empty_restore_result": "PASSED_NO_PREMIUM_GRANTED",
     "checkout_cancel_result": "PASSED_NO_PREMIUM_GRANTED",
-    "manual_restore_result": "PASSED_TWO_RESTORES_ON_AMAZON_0.2.2",
-    "cold_start_result": "PASSED_TWO_COLD_PROCESS_RESTARTS_ON_AMAZON_0.2.2",
+    "manual_restore_result": "PASSED_TWO_RESTORES_ON_AMAZON_0.2.4",
+    "cold_start_result": "PASSED_TWO_COLD_PROCESS_RESTARTS_ON_AMAZON_0.2.4",
     "actual_charge": "NOT_INDEPENDENTLY_CONFIRMED_CHECKOUT_GBP_4.99_AUTHORIZED",
     "initial_release_id": "amzn1.devportal.apprelease.3b2c5540c3f647e582b73ec0e02c4aee",
     "current_version": "0.2.4 (6)",
     "recovery_device_result": "PASSED_AMAZON_REINSTALL_MANUAL_RESTORE_AND_TWO_COLD_STARTS",
     "initial_cold_start_result": "FIRST_REFRESH_TIMED_OUT_MANUAL_RETRY_RECOVERED",
     "reinstall_restore_result": "PASSED_EXISTING_ENTITLEMENT_NO_NEW_PURCHASE",
-    "installed_version": "0.2.3 (5)",
+    "installed_version": "0.2.4 (6)",
     "offline_recovery_result": "PASSED_ON_AMAZON_0.2.1",
     "revocation_result": "PASSED_SCOPED_TEST_1_RESET_AND_EMPTY_RESTORE",
     "reacquisition_result": "PASSED_SINGLE_AUTHORIZED_REACQUISITION_AFTER_RESET",
@@ -55,16 +55,17 @@
       "second-account switch",
       "Amazon Kids parent approval"
     ],
-    "update_installation_result": "0.2.3_PASSED_0.2.4_DELIVERY_REQUESTED",
+    "update_installation_result": "PASSED_IN_PLACE_0.2.4_ALL_SEVEN_PREFLIGHT_CHECKS",
     "previous_release_id": "amzn1.devportal.apprelease.60c25c8423a2448eb8e9ff1c648f34e9",
-    "current_paid_policy_result": "PASS_ADDITIONAL_VEHICLE_PDF_CSV_SHARE_CHOOSER_BACKUP_FORM_ONLY"
+    "current_paid_policy_result": "PASS_ADDITIONAL_VEHICLE_PDF_CSV_SHARE_CHOOSER_BACKUP_FORM_ONLY",
+    "update_retention_result": "PASS_TWO_FICTIONAL_VEHICLES_SERVICE_RECORD_AND_BYTE_IDENTICAL_PRIOR_EXPORTS"
   },
   "premium_policy": {
     "version": 1,
     "owner_approved": "2026-11-28",
     "document": "docs/PREMIUM_RELEASE_POLICY.md",
     "candidate_version": "0.2.4 (6)",
-    "qa_device_tests": "PASS_22_TESTS",
+    "qa_device_tests": "PASS_22_ON_0.2.3_AND_7_TARGETED_ON_0.2.4",
     "distributed_paid_path": "PASS_REPORT_EXPORTS_AND_ADDITIONAL_PROFILE_BACKUP_FORM_ONLY"
   }
 }
