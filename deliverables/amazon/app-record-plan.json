@@ -31,8 +31,13 @@
     "status": "TEST_IN_PROGRESS",
     "tester_group": "Carmaintro Resale Report LAT",
     "tester_count": 1,
-    "invitation_status": "PENDING",
+    "invitation_status": "INSTALL_ACCESS_CONFIRMED_VIA_OWNER_PROVIDED_LINK",
     "invitation_resend_requested": true,
-    "purchase_result": "NOT_TESTED_AWAITING_TESTER_ACCEPTANCE_AND_INSTALL"
+    "purchase_result": "AWAITING_APPROVAL_FOR_DISPLAYED_CHECKOUT_TERMS_AND_GBP_4.99_LIMIT",
+    "asin": "B0HQ134RHY",
+    "installation": "AMAZON_DISTRIBUTED_NON_DEBUG_LAT_BUILD_VERIFIED",
+    "catalog_result": "GBP_4.99_RETURNED_BY_AMAZON",
+    "empty_restore_result": "PASSED_NO_PREMIUM_GRANTED",
+    "checkout_cancel_result": "PASSED_NO_PREMIUM_GRANTED"
   }
 }

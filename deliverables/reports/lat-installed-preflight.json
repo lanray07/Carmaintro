@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-11-28T09:57:41.212029+00:00",
+  "installer": "com.amazon.venezia",
+  "apkSha256": "48013ec1b9c2253617164250b565b9ebf52acaef1eee0aefdb059bd53557f61c",
+  "checks": {
+    "amazonInstaller": true,
+    "nonDebuggable": true,
+    "sandboxDisabled": true,
+    "latEndpointEmbedded": true,
+    "sandboxEndpointAbsent": true,
+    "publicKeyMatches": true
+  },
+  "passed": true,
+  "scope": "Installation provenance/configuration only; does not certify purchase or restore."
+}

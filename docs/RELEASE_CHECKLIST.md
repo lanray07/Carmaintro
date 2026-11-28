@@ -21,7 +21,7 @@ Evidence: `deliverables/reports/LAT_RELEASE_VALIDATION.md`, `AMAZON_SANDBOX_VALI
 
 ## Still required
 
-- [ ] Tester invitation acceptance and installation of the Amazon-distributed LAT app. Invitation is Pending; one resend was requested after non-delivery was reported.
+- [x] Amazon-distributed LAT installation verified on Fire API 28: Amazon installer, non-debuggable, correct public key, LAT endpoint and sandbox disabled. Catalog, empty restore and checkout cancellation passed; these do not establish successful purchase.
 - [ ] Actual LAT purchase/restore, pending approval, offline recovery, duplicate callbacks, empty/paginated restores, account switching, reinstall and revocation matrix.
 - [ ] Approved Premium limits and complete enforcement; development workflows remain available without final gating.
 - [ ] Owner signing-key/password backup that survives loss of the current Windows account/profile.
