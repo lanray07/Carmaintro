@@ -1,0 +1,29 @@
+{
+  "observedAt": "2026-11-28T10:54:53.594717+00:00",
+  "versionName": "0.2.1",
+  "versionCode": 3,
+  "deviceModel": "KFTRWI",
+  "androidApi": 28,
+  "installedApkSha256": "b537304eefdbaf71b812ae03bdf60325ff026f2b782ba9cd5a8b12b450d36d96",
+  "installationPreflight": "PASS_ALL_7_CHECKS",
+  "actualLatPurchase": "PASS_ON_ORIGINAL_0.2.0",
+  "emptyRestoreAndCheckoutCancellation": "PASS_ON_ORIGINAL_0.2.0",
+  "reinstallRestore": "PASS_EXISTING_ENTITLEMENT_VERIFIED_AUTOMATICALLY",
+  "manualRestore": "PASS_ON_0.2.1",
+  "coldProcessRestarts": {
+    "attempted": 2,
+    "passed": 2,
+    "manualRetryRequired": false
+  },
+  "additionalPurchasesDuringRetest": 0,
+  "scope": "Observed UI tests on the actual Amazon-distributed app. SDK warm-up timeout was not forced on-device; bounded retry scheduling has separate deterministic JVM tests.",
+  "remaining": [
+    "pending approval",
+    "offline recovery",
+    "duplicate callbacks",
+    "paginated restores",
+    "account switching",
+    "LAT revocation"
+  ],
+  "actualBilledAmount": "NOT_INDEPENDENTLY_CONFIRMED"
+}
