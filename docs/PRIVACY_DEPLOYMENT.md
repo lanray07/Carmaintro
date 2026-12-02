@@ -20,3 +20,5 @@ Verification checklist (completed for this publication; repeat after relevant up
 4. Save the verified URL in Amazon App Setup and reload to confirm persistence.
 
 Run `node --test server/amazon-verification.test.mjs server/cloudflare-worker.test.mjs` when changing the notice or handler. The existing GitHub workflow runs these checks. The policy is a product disclosure requiring owner/legal review, not a legal-compliance certification. Production purchasing configuration and final public Appstore submission remain separate release gates.
+
+Automated HTTP checks must identify their client, for example `User-Agent: Carmaintro-Release-Check/0.2.5`. Live verification with this header returned 200. Cloudflare's `workers.dev` infrastructure rejects the default Python urllib user agent with error 1010 before the Worker runs; this check cannot be disabled on `workers.dev`. Desktop and Fire/Silk navigation both passed. See [Cloudflare's documented behavior](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/#browser-integrity-check-on-workersdev). A custom domain is an optional future hosting choice, not a change to the current notice or app.

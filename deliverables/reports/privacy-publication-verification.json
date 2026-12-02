@@ -14,5 +14,10 @@
   },
   "amazon_url_saved_and_reloaded": true,
   "qa_fire_navigation_verified": true,
-  "amazon_lat_025_fire_navigation_verified": true
+  "amazon_lat_025_fire_navigation_verified": true,
+  "identified_automation_user_agent": "Carmaintro-Release-Check/0.2.5",
+  "identified_automation_status": 200,
+  "default_python_urllib_status": 403,
+  "default_python_urllib_cloudflare_error": 1010,
+  "cloudflare_behavior_documented": "https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1010/"
 }
