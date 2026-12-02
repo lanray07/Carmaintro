@@ -54,6 +54,6 @@ Do not promote the LAT app or test IAP to public production merely because local
 - [x] Final signed LAT/production candidates verified for owner certificate, version, public key, target SDK, Compose runtime and separate endpoints.
 - [x] Owner-approved production rate-limit privacy clarification published; live source and HTTP/security-header checks passed.
 - [x] Private LAT 0.2.6/code 8 submitted with explicit owner export certification and now Test in-progress. Only the existing Carmaintro tester group and 12 Fire-tablet selections were retained.
-- [ ] Amazon-distributed 0.2.6 update, restore and full record-retention snapshot checks; the prepared free-delivery action awaits its displayed terms approval.
+- [x] Amazon-distributed 0.2.6/code 8 in-place update, executable provenance, manual/automatic Premium restore, cold-start recovery, authenticated full-record backup roundtrip and native resale PDF/CSV saves passed. Two vehicles/one service retained; no documents present. Owner approved £0 delivery and terms. See deliverables/reports/LAT_026_RELEASE_VALIDATION.md.
 
 Current detailed evidence: `deliverables/reports/PRODUCTION_026_RELEASE_CHECKS.md`.

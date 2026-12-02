@@ -1,6 +1,6 @@
 # Production candidate 0.2.6
 
-This candidate is separate from the Amazon-installed private LAT 0.2.5. No public app submission, paid catalog promotion or production purchase is authorized by preparing these artifacts.
+The production candidate is separate from the Amazon-installed private LAT 0.2.6. No public app submission, paid catalog promotion or production purchase is authorized by preparing these artifacts.
 
 ## Configuration
 
@@ -24,7 +24,7 @@ Further Android 16 checks showed that insets alone were insufficient with Compos
 ## Release state and remaining gates
 
 1. Signed artifact checks and hosted validation of the Compose correction passed. Each subsequent push still needs its own CI result. The final LAT rebuild encountered a transient Windows DEX file lock; the retry passed without changing app data or weakening checks.
-2. Private LAT 0.2.6 was submitted with explicit owner export certification and is now Test in-progress. The connected tablet's distributed update, restore and data-retention checks await approval of the free delivery action's displayed terms. Local QA installation does not establish distributed LAT success.
+2. Private LAT 0.2.6 was submitted with explicit owner export certification and is now Test in-progress. The owner approved the £0 delivery and terms; the Amazon-distributed update, Premium restore, cold-start recovery, authenticated record-retention and encrypted backup roundtrip passed on physical Fire/API 28. Fresh resale PDF/CSV exports also passed. See deliverables/reports/LAT_026_RELEASE_VALIDATION.md. No documents were present in the live snapshot.
 3. Owner-controlled off-device signing recovery and a restore check using secure local input; see `SIGNING_RECOVERY.md`.
 4. The owner-approved production counter clarification is now published and verified; see `PRIVACY_PRODUCTION_UPDATE.md`. Applicable regional legal/disclosure assessment remains separate from publication approval.
 5. Human translation/automotive terminology review, approved localized marketing assets, speech success, screen-reader and broader device checks, applicable legal review, and the remaining master-brief workflows described in `KNOWN_LIMITATIONS.md`.

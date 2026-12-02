@@ -17,7 +17,7 @@ Evidence: `production026-native-validation.json`, `production026-resale-ui`, `pr
 
 The owner explicitly approved private LAT 0.2.6 and Amazon's export/import certification. The final signed LAT APK was uploaded as the only APK/code 8, retaining 12 Fire tablets, zero TV/automotive selections and only the existing Carmaintro tester group. Amazon accepted **Production readiness 0.2.6** and now shows **Test in-progress**. Screenshots: `lat026-submitted.png`, `lat026-test-in-progress.png`. No public app submission, public paid-catalog promotion, new Premium purchase or entitlement reset occurred.
 
-The connected tablet still reports Amazon-distributed 0.2.5/code 7 at the current checkpoint. Its DEX/resources match the archived signed upload. The Appstore library displays stale catalog details. The accepted invitation URL opens the Test 1 retail listing. Its delivery target has been corrected to the connected seventh Fire, verified in Device Options. The free delivery action's displayed Terms of Use await owner approval. Distributed 0.2.6 update, purchase restore and data-retention results remain pending; QA results above are separate.
+The owner approved the £0 delivery and displayed terms. The connected physical Fire was updated through Amazon's Appstore detail page to 0.2.6/code 8, target API 36. Its DEX/resources match the final signed upload. Automatic and manual Premium recovery, a cold process restart, complete authenticated update-retention snapshots and encrypted backup restore/re-export passed. Two vehicles and one service were retained; no documents were present. Fresh native resale PDF/CSV saves passed content checks and both PDF pages were visually inspected. Prior exported files remain unchanged. See `LAT_026_RELEASE_VALIDATION.md`, `lat026-installed-preflight.json` and `lat026-update-retention.json`. No new purchase or charge occurred.
 
 `tools/check_lat_install.py` now supports explicit device selection, expected target SDK and installed DEX/resource comparison with the signed upload. The existing build passed the correct baseline, and an intentionally mismatched upload was rejected. The post-update command is:
 
@@ -28,7 +28,7 @@ python tools/check_lat_install.py --serial <connected-device> --expected-version
 ## Remaining production gates
 
 - Owner-controlled off-device signing recovery and an actual restore/certificate check. The encrypted recovery tool's fictional-data self-test passed; no off-device backup has been created. Destination and local secure passphrase input are required. See `docs/SIGNING_RECOVERY.md`.
-- Exact distributed LAT 0.2.6 checks, then eventual production-catalog activation, genuine production verification and explicit final public submission authorization.
+- Eventual production-catalog activation, genuine production verification and explicit final public submission authorization.
 - Applicable legal/disclosure assessment, final brand/trademark review, language/automotive terminology review, approved localized marketing assets, successful speech services, screen-reader and broader device testing, and outstanding master-brief scope recorded in `docs/KNOWN_LIMITATIONS.md`.
 
 These results establish their stated checks, not complete production readiness or legal compliance.
