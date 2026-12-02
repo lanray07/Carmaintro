@@ -1,6 +1,6 @@
 # Privacy notice publication
 
-Status: owner approved, published and verified on 2 December 2026. See `deliverables/reports/privacy-publication-verification.json` and `LAT_025_RELEASE_VALIDATION.md`.
+Status: owner approved, published and verified on 2 December 2026. The subsequent owner-approved production rate-limit clarification is also live; see `PRIVACY_PRODUCTION_UPDATE.md` and `deliverables/reports/privacy-production-update-verification.json`. Original publication and Fire navigation evidence remains in `deliverables/reports/privacy-publication-verification.json` and `LAT_025_RELEASE_VALIDATION.md`.
 
 The owner selected **Lanray** as operator and **banksmi@mail.com** as the public contact. The exact customer-facing source is `docs/public/privacy.html`; `python tools/render_privacy_review.py` produces the Markdown review copy. The complete external notice is English. Native privacy summaries and policy-link labels have draft translations across the app locales.
 

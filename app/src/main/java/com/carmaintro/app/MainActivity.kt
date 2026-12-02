@@ -501,8 +501,10 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
         } } } }
         count=result.first;bitmap=result.second;renderedIndex=requestedIndex
     } catch(cancelled:kotlinx.coroutines.CancellationException) {throw cancelled} catch(_:Exception) { error=true } }
-    androidx.compose.ui.window.Dialog(onDismissRequest=onDismiss,properties=androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth=false)) {
-        Surface(modifier.fillMaxSize()) {
+    androidx.compose.ui.window.Dialog(onDismissRequest=onDismiss,properties=androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth=false,decorFitsSystemWindows=false)) {
+        // Target API 36 enforces edge-to-edge windows. Keep the final report
+        // actions above tablet taskbars and navigation/status bars on every API.
+        Surface(modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing)) {
             BoxWithConstraints(Modifier.fillMaxSize()) {
                 val scrollActions=maxWidth<500.dp || maxHeight<480.dp || LocalDensity.current.fontScale>1.2f
                 val pageHeight=(maxHeight*0.5f).coerceAtLeast(200.dp)

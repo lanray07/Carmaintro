@@ -13,14 +13,18 @@ This candidate is separate from the Amazon-installed private LAT 0.2.5. No publi
 
 ## Resale priority
 
-The vehicle selector menu is now anchored directly to its button. A physical Fire screenshot records the corrected placement. The isolated 0.2.6 QA build passed ten Fire tests covering report accessibility, report recreation, resale export, backup migration and backup UI lifecycle. Android 16 initially passed the five non-accessibility cases; the accessibility harness needed display-rotation and density corrections before its final rerun. Final results and artifact hashes belong in the accompanying validation report.
+The vehicle selector menu is now anchored directly to its button. A physical Fire screenshot records the corrected placement. Android 16 testing also exposed a full-screen preview inset defect: a tablet taskbar could obscure the final spoken-feedback control. The dialog now explicitly applies safe drawing insets. The revised isolated 0.2.6 QA build passed ten Fire tests covering report accessibility, report recreation, resale export, backup migration and backup UI lifecycle. The Android 16 final rerun remains pending at this checkpoint. Initial test runs also needed display-rotation and density corrections in the accessibility harness, and were interrupted by emulator System UI ANR dialogs. No failed run is counted as a pass.
+
+Both revised signed candidates passed `python tools/check_release_candidates.py`; hashes and configuration checks are recorded in `../deliverables/reports/release-candidate-artifacts.json`. The fresh local build passed 40 JVM tests and Android lint with no errors. GitHub CI for the earlier preparation commit passed; the inset fix requires its own pushed revision check.
+
+`tools/check_lat_install.py` now accepts `--serial` and `--uploaded-apk` to compare an Amazon installation's executable DEX and compiled resources with the signed upload, independently of Amazon's container resigning. The current 0.2.5 installation matched its archived upload, and a deliberately mismatched upload was rejected. For the distributed update, use `--expected-version-code 8 --uploaded-apk deliverables/android/lat/Carmaintro-LAT.apk`. The check does not establish purchase or data-retention success.
 
 ## Gates that remain
 
 1. Final signed artifact verification and CI on the pushed source revision.
 2. New private LAT upload, fresh owner export certification, then Amazon-distributed update, restore and data-retention checks. Local QA installation does not establish distributed LAT success.
 3. Owner-controlled off-device signing recovery and a restore check using secure local input; see `SIGNING_RECOVERY.md`.
-4. Privacy wording review before public production: the published notice describes the sandbox/LAT memory counters. Production uses Cloudflare's managed edge rate-limit binding. Suggested replacement for review: “Connection IP addresses are used for short-lived rate-limit counters with 60-second windows. Production rate limiting is managed by Cloudflare at its edge. Sandbox/LAT fallback counters are held in application memory and pruned on subsequent requests or runtime termination. Hosting providers may separately process connection and operational information under their policies.” This draft has not replaced the published owner-approved notice.
+4. The owner-approved production counter clarification is now published and verified; see `PRIVACY_PRODUCTION_UPDATE.md`. Applicable regional legal/disclosure assessment remains separate from publication approval.
 5. Human translation/automotive terminology review, approved localized marketing assets, speech success, screen-reader and broader device checks, applicable legal review, and the remaining master-brief workflows described in `KNOWN_LIMITATIONS.md`.
 6. Explicit owner authorization for public production app submission and paid catalog promotion, followed by exact distributed production checks.
 

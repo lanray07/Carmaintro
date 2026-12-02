@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-02T17:53:15.757565+00:00",
+  "versionName": "0.2.5",
+  "versionCode": 7,
+  "installer": "com.amazon.venezia",
+  "apkSha256": "d495e2aa72bf832b5396e84611fd5c14652ba8339ebea44f64739729dd79893d",
+  "checks": {
+    "amazonInstaller": true,
+    "nonDebuggable": true,
+    "sandboxDisabled": true,
+    "latEndpointEmbedded": true,
+    "sandboxEndpointAbsent": true,
+    "publicKeyMatches": true,
+    "expectedVersionCode": true,
+    "uploadedCodeAndResourcesMatch": true
+  },
+  "passed": true,
+  "uploadComparison": {
+    "uploadedSha256": "05e55f2c6976189071d9bbe3b6e44f19d665bf77b3e16cf88ac261068b05cf4d",
+    "comparedMembers": [
+      "classes.dex",
+      "classes2.dex",
+      "resources.arsc"
+    ]
+  },
+  "scope": "Installation provenance/configuration only; does not certify purchase or restore."
+}

@@ -44,7 +44,7 @@ Your keyboard, operating system, speech provider and selected file or sharing pr
 
 - Temporary decrypted document previews are removed when closed, or on the next app start after interruption. Generated report cache files are cleaned on a later app start once they are older than 24 hours.
 
-- The verification service does not intentionally persist account/receipt identifiers or write them to application logs. Memory-only IP counters use 60-second windows; expired counters are pruned on subsequent requests or disappear when the runtime ends. Application observability logging is disabled in the supplied verification configuration. Hosting providers may separately process connection and operational information under their policies.
+- The verification service does not intentionally persist account/receipt identifiers or write them to application logs. Connection IP addresses are used for rate limiting in 60-second windows. Production rate limiting uses Cloudflare's managed edge counters. Sandbox and LAT fallback counters are kept in application memory; expired counters are pruned on subsequent requests or disappear when the runtime ends. Application observability logging is disabled in the supplied verification configuration. Hosting providers may separately process connection and operational information under their policies.
 
 - Backups and exported/shared copies remain wherever you save or send them; deleting app data does not remove those copies.
 

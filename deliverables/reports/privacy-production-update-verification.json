@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-12-02T17:55:48.237410+00:00",
+  "url": "https://carmaintro-privacy.lanraybanks.workers.dev/privacy",
+  "get": 200,
+  "head": 200,
+  "source_matches_live": true,
+  "html_sha256": "647da8f5871b9163d4294a49beb37e3953beab5f8ff2533fcb1bf9deed705d6d",
+  "security_headers": "PASS",
+  "production_edge_counter_disclosure": "PASS",
+  "owner_approval": "Explicit approval of PRIVACY_PRODUCTION_UPDATE.md on 2 December 2026",
+  "worker_version": "1583e5bb-a87a-4bf4-bb8d-55c44cfb6910"
+}

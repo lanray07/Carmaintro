@@ -5,7 +5,7 @@
     {
       "mode": "lat",
       "path": "deliverables/android/lat/Carmaintro-LAT.apk",
-      "sha256": "71f025ef635fb6b73803bb8d3dba2d669d41a52cef6903cf9eaa50f4b72aa793",
+      "sha256": "cdb5d4a6bfdd283e4385ace94ad5a2b1f940c3ca522852125d026fbdc7febab2",
       "certificate_sha256": "e50bf5015b9cab40ea0c076fe890ef65548fbada8b81bc9ecd13aa1750ecfd96",
       "public_key_sha256": "ccb91e0231d281123bf0c595c74541affddfc18dea61284854fc3c4dab389760",
       "checks": "PASS",
@@ -18,7 +18,7 @@
     {
       "mode": "production",
       "path": "deliverables/android/production/Carmaintro-production.apk",
-      "sha256": "98b0cc92e5c6efbe39d1a51a67f95e9397fcc11aa0e893114ce75937470d2084",
+      "sha256": "48cc1a9d8c7fee1c87dcd176f9c1a7754074b78855b3a1c50bcf9776e5eef7eb",
       "certificate_sha256": "e50bf5015b9cab40ea0c076fe890ef65548fbada8b81bc9ecd13aa1750ecfd96",
       "public_key_sha256": "ccb91e0231d281123bf0c595c74541affddfc18dea61284854fc3c4dab389760",
       "checks": "PASS",
