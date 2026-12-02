@@ -227,4 +227,6 @@
     <string name="load_report_settings">保存した共有設定を読み込む</string>
     <string name="replace_document">書類を差し替え</string>
     <string name="premium_access_note">無料版では車両1台とレポートのプレビューを利用できます。Premiumでは車両の追加、PDF・CSVの書き出し、暗号化バックアップの作成が可能です。既存の記録とバックアップの復元はPremiumなしでも利用できます。</string>
+    <string name="privacy_policy_label">プライバシーポリシー</string>
+    <string name="privacy_policy_unavailable">プライバシーポリシーを開けませんでした。お問い合わせ先：%1$s。</string>
 </resources>

@@ -227,4 +227,6 @@
     <string name="load_report_settings">Kayıtlı paylaşım seçimlerini yükle</string>
     <string name="replace_document">Belgeyi değiştir</string>
     <string name="premium_access_note">Ücretsiz sürüm bir araç ve rapor önizlemelerini içerir. Premium ile daha fazla araç, PDF/CSV dışa aktarma ve şifreli yedek oluşturma sunulur. Mevcut kayıtlar ve yedek geri yükleme Premium olmadan da kullanılabilir.</string>
+    <string name="privacy_policy_label">Gizlilik politikası</string>
+    <string name="privacy_policy_unavailable">Gizlilik politikası açılamadı. İletişim: %1$s.</string>
 </resources>

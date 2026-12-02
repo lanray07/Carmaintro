@@ -112,6 +112,7 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
     var busy by remember { mutableStateOf(false) }
     var notice by remember { mutableStateOf<String?>(null) }
     val scope = rememberCoroutineScope()
+    val backupOperation=remember {BackupOperationState()}
     val entries = state.entries.filter { it.vehicleId == vehicle?.id }
     val today=LocalDate.now()
     val periodStart=when(expensePeriod) {1 -> today.withDayOfMonth(1);2 -> today.minusMonths(1).withDayOfMonth(1);3 -> today.withDayOfYear(1);else -> LocalDate.MIN}
@@ -243,8 +244,8 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
                                         Text(s(R.string.localisation_note),style=MaterialTheme.typography.bodySmall)
                                     }
                                     item { PremiumPanel() }
-                                    item {BackupPanel()}
-                                    item { Text(s(R.string.privacy)); Spacer(Modifier.height(12.dp)); Text(s(R.string.read_only_notice)); ConfirmDelete(label=R.string.delete_all,body=R.string.confirm_all) { model.run { model.dao.clearVehicles(); withContext(Dispatchers.IO) { DocumentVault(context).clear(); File(context.cacheDir,"reports").listFiles()?.forEach { it.delete() } } } } }
+                                    item {BackupPanel(backupOperation,scope)}
+                                    item { Text(s(R.string.privacy)); TextButton(onClick={if(!openPrivacyPolicy(context)) notice=context.getString(R.string.privacy_policy_unavailable,"banksmi@mail.com")}) {Text(s(R.string.privacy_policy_label))}; Spacer(Modifier.height(12.dp)); Text(s(R.string.read_only_notice)); ConfirmDelete(label=R.string.delete_all,body=R.string.confirm_all) { model.run { model.dao.clearVehicles(); withContext(Dispatchers.IO) { DocumentVault(context).clear(); File(context.cacheDir,"reports").listFiles()?.forEach { it.delete() } } } } }
                                     item { Text(s(R.string.development),style=MaterialTheme.typography.labelMedium) }
                                 }
                             }

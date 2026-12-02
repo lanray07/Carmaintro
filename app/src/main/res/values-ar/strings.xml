@@ -227,4 +227,6 @@
     <string name="load_report_settings">تحميل خيارات المشاركة المحفوظة</string>
     <string name="replace_document">استبدال المستند</string>
     <string name="premium_access_note">تشمل النسخة المجانية مركبة واحدة ومعاينة التقارير. يتيح Premium إضافة مركبات أخرى وتصدير PDF وCSV وإنشاء نسخ احتياطية مشفرة. تظل السجلات الحالية واستعادة النسخ الاحتياطية متاحة دون Premium.</string>
+    <string name="privacy_policy_label">سياسة الخصوصية</string>
+    <string name="privacy_policy_unavailable">تعذر فتح سياسة الخصوصية. للتواصل: %1$s.</string>
 </resources>

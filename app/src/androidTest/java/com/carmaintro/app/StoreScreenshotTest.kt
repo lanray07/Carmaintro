@@ -22,14 +22,21 @@ class StoreScreenshotTest {
         val previous=prefs.getString("language","")
         // Stable identity makes interrupted capture runs safe to rerun without duplicate fixtures.
         val vehicle=Vehicle(id="store-screenshot-tourer-2020",name="Carmaintro Tourer",year="2020",currency="EUR",unit=DistanceUnit.KM)
-        val record=LogEntry(vehicleId=vehicle.id,kind=RecordKind.SERVICE,date="2026-11-01",title="",odometer="72500",unit=DistanceUnit.KM,amount="180.00",currency="EUR")
-        runBlocking {dao.save(vehicle)}
+        val record=LogEntry(id="store-screenshot-service",vehicleId=vehicle.id,kind=RecordKind.SERVICE,date="2026-11-01",title="",odometer="72500",unit=DistanceUnit.KM,amount="180.00",currency="EUR")
+        runBlocking {dao.delete(vehicle);dao.save(vehicle)} // Only this explicitly owned QA fixture.
         try {
             for((tag,_) in AppLocales.choices) {
                 prefs.edit().putString("language",tag).commit()
                 ui.activityRule.scenario.recreate()
                 val cta=ui.activity.getString(R.string.report_cta)
                 ui.waitUntil(20000) {ui.onAllNodesWithText(cta).fetchSemanticsNodes().isNotEmpty()}
+                // Preview state intentionally survives activity recreation; dismiss any restored
+                // window before capturing the dashboard rather than asserting its obscured nodes.
+                val previewTitle=ui.activity.getString(R.string.preview)
+                if(ui.onAllNodesWithText(previewTitle).fetchSemanticsNodes().isNotEmpty()) {
+                    ui.onNodeWithContentDescription(ui.activity.getString(R.string.close)).performClick()
+                }
+                ui.onNodeWithText(previewTitle).assertDoesNotExist()
                 runBlocking {dao.save(record.copy(title=ui.activity.getString(R.string.service)))}
                 val selected=runBlocking {dao.vehicles().first().first()}
                 if(selected.id!=vehicle.id) {
@@ -47,9 +54,13 @@ class StoreScreenshotTest {
                 ui.waitUntil(20000) {ui.onAllNodesWithText(ui.activity.getString(R.string.preview)).fetchSemanticsNodes().isNotEmpty()}
                 val next=ui.activity.getString(R.string.next)
                 ui.waitUntil(20000) {runCatching {ui.onNodeWithText(next).assertIsEnabled();true}.getOrDefault(false)}
+                ui.waitUntil(20000) {ui.onAllNodesWithContentDescription(ui.activity.getString(R.string.page_of,1,2)).fetchSemanticsNodes().isNotEmpty()}
                 capture(tag,"report")
                 ui.onNodeWithText(next).performClick()
+                ui.waitUntil(20000) {ui.onAllNodesWithContentDescription(ui.activity.getString(R.string.page_of,2,2)).fetchSemanticsNodes().isNotEmpty()}
                 capture(tag,"history")
+                ui.onNodeWithContentDescription(ui.activity.getString(R.string.close)).performClick()
+                ui.waitUntil(10000) {ui.onAllNodesWithText(previewTitle).fetchSemanticsNodes().isEmpty()}
             }
         } finally {
             runBlocking {dao.delete(vehicle)}

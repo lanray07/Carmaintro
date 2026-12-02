@@ -227,4 +227,6 @@
     <string name="load_report_settings">저장한 공유 설정 불러오기</string>
     <string name="replace_document">문서 교체</string>
     <string name="premium_access_note">무료 버전에는 차량 1대와 보고서 미리보기가 포함됩니다. Premium에서는 차량 추가, PDF/CSV 내보내기, 암호화된 백업 생성이 가능합니다. 기존 기록과 백업 복원은 Premium 없이도 이용할 수 있습니다.</string>
+    <string name="privacy_policy_label">개인정보 처리방침</string>
+    <string name="privacy_policy_unavailable">개인정보 처리방침을 열 수 없습니다. 문의: %1$s.</string>
 </resources>

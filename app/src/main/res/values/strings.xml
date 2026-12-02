@@ -227,4 +227,6 @@
     <string name="load_report_settings">Load saved sharing choices</string>
     <string name="replace_document">Replace document</string>
     <string name="premium_access_note">Free includes one vehicle and report previews. Premium adds more vehicles, PDF/CSV exports and encrypted backup creation. Existing records and backup restoration stay available without Premium.</string>
+    <string name="privacy_policy_label">Privacy policy</string>
+    <string name="privacy_policy_unavailable">Could not open the privacy policy. Contact %1$s.</string>
 </resources>

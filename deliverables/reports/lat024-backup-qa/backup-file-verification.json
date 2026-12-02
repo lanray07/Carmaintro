@@ -1,0 +1,10 @@
+{
+  "format": 2,
+  "bytes": 725,
+  "sha256": "dc3d21ee76433ac5614cf374b54f173c7f870f55cb4acdba681a13d4b1099fa8",
+  "vehicles": 2,
+  "entries": 1,
+  "documents": 0,
+  "authenticated_decryption": true,
+  "plaintext_names_in_encrypted_file": false
+}

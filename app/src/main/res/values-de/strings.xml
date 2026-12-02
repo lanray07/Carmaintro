@@ -227,4 +227,6 @@
     <string name="load_report_settings">Gespeicherte Freigabeauswahl laden</string>
     <string name="replace_document">Dokument ersetzen</string>
     <string name="premium_access_note">Kostenlos sind ein Fahrzeug und Berichtsvorschauen enthalten. Premium bietet weitere Fahrzeuge, PDF-/CSV-Exporte und das Erstellen verschlüsselter Sicherungen. Vorhandene Einträge und das Wiederherstellen bleiben ohne Premium verfügbar.</string>
+    <string name="privacy_policy_label">Datenschutzerklärung</string>
+    <string name="privacy_policy_unavailable">Die Datenschutzerklärung konnte nicht geöffnet werden. Kontakt: %1$s.</string>
 </resources>

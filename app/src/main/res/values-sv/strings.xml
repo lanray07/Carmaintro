@@ -227,4 +227,6 @@
     <string name="load_report_settings">Läs in sparade delningsval</string>
     <string name="replace_document">Ersätt dokument</string>
     <string name="premium_access_note">Gratisversionen omfattar ett fordon och förhandsvisning av rapporter. Premium ger fler fordon, PDF-/CSV-export och möjlighet att skapa krypterade säkerhetskopior. Befintliga uppgifter och återställning är tillgängliga utan Premium.</string>
+    <string name="privacy_policy_label">Integritetspolicy</string>
+    <string name="privacy_policy_unavailable">Det gick inte att öppna integritetspolicyn. Kontakta %1$s.</string>
 </resources>

@@ -33,6 +33,7 @@ Evidence: `deliverables/reports/LAT_RELEASE_VALIDATION.md`, `AMAZON_SANDBOX_VALI
 - [x] Owner-approved Premium policy v1 and candidate enforcement, with four JVM policy tests and three physical free-path/database checks.
 - [x] Amazon-distributed 0.2.3: existing entitlement recovery, additional vehicle, PDF/CSV picker saves and share chooser. Paid backup form opens; full LAT backup export remains untested. Publication remains pending.
 - [x] Amazon-distributed 0.2.4: seven preflight checks, two cold starts, two manual Restores, retained fictional vehicles/service record and byte-identical prior PDF/CSV exports. Regional speech label verified.
+- [x] 2 December, actual LAT 0.2.4 encrypted-backup export/restore/re-export: complete authenticated record snapshots identical; both profiles and service retained; prior resale PDF/CSV hashes unchanged. No documents were present. Candidate 0.2.5 fixes password keyboard suggestions and settings-item operation lifetime; physical regression and keyboard checks passed. See `deliverables/reports/LAT_024_BACKUP_ROUNDTRIP.md`.
 - [x] Hosted validation resumed on 2 December 2026: [run 46909539555](https://github.com/lanray07/Carmaintro/actions/runs/46909539555) passed for the previously pushed 0.2.4 source. Each later push still requires its own result.
 - [ ] Owner signing-key/password backup that survives loss of the current Windows account/profile.
 - [ ] Owner-approved published privacy policy, controller identity and applicable regional disclosures. Billing IDs/receipts are disclosed as collected in LAT metadata.

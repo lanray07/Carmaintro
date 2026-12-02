@@ -227,4 +227,6 @@
     <string name="load_report_settings">Muat pilihan berbagi tersimpan</string>
     <string name="replace_document">Ganti dokumen</string>
     <string name="premium_access_note">Versi gratis mencakup satu kendaraan dan pratinjau laporan. Premium menambahkan kendaraan lainnya, ekspor PDF/CSV, dan pembuatan cadangan terenkripsi. Catatan yang sudah ada dan pemulihan cadangan tetap tersedia tanpa Premium.</string>
+    <string name="privacy_policy_label">Kebijakan privasi</string>
+    <string name="privacy_policy_unavailable">Kebijakan privasi tidak dapat dibuka. Hubungi %1$s.</string>
 </resources>

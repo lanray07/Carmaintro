@@ -29,3 +29,5 @@ output/pdf/qa-024*/
 output/qa-024-resale/
 output/lat-023-paid/
 output/report-accessibility/
+output/privacy-worker-review/
+server/output/privacy-worker-review/

@@ -1,0 +1,12 @@
+{
+  "versionName": "0.2.5",
+  "versionCode": 7,
+  "apk_sha256": "05e55f2c6976189071d9bbe3b6e44f19d665bf77b3e16cf88ac261068b05cf4d",
+  "bytes": 7516193,
+  "lat_endpoint_embedded": true,
+  "sandbox_endpoint_absent": true,
+  "public_key_matches": true,
+  "privacy_policy_url_embedded": true,
+  "privacy_publication_pending": true,
+  "public_submission_performed": false
+}

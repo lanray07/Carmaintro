@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-02",
+  "release_name": "Resale and backup polish 0.2.5",
+  "release_id": "amzn1.devportal.apprelease.dc79922ac39945d796d8b529984c50b1",
+  "draft_url": "https://developer.amazon.com/apps-and-games/console/app/amzn1.devportal.mobileapp.d61b00440cb0441c806a3c495f0448aa/beta-release/amzn1.devportal.apprelease.dc79922ac39945d796d8b529984c50b1/submit",
+  "version_name": "0.2.5",
+  "version_code": 7,
+  "uploaded_apk_sha256": "05e55f2c6976189071d9bbe3b6e44f19d665bf77b3e16cf88ac261068b05cf4d",
+  "download_verified_byte_identical": false,
+  "device_selection": {
+    "fire_tablets": 12,
+    "fire_tv": 0,
+    "automotive": 0
+  },
+  "tester_group": "Carmaintro Resale Report LAT",
+  "selected_only_carmaintro_group": true,
+  "verified_after_reload": true,
+  "export_certification_copied_from_previous_release": true,
+  "new_submission_authorization_pending": true,
+  "submit_test_clicked": false,
+  "public_submission_performed": false,
+  "active_lat_version": "0.2.4",
+  "download_verification_note": "Final replacement validated and saved; browser download events timed out, so the final upload has not been independently downloaded and byte-compared.",
+  "privacy_publication_pending": true
+}

@@ -1,0 +1,7 @@
+{
+  "name": "carmaintro-privacy",
+  "main": "privacy-worker.mjs",
+  "compatibility_date": "2026-12-02",
+  "workers_dev": true,
+  "observability": { "enabled": false }
+}

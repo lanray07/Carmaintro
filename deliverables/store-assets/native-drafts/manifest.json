@@ -1,0 +1,1152 @@
+{
+  "version": "0.2.5",
+  "version_code": 7,
+  "qa_apk_sha256": "bc6f17ecac278619a8a881c73c4b52410cae0e823aa410154f8e4a4a1969ecba",
+  "capture_test": "com.carmaintro.app.StoreScreenshotTest.localizedResaleListingCaptures",
+  "assets": [
+    {
+      "locale": "en-GB",
+      "screen": "dashboard",
+      "file": "en-GB-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "a54d02af2a6a6ccb756fa3f549233987499bb2d4fe97076744ec79e46227b73f",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "en-GB",
+      "screen": "privacy",
+      "file": "en-GB-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "4924aad78e7066ec786f97439b97ac7dfdea8e5f260185d2234bbff0213e6a77",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "en-GB",
+      "screen": "report",
+      "file": "en-GB-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "1527d9a9ce4f9c0298ba942e911f987a7b7a96aae9d258c8f34b971e6153dcef",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "en-GB",
+      "screen": "history",
+      "file": "en-GB-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "a379efa0d3b24cbfcfabbdda335b0a22d76c1e5cb180ea9b1eea80ff8ad4ac54",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "en-US",
+      "screen": "dashboard",
+      "file": "en-US-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "cdafddfa97ec681bdba768ded826f110b8e4cd901e0bdcec6e2a524aaf94cde5",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "en-US",
+      "screen": "privacy",
+      "file": "en-US-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "1cc92d82781f1d0c303cf55aaff40db13ab8efe5daa38a348859d77776ec3d9d",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "en-US",
+      "screen": "report",
+      "file": "en-US-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "3371ad5699b584c5343ec70734b3f0693e66abf135816e82434502152a20e067",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "en-US",
+      "screen": "history",
+      "file": "en-US-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "1ff51b4004dfe64c7eacccca1602613ad24d02b87c0c0b8931ad7674617fe2c0",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "en-AU",
+      "screen": "dashboard",
+      "file": "en-AU-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "d8fd0deb1277268cc3265c02ba1c27044e311065108fbef1e8f2f1ca8c85177f",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "en-AU",
+      "screen": "privacy",
+      "file": "en-AU-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "9b4ce11edb5c6e51e24fb176b4e6814c721bc24b675131162233250f1930ff4f",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "en-AU",
+      "screen": "report",
+      "file": "en-AU-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "1527d9a9ce4f9c0298ba942e911f987a7b7a96aae9d258c8f34b971e6153dcef",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "en-AU",
+      "screen": "history",
+      "file": "en-AU-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "a379efa0d3b24cbfcfabbdda335b0a22d76c1e5cb180ea9b1eea80ff8ad4ac54",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "es-ES",
+      "screen": "dashboard",
+      "file": "es-ES-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "c448a95bfdbe44709b36f3a4a32cc36626b67de8320fa2ef59e9817f6630ca05",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "es-ES",
+      "screen": "privacy",
+      "file": "es-ES-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "0dc594702aeb13f9817e167a5216777486bff1904688a805e1b2ab1ebdde38e4",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "es-ES",
+      "screen": "report",
+      "file": "es-ES-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "842b324d75f5bafcfe2558a6406d76293d579510f5bf939523091ee3cfd3a220",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "es-ES",
+      "screen": "history",
+      "file": "es-ES-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "27d6fd8f3b9d38f5b35bfea4092ea55d46056853089751654cafe4413c4c93e9",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "es-419",
+      "screen": "dashboard",
+      "file": "es-419-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "7ad8d39115642c173d67f64b2ddf31194f452ad9a9a425a3277994260c94db1b",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "es-419",
+      "screen": "privacy",
+      "file": "es-419-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "f5890ed274a529c0c420cb461254a863957563d638a789fcffa92f436dd95a61",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "es-419",
+      "screen": "report",
+      "file": "es-419-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "03664d3e1ba817e7ee5ed7da379faf4dd3d3b25cd9dfd9d503fd6d4d7d7fbf62",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "es-419",
+      "screen": "history",
+      "file": "es-419-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "b3945fb735142c553cc8724848d6cd1e1c22aec682e90045eb95d57938433038",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "fr-FR",
+      "screen": "dashboard",
+      "file": "fr-FR-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "af1aec0d0bc067215d1d73e8b55ac1c790c35eb79ab2a6bea77da315fb6ea9fe",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "fr-FR",
+      "screen": "privacy",
+      "file": "fr-FR-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "d579e6688d324b2ea1ef4f76d0dfa7677f4da468b65d5a1ed8f91c80cca7ed75",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "fr-FR",
+      "screen": "report",
+      "file": "fr-FR-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "3363ceba63fb017575965ddb10bf0c660c426eee437034262c0a6d014c782807",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "fr-FR",
+      "screen": "history",
+      "file": "fr-FR-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "e2a4004051e058196a284183de2c1811dc944088e8485bf4b36f94bac1a5acab",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "fr-CA",
+      "screen": "dashboard",
+      "file": "fr-CA-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "8c1d7fffd1e70d0b381dff62aa3e52f0d630ef357a4f3e744179fc4966ba0e47",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "fr-CA",
+      "screen": "privacy",
+      "file": "fr-CA-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "5421fb12ccd82fc32f6ef73358100dd50a1e7dbd01e9450df3a17520d09d37a1",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "fr-CA",
+      "screen": "report",
+      "file": "fr-CA-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "feb1aba10b29a18c68b96ed4a5aeb4e957984e4a413da9c91cd4581129b58373",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "fr-CA",
+      "screen": "history",
+      "file": "fr-CA-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "a5b6edae70ebeb5478be0fd0ebbd1d22b24097a9f4c0d5879471c7232a49bc9e",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "de-DE",
+      "screen": "dashboard",
+      "file": "de-DE-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "f366754ff1dad3b64f11ec73a0bb401feed3166974626fe972a0e75a5abcc979",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "de-DE",
+      "screen": "privacy",
+      "file": "de-DE-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "4e0ff39dc7b64ac278fe2d0a41f4f241c5de0db476b553493b57649576dbda32",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "de-DE",
+      "screen": "report",
+      "file": "de-DE-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "006ed588f2e55597c32cb5f214b8ffe89d3caaba01a8eec35897c94ac8fcbf4f",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "de-DE",
+      "screen": "history",
+      "file": "de-DE-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "fb696e0e93fa8bb7ecd7c51a8e86db55196f9f9a8b0b18d376b832714402ef4b",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "it-IT",
+      "screen": "dashboard",
+      "file": "it-IT-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "2c2ab6bda425cf5defacb220601aff9cb2c48dc21b2f7adca53f953588c1b734",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "it-IT",
+      "screen": "privacy",
+      "file": "it-IT-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "02b3b03f21545bb9a24a5be1368905a2cc43460390c20e1745f49d78c1091344",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "it-IT",
+      "screen": "report",
+      "file": "it-IT-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "edcd5cc40e79e2f9f9dcc47bc6a3d90d1ba02310788c7c9fb96fcdc902995f1c",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "it-IT",
+      "screen": "history",
+      "file": "it-IT-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "9d05808e9bd7d8d6453c958f824507ae43d106d59523ee1f2b5b6aeaec7c040c",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "pt-BR",
+      "screen": "dashboard",
+      "file": "pt-BR-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "ede6da6df6aebb8f42b8072992930f863cc66e71598d334ba54db126f31b0690",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "pt-BR",
+      "screen": "privacy",
+      "file": "pt-BR-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "47582ea34e3e9f1b42796483709a9e1dd2034e61e23673ada9c31be20dbefd74",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "pt-BR",
+      "screen": "report",
+      "file": "pt-BR-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "162365a411c3dd50711ae5513a8cba9dc0c4d9e642ca3786921e811d5e3fd7a6",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "pt-BR",
+      "screen": "history",
+      "file": "pt-BR-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "3de9a2e6749dad85aeae550377293709e7b8e710fe17bb660c011cfc3d65e7c0",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "pt-PT",
+      "screen": "dashboard",
+      "file": "pt-PT-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "7fb62614bf1e6a1a6d1a0515fd1160649f0841e5515ce34549f68e93eb8e11b2",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "pt-PT",
+      "screen": "privacy",
+      "file": "pt-PT-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "d8a9ab98df553a0b765031746ea790166df099960c2bdd0730e3f786fcc531a2",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "pt-PT",
+      "screen": "report",
+      "file": "pt-PT-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "f4b243b8d044bfcadec9be3e4c35116027cc139631efd2e20e24439f6a19353a",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "pt-PT",
+      "screen": "history",
+      "file": "pt-PT-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "a15247b85830d85fd2596bbf044e5e6596866278d041349eb2ad7f3aafa490d1",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "nl-NL",
+      "screen": "dashboard",
+      "file": "nl-NL-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "c654f84895d1bdeaa91cdf9a6d545d13474f8093c5203e07a7fed96568c02fa1",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "nl-NL",
+      "screen": "privacy",
+      "file": "nl-NL-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "17338eb5a15ee6b327c4316dbd78356173791c0e50d397c988259d53e3e9a27d",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "nl-NL",
+      "screen": "report",
+      "file": "nl-NL-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "4c469cfc4eb351d1d1a74c2cb406457e936c81b45761f1c5efa53ead2a237702",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "nl-NL",
+      "screen": "history",
+      "file": "nl-NL-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "e4cb899760bc205f3c08f5e1234279f63c0704f1c48b73f2b7e556b84ab1b68a",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "pl-PL",
+      "screen": "dashboard",
+      "file": "pl-PL-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "b76b3c92cd80aae11d58a381da0c66b67101220c13c63563cca00838a992ff92",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "pl-PL",
+      "screen": "privacy",
+      "file": "pl-PL-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "b554ea5ea6028bf3bfd30e61b553a9ea8e1ce25b1793bf84c384bfdfbabba2e4",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "pl-PL",
+      "screen": "report",
+      "file": "pl-PL-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "27823dafa6c6098f677bebcdf877461e862c3724fdf636fa9f45ec27b386de94",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "pl-PL",
+      "screen": "history",
+      "file": "pl-PL-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "5d733ad6f344a3cc40b3d365a4310decd059132223e15d9e0bc854f6c92df884",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "sv-SE",
+      "screen": "dashboard",
+      "file": "sv-SE-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "e1ca8a66fc9aa6bc5c205d528788bce864e3775155757971ab24cc32e05f224e",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "sv-SE",
+      "screen": "privacy",
+      "file": "sv-SE-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "c664d1711dd7d96aa287c798e2986ef8897cf0f05c87b7480fcfd523097403ab",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "sv-SE",
+      "screen": "report",
+      "file": "sv-SE-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "9b1f2ebadf6fdb09cac325fbba7f3d8c088e66189ba2fd397146af660ecade92",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "sv-SE",
+      "screen": "history",
+      "file": "sv-SE-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "ba9907994e92761cfd8d100e1d0d1c565b7bd82e6e6dc822ed8df58a53600da5",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "ja-JP",
+      "screen": "dashboard",
+      "file": "ja-JP-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "a49233b333a41c30737607e7aaba51befa644edb2746fb69122320515584797e",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "ja-JP",
+      "screen": "privacy",
+      "file": "ja-JP-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "a659665410aa909e8800de60acaff09c8cec54182dab1695d1d53f2d67b19f10",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "ja-JP",
+      "screen": "report",
+      "file": "ja-JP-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "4b47507351e7db7722a8fc4b768454cd670cef3a77757f4f44df4de07dc58d93",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "ja-JP",
+      "screen": "history",
+      "file": "ja-JP-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "4e22576d7c5033e1ae2f56d50257a5c98af1eae8a892ac2dcfbcff59f1d629f9",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "hi-IN",
+      "screen": "dashboard",
+      "file": "hi-IN-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "185551690fc9b999b0953b4383b449313d029909fb57aea1e576b60945d012d3",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "hi-IN",
+      "screen": "privacy",
+      "file": "hi-IN-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "8ce8db3cd794208e19c9d2f20ec1cd5b2356466fee815479898a9b9008493ec1",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "hi-IN",
+      "screen": "report",
+      "file": "hi-IN-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "2ec5ed4ec566de18d4d3877c73beecf1ee8242db940aaf321b84e5cb37f176a9",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "hi-IN",
+      "screen": "history",
+      "file": "hi-IN-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "9a4a6833bae3a9b798ae617355caac18a663bec2af518a7878c71020ee48873a",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "ar",
+      "screen": "dashboard",
+      "file": "ar-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "7774cb8428eac6d93cf51529b375fb8cd96565c29f4479e3638fbbf7e58c714d",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "ar",
+      "screen": "privacy",
+      "file": "ar-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "dea48db4f8fbc5d7c972dd2aabc2f4900bff791a13cc5acefaa56e4351faacef",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "ar",
+      "screen": "report",
+      "file": "ar-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "19e521600467227d41ff9e89b38c3563391587b551ea4a71cb61c5b190a923c6",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "ar",
+      "screen": "history",
+      "file": "ar-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "a722ee14fe53d461723a74d097de4e02e6810d1cb49e4298f34e745c81c6cd66",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "tr-TR",
+      "screen": "dashboard",
+      "file": "tr-TR-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "15f57612ef32b4ffc18763a8282e4244ab7fb78eb4acbedf197efdcb78665d1a",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "tr-TR",
+      "screen": "privacy",
+      "file": "tr-TR-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "87dd4e3840ec08d809efb2179bd2143b51520ff4eed544adbe40261c81f200e1",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "tr-TR",
+      "screen": "report",
+      "file": "tr-TR-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "51591b95b067e08c4a7a3fd13323d504d95ea9588e5c85d85eb7f5c891842e90",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "tr-TR",
+      "screen": "history",
+      "file": "tr-TR-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "34159ff1c05100c5b2539779e89e7fd5e09bb0d2a096ca70ef01bbbf63cf181b",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "id-ID",
+      "screen": "dashboard",
+      "file": "id-ID-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "3dcc065eb1580a036e0a9d083d5e3cec63c77e6ad343b2b71cb35cf20c5958f7",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "id-ID",
+      "screen": "privacy",
+      "file": "id-ID-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "8705e50e52e91349663c50c0fdaecdc0020fa940688e0fad636aecf3c7d3de0d",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "id-ID",
+      "screen": "report",
+      "file": "id-ID-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "22e3ffbd63e941c491ad522189cb30264b947901bf8e0818479b1f32c4c48734",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "id-ID",
+      "screen": "history",
+      "file": "id-ID-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "c174fe29cee0a4d82f7fadbd95d763554b0c94520e2d1e99ae8914fd4269164b",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "ko-KR",
+      "screen": "dashboard",
+      "file": "ko-KR-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "f12a4fc7510d6b129b20134b105e83011a6b83610a32f3893eb84c53a9da9145",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "ko-KR",
+      "screen": "privacy",
+      "file": "ko-KR-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "6835998480b8fbdfcdfba50f54d761192be8a0a0752a59cad1cac496fdc4022b",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "ko-KR",
+      "screen": "report",
+      "file": "ko-KR-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "ffbb9e1b3fd53998341c2d086b2025ad2d9ec36ecfe4bfbb6f7348854181a1cd",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "ko-KR",
+      "screen": "history",
+      "file": "ko-KR-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "0164cc0976cc1cc89d35ae59c470799e3c9bbe58fd429c1c6c95b80da860adbc",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "zh-Hans",
+      "screen": "dashboard",
+      "file": "zh-Hans-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "5216c4cf4aea79ddc9c076fef9a546708a04f0177aa851ba9ef811973f0602f0",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "zh-Hans",
+      "screen": "privacy",
+      "file": "zh-Hans-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "a25ad9e1b0e5e1235af6a392dbf7b65008bca127bd3f840cc86456e495ad9316",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "zh-Hans",
+      "screen": "report",
+      "file": "zh-Hans-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "618357ce310a3a7cfe0f3eb8f401e9e2e6da47f851c06761695c36ca51551ecc",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "zh-Hans",
+      "screen": "history",
+      "file": "zh-Hans-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "1e00b70c8911da7afaa9cbf6b514bf9e6c4cafb45507e4d2c60a0172dc26f1f9",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "zh-Hant",
+      "screen": "dashboard",
+      "file": "zh-Hant-dashboard.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "063d8bd7b7f06be6a151253ba3dfd15a541a66c322e342a2f1d2a590569fc51b",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "zh-Hant",
+      "screen": "privacy",
+      "file": "zh-Hant-privacy.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "f30c8c95a08251ecfb57d930e7849d47091ce3227feac2c98d5ee6ae419bdfdf",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "zh-Hant",
+      "screen": "report",
+      "file": "zh-Hant-report.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "9fe66308f21b375aafce4888fc1fd98c13aee13be23da00028dbb1ccb3d4c3fa",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    },
+    {
+      "locale": "zh-Hant",
+      "screen": "history",
+      "file": "zh-Hant-history.png",
+      "size": [
+        1920,
+        1200
+      ],
+      "sha256": "3adbccd69c8773942a4752d6339c75e7935fe295e8eed740afcfd4d476e494b7",
+      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "linguistic_review": "PENDING",
+      "marketing_approved": false
+    }
+  ]
+}

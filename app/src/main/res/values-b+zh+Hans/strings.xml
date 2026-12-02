@@ -227,4 +227,6 @@
     <string name="load_report_settings">加载已保存的分享选项</string>
     <string name="replace_document">替换文件</string>
     <string name="premium_access_note">免费版支持一辆车和报告预览。Premium 支持添加更多车辆、导出 PDF/CSV 和创建加密备份。无需 Premium 也可访问现有记录和恢复备份。</string>
+    <string name="privacy_policy_label">隐私政策</string>
+    <string name="privacy_policy_unavailable">无法打开隐私政策。请联系：%1$s。</string>
 </resources>

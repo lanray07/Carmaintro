@@ -227,4 +227,6 @@
     <string name="load_report_settings">載入已儲存的分享選項</string>
     <string name="replace_document">取代檔案</string>
     <string name="premium_access_note">免費版支援一輛車及報告預覽。Premium 支援新增更多車輛、匯出 PDF/CSV 及建立加密備份。無需 Premium 也可存取現有紀錄及還原備份。</string>
+    <string name="privacy_policy_label">隱私權政策</string>
+    <string name="privacy_policy_unavailable">無法開啟隱私權政策。請聯絡：%1$s。</string>
 </resources>

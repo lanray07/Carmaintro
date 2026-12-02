@@ -5,8 +5,8 @@
       "resource_folders": [
         "values"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -21,8 +21,8 @@
         "values",
         "values-en-rUS"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -37,8 +37,8 @@
         "values",
         "values-en-rAU"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -52,8 +52,8 @@
       "resource_folders": [
         "values-es"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -68,8 +68,8 @@
         "values-es",
         "values-b+es+419"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -83,8 +83,8 @@
       "resource_folders": [
         "values-fr"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -99,8 +99,8 @@
         "values-fr",
         "values-fr-rCA"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -114,8 +114,8 @@
       "resource_folders": [
         "values-de"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -129,8 +129,8 @@
       "resource_folders": [
         "values-it"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -145,8 +145,8 @@
         "values-pt",
         "values-pt-rBR"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -160,8 +160,8 @@
       "resource_folders": [
         "values-pt"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -175,8 +175,8 @@
       "resource_folders": [
         "values-nl"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -190,8 +190,8 @@
       "resource_folders": [
         "values-pl"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -205,8 +205,8 @@
       "resource_folders": [
         "values-sv"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -220,8 +220,8 @@
       "resource_folders": [
         "values-ja"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -235,8 +235,8 @@
       "resource_folders": [
         "values-hi"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -250,8 +250,8 @@
       "resource_folders": [
         "values-ar"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -265,8 +265,8 @@
       "resource_folders": [
         "values-tr"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -280,8 +280,8 @@
       "resource_folders": [
         "values-in"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -295,8 +295,8 @@
       "resource_folders": [
         "values-ko"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -310,8 +310,8 @@
       "resource_folders": [
         "values-b+zh+Hans"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,
@@ -325,8 +325,8 @@
       "resource_folders": [
         "values-b+zh+Hant"
       ],
-      "source_strings": 228,
-      "translated_strings": 228,
+      "source_strings": 230,
+      "translated_strings": 230,
       "source_plurals": 2,
       "translated_plurals": 2,
       "coverage_percent": 100.0,

@@ -227,4 +227,6 @@
     <string name="load_report_settings">Wczytaj zapisany wybór udostępniania</string>
     <string name="replace_document">Zastąp dokument</string>
     <string name="premium_access_note">Wersja bezpłatna obejmuje jeden pojazd i podgląd raportów. Premium dodaje kolejne pojazdy, eksport PDF/CSV i tworzenie zaszyfrowanych kopii zapasowych. Istniejące dane i przywracanie pozostają dostępne bez Premium.</string>
+    <string name="privacy_policy_label">Polityka prywatności</string>
+    <string name="privacy_policy_unavailable">Nie udało się otworzyć polityki prywatności. Kontakt: %1$s.</string>
 </resources>

@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-02",
+  "draft_saved": true,
+  "verified_after_reload": true,
+  "description_locales_complete": 15,
+  "image_locales_complete": 11,
+  "images_per_locale": 4,
+  "image_uploads": [
+    {
+      "locale": "ja-JP",
+      "status": "Complete"
+    },
+    {
+      "locale": "en-US",
+      "label": "English (U.S.)",
+      "status": "Complete",
+      "asset_ids": [
+        "screenshot_amzn1.dex.asset.f4a3b9cb6cf847b3a227526d2b387fbb0",
+        "screenshot_amzn1.dex.asset.7be90de414a04768aa81367eff3556c21",
+        "screenshot_amzn1.dex.asset.18b13c42a87d43638a5513e3e2eb7f452",
+        "screenshot_amzn1.dex.asset.d0c9e216f33a46cd959117f1c99e1d573"
+      ]
+    },
+    {
+      "locale": "de-DE",
+      "label": "German",
+      "status": "Complete",
+      "asset_ids": [
+        "screenshot_amzn1.dex.asset.eb9c11c58a354168acebac3d9741c7320",
+        "screenshot_amzn1.dex.asset.2601355c6fdb4c3e8f174aba9569a8241",
+        "screenshot_amzn1.dex.asset.f5fdc355ec514a149bb65e5289c3569d2",
+        "screenshot_amzn1.dex.asset.662ca30cb169481a810fe7011e04dc3f3"
+      ]
+    },
+    {
+      "locale": "en-AU",
+      "label": "English (Australia)",
+      "status": "Complete",
+      "asset_ids": [
+        "screenshot_amzn1.dex.asset.e726731c0488482488e51bbbac2e876a0",
+        "screenshot_amzn1.dex.asset.961e564d528a4c9ebcb600b013fa37801",
+        "screenshot_amzn1.dex.asset.b315607635064b3a83beca174b65de0e2",
+        "screenshot_amzn1.dex.asset.b6c2913af72543d5902366abcf210ab33"
+      ]
+    },
+    {
+      "locale": "en-GB",
+      "label": "English (U.K.)",
+      "status": "Complete",
+      "asset_ids": [
+        "screenshot_amzn1.dex.asset.1984997615ff432897a075f5f3a87ec90",
+        "screenshot_amzn1.dex.asset.beb391d290be4d629a3578db64ab91db1",
+        "screenshot_amzn1.dex.asset.c2a6270bb9a14a87a10a8ce60d17c8152",
+        "screenshot_amzn1.dex.asset.d85f88ce44b14296bde2fa5212d49ba13"
+      ]
+    },
+    {
+      "locale": "en-IN",
+      "label": "English (India)",
+      "status": "Complete",
+      "asset_ids": [
+        "screenshot_amzn1.dex.asset.66a8e50fab4841d892f2e4bf73de123f0",
+        "screenshot_amzn1.dex.asset.125bd4a75ed44c6ba8271b4d52bc153a1",
+        "screenshot_amzn1.dex.asset.d99c1bb35a13452787d2d9bd9c72b2302",
+        "screenshot_amzn1.dex.asset.793ce9a3d2dd4dd4bf4de6f4672cf3613"
+      ],
+      "source_locale": "en-GB"
+    },
+    {
+      "locale": "es-ES",
+      "label": "Spanish",
+      "status": "Complete",
+      "asset_ids": [
+        "screenshot_amzn1.dex.asset.1bb4969cbc0441c0872f035a1b4d9e000",
+        "screenshot_amzn1.dex.asset.0ccf381278384882b489a0e620d7c5f81",
+        "screenshot_amzn1.dex.asset.e94541e5024141859abf8de802359d7b2",
+        "screenshot_amzn1.dex.asset.a0bb2359d5af4764b3f14bc1fee8e4483"
+      ]
+    },
+    {
+      "locale": "es-MX",
+      "label": "Spanish (Mexico)",
+      "status": "Complete",
+      "asset_ids": [
+        "screenshot_amzn1.dex.asset.e2d966a6c0ac4157a217c044f0b401290",
+        "screenshot_amzn1.dex.asset.ead2f50f78e44bdfb255f18d7f2bc0981",
+        "screenshot_amzn1.dex.asset.39142ba9615146128552451d44d878ab2",
+        "screenshot_amzn1.dex.asset.caf796bf5e15483f99c72d598a23d2be3"
+      ],
+      "source_locale": "es-419"
+    },
+    {
+      "locale": "fr-FR",
+      "label": "French",
+      "status": "Complete",
+      "asset_ids": [
+        "screenshot_amzn1.dex.asset.8a9b9f53eb534ecf889e0e22ffd248150",
+        "screenshot_amzn1.dex.asset.28abb30b57c84adc9183abbead4c20a11",
+        "screenshot_amzn1.dex.asset.149c0ac55636439f889553c0e56e46be2",
+        "screenshot_amzn1.dex.asset.27626f4e59104d95912100d008e81ddf3"
+      ]
+    },
+    {
+      "locale": "it-IT",
+      "label": "Italian",
+      "status": "Complete",
+      "asset_ids": [
+        "screenshot_amzn1.dex.asset.3a249577f4f14124a7f146f4d8449f680",
+        "screenshot_amzn1.dex.asset.df60db398ec841f682f3340bbc2ebf4e1",
+        "screenshot_amzn1.dex.asset.08af51c9f4df4c099d74724b4e73bcb82",
+        "screenshot_amzn1.dex.asset.c9f6a0f5a014419b9b42897625f7304b3"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "label": "Portuguese (Brazil)",
+      "status": "Complete",
+      "asset_ids": [
+        "screenshot_amzn1.dex.asset.4d70ab4b7ea54ae28c5c91f9672fe57a0",
+        "screenshot_amzn1.dex.asset.0e227ca8de1c458ea830a9ed841b266c1",
+        "screenshot_amzn1.dex.asset.b6b9516235d84db59571c1fbd23206b02",
+        "screenshot_amzn1.dex.asset.5a2fca4efb65486bbf58aeaab7555aa33"
+      ]
+    }
+  ],
+  "privacy_questionnaire": "Saved for review",
+  "public_privacy_policy_url": null,
+  "production_release_created": false,
+  "public_submission_performed": false
+}

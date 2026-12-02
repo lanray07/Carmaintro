@@ -227,4 +227,6 @@
     <string name="load_report_settings">सहेजे साझाकरण विकल्प लोड करें</string>
     <string name="replace_document">दस्तावेज़ बदलें</string>
     <string name="premium_access_note">मुफ़्त संस्करण में एक वाहन और रिपोर्ट का पूर्वावलोकन शामिल है। Premium से अधिक वाहन, PDF/CSV निर्यात और एन्क्रिप्टेड बैकअप बनाना उपलब्ध होता है। मौजूदा रिकॉर्ड और बैकअप बहाल करना Premium के बिना भी उपलब्ध रहते हैं।</string>
+    <string name="privacy_policy_label">गोपनीयता नीति</string>
+    <string name="privacy_policy_unavailable">गोपनीयता नीति नहीं खुल सकी। संपर्क करें: %1$s.</string>
 </resources>

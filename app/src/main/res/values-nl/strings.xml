@@ -227,4 +227,6 @@
     <string name="load_report_settings">Opgeslagen deelkeuzes laden</string>
     <string name="replace_document">Document vervangen</string>
     <string name="premium_access_note">Gratis omvat één voertuig en rapportvoorbeelden. Premium voegt meer voertuigen, PDF-/CSV-export en het maken van versleutelde back-ups toe. Bestaande gegevens en het herstellen van back-ups blijven zonder Premium beschikbaar.</string>
+    <string name="privacy_policy_label">Privacybeleid</string>
+    <string name="privacy_policy_unavailable">Het privacybeleid kan niet worden geopend. Neem contact op via %1$s.</string>
 </resources>

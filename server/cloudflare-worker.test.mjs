@@ -1,6 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createCloudflareHandler} from './cloudflare-worker.mjs';
+import {createPrivacyHandler} from './privacy-handler.mjs';
+import {readFileSync} from 'node:fs';
+const privacyHtml=readFileSync(new URL('../docs/public/privacy.html',import.meta.url),'utf8');
+test('privacy Worker serves the notice with restrictive headers',async()=>{const r=await createPrivacyHandler(privacyHtml).fetch(new Request('https://policy/privacy'));assert.equal(r.status,200);assert.match(r.headers.get('Content-Type'),/^text\/html; charset=utf-8$/);assert.match(r.headers.get('Content-Security-Policy'),/default-src 'none'/);assert.equal(r.headers.get('Referrer-Policy'),'no-referrer');assert.equal(r.headers.get('Set-Cookie'),null);assert.equal(await r.text(),privacyHtml);});
+test('privacy Worker HEAD has headers and no body',async()=>{const r=await createPrivacyHandler(privacyHtml).fetch(new Request('https://policy/privacy',{method:'HEAD'}));assert.equal(r.status,200);assert.equal(await r.text(),'');});
+test('privacy Worker bounds routes and methods',async()=>{const worker=createPrivacyHandler(privacyHtml);assert.equal((await worker.fetch(new Request('https://policy/verify-amazon'))).status,404);const post=await worker.fetch(new Request('https://policy/privacy',{method:'POST',body:'unused'}));assert.equal(post.status,405);assert.equal(post.headers.get('Allow'),'GET, HEAD');});
+test('privacy notice names the approved operator/contact without active tracking',()=>{assert.match(privacyHtml,/<html lang="en">/);assert.match(privacyHtml,/Lanray/);assert.match(privacyHtml,/mailto:banksmi@mail\.com/);assert.doesNotMatch(privacyHtml,/<script|<iframe|<img|\bTODO\b|\[CONTROLLER\]/i);});
 const env={AMAZON_SHARED_SECRET:'test-secret',AMAZON_PREMIUM_SKU:'test.premium',AMAZON_ENVIRONMENT:'sandbox'};
 const request=()=>new Request('https://test/verify-amazon',{method:'POST',headers:{'Content-Type':'application/json','CF-Connecting-IP':'192.0.2.1'},body:JSON.stringify({userId:'user',receiptId:'receipt',sku:env.AMAZON_PREMIUM_SKU})});
 const upstream=async()=>Response.json({receiptId:'receipt',productId:env.AMAZON_PREMIUM_SKU,productType:'ENTITLED',cancelDate:null,purchaseDate:Date.now()-1000,testTransaction:true,betaProduct:false});

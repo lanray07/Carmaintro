@@ -227,4 +227,6 @@
     <string name="load_report_settings">Cargar opciones de uso compartido guardadas</string>
     <string name="replace_document">Reemplazar documento</string>
     <string name="premium_access_note">La versión gratuita incluye un vehículo y vistas previas de informes. Premium añade más vehículos, exportaciones PDF/CSV y copias de seguridad cifradas. Los registros existentes y la restauración siguen disponibles sin Premium.</string>
+    <string name="privacy_policy_label">Política de privacidad</string>
+    <string name="privacy_policy_unavailable">No se pudo abrir la política de privacidad. Contacta con %1$s.</string>
 </resources>
