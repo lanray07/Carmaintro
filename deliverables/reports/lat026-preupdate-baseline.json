@@ -1,7 +1,8 @@
 {
-  "checkedAt": "2026-12-02T17:53:15.757565+00:00",
+  "checkedAt": "2026-12-02T18:22:28.278924+00:00",
   "versionName": "0.2.5",
   "versionCode": 7,
+  "targetSdk": 35,
   "installer": "com.amazon.venezia",
   "apkSha256": "d495e2aa72bf832b5396e84611fd5c14652ba8339ebea44f64739729dd79893d",
   "checks": {
@@ -12,6 +13,7 @@
     "sandboxEndpointAbsent": true,
     "publicKeyMatches": true,
     "expectedVersionCode": true,
+    "expectedTargetSdk": true,
     "uploadedCodeAndResourcesMatch": true
   },
   "passed": true,

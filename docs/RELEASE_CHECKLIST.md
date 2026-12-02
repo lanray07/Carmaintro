@@ -49,3 +49,11 @@ Do not promote the LAT app or test IAP to public production merely because local
 - [x] Private LAT 0.2.5/code 7 submitted with owner-approved export certification, installed through Amazon, and verified for code/resource provenance, Premium restore, wrong-passphrase rejection, complete record-retention snapshots, encrypted restore/re-export and new resale PDF/CSV saves. No vault documents were present in the live snapshot; broader document/device coverage remains separate.
 
 - [x] Dedicated production verifier deployed, server-only secret configured with owner approval, missing rate limiter fails closed, live rejection preflight passed. Real production purchase and public catalog activation remain pending. See PRODUCTION_026_PREPARATION.md.
+
+- [x] 0.2.6/API 36/Compose UI 1.8.3: ten native regressions on physical Fire API 28 and ten on an AOSP API 36 tablet emulator, including 200% report text, portrait/landscape, RTL, reachable final actions, report recreation and backup lifecycle/migration. This does not certify every supported device or audible speech.
+- [x] Final signed LAT/production candidates verified for owner certificate, version, public key, target SDK, Compose runtime and separate endpoints.
+- [x] Owner-approved production rate-limit privacy clarification published; live source and HTTP/security-header checks passed.
+- [x] Private LAT 0.2.6/code 8 submitted with explicit owner export certification and now Test in-progress. Only the existing Carmaintro tester group and 12 Fire-tablet selections were retained.
+- [ ] Amazon-distributed 0.2.6 update, restore and full record-retention snapshot checks; the prepared free-delivery action awaits its displayed terms approval.
+
+Current detailed evidence: `deliverables/reports/PRODUCTION_026_RELEASE_CHECKS.md`.

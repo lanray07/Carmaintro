@@ -20,7 +20,7 @@ LAT_URL = b"https://carmaintro-amazon-lat-verification.lanraybanks.workers.dev/v
 SANDBOX_URL = b"https://carmaintro-amazon-verification.lanraybanks.workers.dev/verify-amazon"
 
 
-def inspect(adb, expected_version_code=None, serial=None, uploaded_apk=None):
+def inspect(adb, expected_version_code=None, serial=None, uploaded_apk=None, expected_target_sdk=None):
     def run(*args):
         return subprocess.check_output([adb, *(['-s', serial] if serial else []), *args], timeout=60)
 
@@ -31,6 +31,7 @@ def inspect(adb, expected_version_code=None, serial=None, uploaded_apk=None):
     package = run("shell", "dumpsys", "package", PACKAGE).decode()
     version_code = int(re.search(r"versionCode=(\d+)", package).group(1))
     version_name = re.search(r"versionName=(\S+)", package).group(1)
+    target_sdk = int(re.search(r"targetSdk=(\d+)", package).group(1))
     installers = run("shell", "pm", "list", "packages", "-i", PACKAGE).decode().splitlines()
     installer = next((line.split("installer=", 1)[1].strip() for line in installers
                       if line.startswith(f"package:{PACKAGE} ") and "installer=" in line), None)
@@ -48,6 +49,8 @@ def inspect(adb, expected_version_code=None, serial=None, uploaded_apk=None):
     }
     if expected_version_code is not None:
         checks["expectedVersionCode"] = version_code == expected_version_code
+    if expected_target_sdk is not None:
+        checks["expectedTargetSdk"] = target_sdk == expected_target_sdk
     upload_comparison = None
     if uploaded_apk is not None:
         with zipfile.ZipFile(io.BytesIO(apk)) as installed, zipfile.ZipFile(uploaded_apk) as uploaded:
@@ -59,7 +62,7 @@ def inspect(adb, expected_version_code=None, serial=None, uploaded_apk=None):
             upload_comparison = {'uploadedSha256': hashlib.sha256(uploaded_apk.read_bytes()).hexdigest(),
                                  'comparedMembers': sorted(members)}
     return {"checkedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-            "versionName": version_name, "versionCode": version_code,
+            "versionName": version_name, "versionCode": version_code, "targetSdk": target_sdk,
             "installer": installer, "apkSha256": hashlib.sha256(apk).hexdigest(),
             "checks": checks, "passed": all(checks.values()), "uploadComparison": upload_comparison,
             "scope": "Installation provenance/configuration only; does not certify purchase or restore."}
@@ -71,10 +74,11 @@ if __name__ == "__main__":
     parser.add_argument("--adb", default=str(sdk / "platform-tools" / ("adb.exe" if os.name == "nt" else "adb")))
     parser.add_argument("--output", type=Path, default=ROOT / "deliverables/reports/lat-installed-preflight.json")
     parser.add_argument("--expected-version-code", type=int, help="Fail if an older LAT build is still installed")
+    parser.add_argument("--expected-target-sdk", type=int, help="Verify the distributed manifest target SDK")
     parser.add_argument("--serial", help="Select a connected device; not included in the report")
     parser.add_argument("--uploaded-apk", type=Path, help="Compare installed DEX/resources against the signed upload")
     args = parser.parse_args()
-    report = inspect(args.adb, args.expected_version_code, args.serial, args.uploaded_apk)
+    report = inspect(args.adb, args.expected_version_code, args.serial, args.uploaded_apk, args.expected_target_sdk)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, indent=2))
