@@ -1,6 +1,8 @@
 package com.carmaintro.app
 
 import android.content.pm.ActivityInfo
+import android.app.UiAutomation
+import android.os.Build
 import android.content.res.Configuration
 import android.graphics.Bitmap
 import androidx.activity.compose.setContent
@@ -42,7 +44,13 @@ class ReportAccessibilityTest {
         val orientation=ui.activity.requestedOrientation
         val previousLocale=Locale.getDefault()
         val expected=if(portrait) Configuration.ORIENTATION_PORTRAIT else Configuration.ORIENTATION_LANDSCAPE
-        ui.runOnUiThread {ui.activity.requestedOrientation=if(portrait) ActivityInfo.SCREEN_ORIENTATION_PORTRAIT else ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE}
+        val automation=InstrumentationRegistry.getInstrumentation().uiAutomation
+        @Suppress("DEPRECATION") val originalRotation=ui.activity.windowManager.defaultDisplay.rotation
+        val rotateDisplay=Build.VERSION.SDK_INT>=36 && ui.activity.resources.configuration.smallestScreenWidthDp>=600
+        // Android 16 intentionally ignores activity orientation locks on tablets.
+        // Exercise an actual display rotation instead of opting the app out of adaptive behavior.
+        if(rotateDisplay) automation.setRotation(if(ui.activity.resources.configuration.orientation==expected) originalRotation else (originalRotation+1)%4)
+        else ui.runOnUiThread {ui.activity.requestedOrientation=if(portrait) ActivityInfo.SCREEN_ORIENTATION_PORTRAIT else ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE}
         ui.waitUntil(10000){ui.activity.resources.configuration.orientation==expected}
         // The configuration value can change before the recreated activity's
         // initial composition has settled. Do not replace its content mid-launch.
@@ -79,10 +87,13 @@ class ReportAccessibilityTest {
                 ui.waitUntil(15000){ui.onAllNodesWithContentDescription(page).fetchSemanticsNodes().isNotEmpty()}
             } catch(error:Throwable) {
                 capture(folder,"$stem-failure.png")
-                File(folder,"$stem-failure-semantics.txt").writeText(ui.onRoot(useUnmergedTree=true).printToString())
+                File(folder,"$stem-failure-semantics.txt").writeText(ui.onAllNodes(isRoot(),useUnmergedTree=true).fetchSemanticsNodes().joinToString("\n"))
                 throw error
             }
-            assertTrue("Dialog did not apply 200% text",ui.onNodeWithText(local.getString(R.string.preview)).fetchSemanticsNode().boundsInRoot.height>=50f)
+            // Measure in dp: Android 14+ nonlinear font scaling and different display
+            // densities make a fixed 50-pixel threshold invalid. The normal title line is 28dp.
+            val enlargedTitleMinimum=32f*ui.activity.resources.displayMetrics.density
+            assertTrue("Dialog did not enlarge the title",ui.onNodeWithText(local.getString(R.string.preview)).fetchSemanticsNode().boundsInRoot.height>=enlargedTitleMinimum)
             val image=ui.onNodeWithContentDescription(page)
             runCatching {image.performScrollTo()}
             capture(folder,"$stem-preview.png")
@@ -90,8 +101,13 @@ class ReportAccessibilityTest {
             assertTrue("Report page collapsed at 200% text",image.fetchSemanticsNode().boundsInRoot.height>=180f)
             for(id in listOf(R.string.next,R.string.export,R.string.share,R.string.save_csv,R.string.spoken_feedback)) {
                 val action=ui.onNodeWithText(local.getString(id))
-                runCatching {action.performScrollTo()}
-                action.assertIsDisplayed().assertHasClickAction()
+                try {
+                    action.performScrollTo()
+                    action.assertIsDisplayed().assertHasClickAction()
+                } catch(error:Throwable) {
+                    capture(folder,"$stem-action-$id-failure.png")
+                    throw AssertionError("Report action ${local.getString(id)} is not reachable",error)
+                }
             }
             capture(folder,"$stem-actions.png")
             ui.onNodeWithContentDescription(local.getString(R.string.close)).assertExists()
@@ -102,6 +118,7 @@ class ReportAccessibilityTest {
                 ui.activity.resources.updateConfiguration(originalConfig,ui.activity.resources.displayMetrics)
                 ui.activity.requestedOrientation=orientation
             }
+            if(rotateDisplay) {automation.setRotation(originalRotation);automation.setRotation(UiAutomation.ROTATION_UNFREEZE)}
         }
     }
     private fun capture(folder:File,name:String) {

@@ -147,8 +147,10 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
                             }
                             if(vehicle != null && tab != 4) item {
                                 var expanded by remember { mutableStateOf(false) }
+                                Box(Modifier.fillMaxWidth()) {
                                 OutlinedButton(onClick={expanded=true},modifier=Modifier.fillMaxWidth()) { Icon(AppIcons.Car,null); Spacer(Modifier.width(12.dp)); Text(vehicle.name + if(vehicle.archived) " · " + s(R.string.archived) else ""); Icon(Icons.Outlined.KeyboardArrowDown,null) }
                                 DropdownMenu(expanded=expanded,onDismissRequest={expanded=false}) { state.vehicles.forEach { v -> DropdownMenuItem(text={Text(v.name)},onClick={selectedId=v.id; expanded=false}) } }
+                                }
                             }
                             when(tab) {
                                 0 -> if(vehicle != null) {

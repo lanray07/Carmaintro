@@ -17,7 +17,7 @@ def include_source(path):
     if set(relative.parts)&{'.git','.gradle','.kotlin','.wrangler','node_modules','build','deliverables','tmp','output','__pycache__'}:return False
     name=path.name
     if name=='local.properties' or (name.startswith('.env') and name!='.env.example') or name.startswith('.dev.vars'):return False
-    if path.suffix.lower() in {'.jks','.keystore','.p12','.pfx','.key','.dpapi'}:return False
+    if path.suffix.lower() in {'.jks','.keystore','.p12','.pfx','.key','.dpapi','.crmsigning'}:return False
     if path.suffix.lower()=='.pem' and name!='AppstoreAuthenticationKey.pem':return False
     return True
 

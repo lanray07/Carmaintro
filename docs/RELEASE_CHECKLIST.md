@@ -1,4 +1,4 @@
-# Release checklist — current evidence, 28 November 2026
+# Release checklist — current evidence, 2 December 2026
 
 Checked items cover their stated scope only. The full master brief and public production release are not complete.
 
@@ -6,10 +6,10 @@ Checked items cover their stated scope only. The full master brief and public pr
 
 - [x] Database v1-to-v2 migration and encrypted portable backup/restore regressions.
 - [x] Original adaptive/themed icon and premium listing icons.
-- [x] Structural localization: 228 source strings, 22 regional targets, 17 languages; native worldwide UI/PDF regression fixtures.
+- [x] Structural localization: 230 source strings, 22 regional targets, 17 languages; native worldwide UI/PDF regression fixtures. Human wording review remains pending.
 - [x] Resale release fixtures: three actual native PDF/CSV pairs, 21 pages, privacy, mixed-currency totals, selected photo, schedule units, evidence links and repeated disclosure checks.
 - [x] Physical Fire API 28 regression: 13 passing tests; report and actual sandbox-restore targeted checks also passed.
-- [x] JVM tests, Android lint, 43 Node verifier/Worker tests and three delivery privacy checks passed locally.
+- [x] JVM tests, Android lint, 48 Node verifier/Worker tests and three delivery privacy checks passed locally.
 - [x] Approved one-time SKU and GBP 4.99 base price with Amazon regional equivalents.
 - [x] Actual App Tester purchase, fulfillment, restore, cancellation and revocation; new client environment binding verified by a real sandbox restore.
 - [x] Test-only IAP submission Approved; private LAT track is Test in-progress.
@@ -47,3 +47,5 @@ Evidence: `deliverables/reports/LAT_RELEASE_VALIDATION.md`, `AMAZON_SANDBOX_VALI
 Do not promote the LAT app or test IAP to public production merely because local tests or CI pass.
 
 - [x] Private LAT 0.2.5/code 7 submitted with owner-approved export certification, installed through Amazon, and verified for code/resource provenance, Premium restore, wrong-passphrase rejection, complete record-retention snapshots, encrypted restore/re-export and new resale PDF/CSV saves. No vault documents were present in the live snapshot; broader document/device coverage remains separate.
+
+- [x] Dedicated production verifier deployed, server-only secret configured with owner approval, missing rate limiter fails closed, live rejection preflight passed. Real production purchase and public catalog activation remain pending. See PRODUCTION_026_PREPARATION.md.

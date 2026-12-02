@@ -1,5 +1,7 @@
 # Known limitations and remaining implementation
 
+A separate 0.2.6/code 8 production preparation candidate now targets API 36, fixes vehicle-selector menu placement, and has a dedicated production verifier with an owner-approved server-only secret. See PRODUCTION_026_PREPARATION.md for validation scope and remaining gates. The installed Amazon app remains private LAT 0.2.5.
+
 The 2 December 2026 submission draft uses a new 0.2.5/code 7 candidate with corrected UI separators and locale-formatted latest mileage. The Amazon-installed private LAT build is now 0.2.5, with verified purchase restore, authenticated backup roundtrip and resale PDF/CSV exports; no public production build or test-IAP promotion is implied. See `deliverables/reports/AMAZON_SUBMISSION_DRAFT_2026-12-02.md` for the current forms, asset and validation status. Earlier CI restrictions described in historical reports no longer prevent Actions runs: the 0.2.4 recovery run and the first 0.2.5 source push passed on 2 December.
 
 The complete master brief has **not** been implemented. Test results do not establish production or store readiness. See `MILESTONE_2_VALIDATION.md` for current evidence; older delivery reports concern the earlier milestone.

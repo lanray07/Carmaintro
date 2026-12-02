@@ -8,13 +8,13 @@ plugins {
 }
 android {
     namespace = "com.carmaintro.app"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.carmaintro.app"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 7
-        versionName = "0.2.5"
+        targetSdk = 36
+        versionCode = 8
+        versionName = "0.2.6"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         fun configured(name:String,fallback:String="")=providers.gradleProperty(name).orNull.orEmpty().ifBlank {fallback}.also { require(it.matches(Regex("[A-Za-z0-9._:/-]*"))) }
         val environment=configured("carmaintro.amazonEnvironment","sandbox")

@@ -2,6 +2,10 @@
 
 The user's latest instruction makes the Vehicle Resale History Report the first development priority. The full master brief is preserved in MASTER_BRIEF.md. Native Android only; no website.
 
+## Current release preparation — 2 December 2026
+
+Private Amazon LAT 0.2.5 has verified restore, backup retention and resale exports. Candidate 0.2.6 targets API 36 and fixes the vehicle selector anchor; its separate production verifier and server-only secret are deployed. See PRODUCTION_026_PREPARATION.md for exact evidence and owner-controlled release gates. Historical milestone entries below retain their original scope.
+
 ## First integrated milestone
 
 1. Kotlin / Compose / Room foundation with local vehicles and dated records.

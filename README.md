@@ -4,7 +4,7 @@ Native Kotlin / Jetpack Compose vehicle recordkeeping for Fire tablets and compa
 
 ## Run
 
-Requirements: JDK 17, Android SDK platform 35, SDK build tools, and an API 26+ device or emulator. Set `ANDROID_HOME` or put your SDK path in the ignored `local.properties` file.
+Requirements: JDK 17, Android SDK platform 36, SDK build tools, and an API 26+ device or emulator. Set `ANDROID_HOME` or put your SDK path in the ignored `local.properties` file. Gradle may download the required SDK where its license is already accepted.
 
 ```powershell
 .\gradlew.bat :app:assembleDebug :app:testDebugUnitTest
@@ -13,7 +13,7 @@ Requirements: JDK 17, Android SDK platform 35, SDK build tools, and an API 26+ d
 python tools/localize.py
 ```
 
-On macOS/Linux use `./gradlew`. Debug APK: `app/build/outputs/apk/debug/app-debug.apk`. Release builds are **unsigned** until an owner-controlled signing configuration is supplied. No signing keys are generated or checked in.
+On macOS/Linux use `./gradlew`. Debug APK: `app/build/outputs/apk/debug/app-debug.apk`. Release builds are **unsigned** until an owner-controlled signing configuration is supplied. Owner signing material stays outside Git. On the configured Windows owner account, `tools/build_lat.ps1` builds a private LAT candidate and `tools/build_production.ps1` builds a separate production candidate. Neither submits an app. See [signing recovery](docs/SIGNING_RECOVERY.md) for the remaining owner-controlled backup step.
 
 ## Architecture
 

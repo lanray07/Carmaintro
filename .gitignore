@@ -11,6 +11,7 @@ local.properties
 *.jks
 *.keystore
 *.dpapi
+*.crmsigning
 .env
 .env.*
 !.env.example
@@ -31,3 +32,6 @@ output/lat-023-paid/
 output/report-accessibility/
 output/privacy-worker-review/
 server/output/privacy-worker-review/
+output/device-qa/
+output/production-worker-review/
+server/output/production-worker-review/

@@ -43,7 +43,8 @@ export function createCloudflareHandler(fetcher=(...args)=>globalThis.fetch(...a
     async fetch(request,env) {
       const reply=(status,body)=>Response.json(body,{status,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
       const path=new URL(request.url).pathname;
-      const ready=Boolean(env.AMAZON_SHARED_SECRET && env.AMAZON_PREMIUM_SKU && ['sandbox','lat','production'].includes(env.AMAZON_ENVIRONMENT));
+      const limiterReady=env.AMAZON_ENVIRONMENT!=='production' || typeof env.VERIFICATION_LIMITER?.limit==='function';
+      const ready=Boolean(env.AMAZON_SHARED_SECRET && env.AMAZON_PREMIUM_SKU && ['sandbox','lat','production'].includes(env.AMAZON_ENVIRONMENT) && limiterReady);
       if(path==='/health' && request.method==='GET') return reply(200,{service:'carmaintro-amazon-verification',ready,environment:env.AMAZON_ENVIRONMENT??'unconfigured'});
       if(path!=='/verify-amazon') return reply(404,{error:'not_found'});
       if(request.method!=='POST') return reply(405,{error:'method_not_allowed'});

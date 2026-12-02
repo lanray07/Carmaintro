@@ -1,0 +1,17 @@
+{
+  "url": "https://carmaintro-amazon-production-verification.lanraybanks.workers.dev/verify-amazon",
+  "health": {
+    "service": "carmaintro-amazon-verification",
+    "ready": true,
+    "environment": "production"
+  },
+  "invalid_receipt_rejected": true,
+  "invalid_input_status": 400,
+  "wrong_method_status": 405,
+  "unknown_path_status": 404,
+  "edge_binding": "60 requests per 60 seconds per IP per Cloudflare location",
+  "secret_configured_server_only": true,
+  "test_or_LAT_receipt_does_not_grant": "covered by mode-matrix tests; no live beta receipt available for this probe",
+  "live_production_purchase": "NOT_TESTED_CATALOG_NOT_PUBLIC",
+  "public_app_submitted": false
+}
