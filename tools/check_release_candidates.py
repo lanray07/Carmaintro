@@ -9,6 +9,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 CERT = 'e50bf5015b9cab40ea0c076fe890ef65548fbada8b81bc9ecd13aa1750ecfd96'
+COMPOSE_UI_VERSION = '1.8.3'  # Includes constraint-based full-screen dialog measurement.
 HOSTS = {
     'lat': 'https://carmaintro-amazon-lat-verification.lanraybanks.workers.dev/verify-amazon',
     'production': 'https://carmaintro-amazon-production-verification.lanraybanks.workers.dev/verify-amazon',
@@ -39,6 +40,8 @@ def main():
         with zipfile.ZipFile(apk) as archive:
             dex = b''.join(archive.read(name) for name in archive.namelist() if re.fullmatch(r'classes\d*\.dex', name))
             assert archive.read('assets/AppstoreAuthenticationKey.pem') == public_key
+            compose_ui = archive.read('META-INF/androidx.compose.ui_ui.version').decode().strip()
+            assert compose_ui == COMPOSE_UI_VERSION, f'{mode}: unexpected Compose UI version {compose_ui}'
         assert HOSTS[mode].encode() in dex, f'{mode}: expected verifier missing'
         for other, url in HOSTS.items():
             if other != mode:
@@ -47,6 +50,7 @@ def main():
             'sha256': hashlib.sha256(apk.read_bytes()).hexdigest(), 'certificate_sha256': cert,
             'public_key_sha256': hashlib.sha256(public_key).hexdigest(), 'checks': 'PASS',
             'package': 'com.carmaintro.app', 'min_sdk': 26, 'target_sdk': 36,
+            'compose_ui_version': compose_ui,
             'verification_url': HOSTS[mode], 'debuggable': False})
     output = ROOT / 'deliverables/reports/release-candidate-artifacts.json'
     output.write_text(json.dumps(result, indent=2) + '\n', encoding='utf-8')

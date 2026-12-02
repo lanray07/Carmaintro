@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-12-02T18:19:01.019534+00:00",
+  "candidate": "0.2.6/code 8",
+  "package": "com.carmaintro.app.qa",
+  "target_sdk": 36,
+  "compose_ui": "1.8.3",
+  "native_runs": [
+    {
+      "device": "KFTRWI Fire / API 28",
+      "tests": 10,
+      "failures": 0,
+      "seconds": 71.337,
+      "scope": {
+        "ReportAccessibilityTest": 5,
+        "ReportRecreationTest": 1,
+        "ResaleReleaseTest": 1,
+        "UpgradeBackupTests": 2,
+        "BackupUiLifecycleTest": 1
+      },
+      "log_sha256": "802eed3eceed0c638307d3eb9229a2273fff6558aa584b699f7059599d073541"
+    },
+    {
+      "device": "AOSP Android 16 tablet emulator / API 36",
+      "tests": 10,
+      "failures": 0,
+      "seconds": 88.474,
+      "scope": {
+        "ReportAccessibilityTest": 5,
+        "ReportRecreationTest": 1,
+        "ResaleReleaseTest": 1,
+        "UpgradeBackupTests": 2,
+        "BackupUiLifecycleTest": 1
+      },
+      "log_sha256": "60b7f4a577892f4e4d9b62663df842c983e572d58c4dd548e64e926dc0052fc3"
+    }
+  ],
+  "artifacts": {
+    "app/build/outputs/apk/qa/app-qa.apk": "d9a83aa34426f09b204a25f51f7a9c845635bf4714a1e212fc15cd6ba1439d99",
+    "app/build/outputs/apk/androidTest/qa/app-qa-androidTest.apk": "1e45f3cf04c9330d9bcd2eabb831dfacee574d39756a80a3594ba9f975fef96e"
+  },
+  "source_files": {
+    "app/build.gradle.kts": "8c6bd597e439a869c58151aa9eb195ea0dba6fa397ebbd0807acd1cb22f8eb2d",
+    "app/src/main/java/com/carmaintro/app/MainActivity.kt": "937a147000baf3c95569eb84940780f8b09c68c63f488f2bec260b32c918fc2e",
+    "app/src/androidTest/java/com/carmaintro/app/ReportAccessibilityTest.kt": "c86bc7244be69021b0e4ba0681df8e4533a9c14ce08badc9b4965d97489694c1"
+  },
+  "resale_fixture_pairs": 3,
+  "resale_fixture_pages": 21,
+  "voice_scope": "Spoken-feedback control reachability only; no successful speech-service claim",
+  "device_scope": "One physical Fire model plus one AOSP emulator; no Fire OS 16 hardware or phone certification",
+  "distributed_LAT_026": "Not installed or tested at this checkpoint",
+  "prior_failures": "Earlier runs exposed orientation/density assumptions, emulator System UI interruptions, and the legacy Compose full-screen dialog height defect. Insets alone did not resolve the latter; the 1.8.3 runs above passed."
+}
