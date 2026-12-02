@@ -6,6 +6,7 @@ Połącz serwis, koszty i historię pojazdu. Dane pozostają na urządzeniu. Kon
 
 Zamień zapisy w przejrzystą, profesjonalną historię.
 
+• Historia pojazdu do sprzedaży
 • Konserwacja
 • Zapisana historia
 • Zapisane koszty eksploatacji
@@ -13,11 +14,13 @@ Zamień zapisy w przejrzystą, profesjonalną historię.
 • Koszt ładowania na kWh
 • Oferty naprawy
 • Dokumenty potwierdzające
-• Przenośna zaszyfrowana kopia
-• Historia pojazdu do sprzedaży
+
+Wersja bezpłatna obejmuje jeden pojazd i podgląd raportów. Premium dodaje kolejne pojazdy, eksport PDF/CSV i tworzenie zaszyfrowanych kopii zapasowych. Istniejące dane i przywracanie pozostają dostępne bez Premium.
 
 Raport zawiera dane wprowadzone lub zaimportowane przez właściciela. Nie jest niezależnie zweryfikowaną historią pojazdu, badaniem technicznym ani świadectwem dopuszczenia do ruchu.
 
 Treść dokumentów nie jest dołączana. Nazwy plików podaje właściciel i nie potwierdzają one autentyczności.
 
 Jednorazowy zakup Premium. Cena Amazon jest widoczna przed zakupem. Bez subskrypcji.
+
+Weryfikacja wysyła tylko identyfikatory konta i paragonu Amazon do usługi sprawdzającej. Dane pojazdu zostają na urządzeniu. Wymagany jest internet.

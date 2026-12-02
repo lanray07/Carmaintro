@@ -4,7 +4,7 @@
     "file": "en-GB.md",
     "title": "Carmaintro",
     "headline_characters": 53,
-    "description_characters": 768,
+    "description_characters": 1127,
     "candidate_search_terms": [
       "Maintenance",
       "Service",
@@ -22,7 +22,7 @@
     "file": "en-US.md",
     "title": "Carmaintro",
     "headline_characters": 53,
-    "description_characters": 768,
+    "description_characters": 1127,
     "candidate_search_terms": [
       "Maintenance",
       "Service",
@@ -40,7 +40,7 @@
     "file": "en-AU.md",
     "title": "Carmaintro",
     "headline_characters": 53,
-    "description_characters": 768,
+    "description_characters": 1127,
     "candidate_search_terms": [
       "Maintenance",
       "Service",
@@ -58,7 +58,7 @@
     "file": "es-ES.md",
     "title": "Carmaintro",
     "headline_characters": 60,
-    "description_characters": 892,
+    "description_characters": 1289,
     "candidate_search_terms": [
       "Mantenimiento",
       "Revisión",
@@ -76,7 +76,7 @@
     "file": "es-419.md",
     "title": "Carmaintro",
     "headline_characters": 60,
-    "description_characters": 890,
+    "description_characters": 1287,
     "candidate_search_terms": [
       "Mantenimiento",
       "Revisión",
@@ -94,7 +94,7 @@
     "file": "fr-FR.md",
     "title": "Carmaintro",
     "headline_characters": 64,
-    "description_characters": 833,
+    "description_characters": 1259,
     "candidate_search_terms": [
       "Entretien",
       "Révision",
@@ -112,7 +112,7 @@
     "file": "fr-CA.md",
     "title": "Carmaintro",
     "headline_characters": 64,
-    "description_characters": 833,
+    "description_characters": 1259,
     "candidate_search_terms": [
       "Entretien",
       "Révision",
@@ -130,7 +130,7 @@
     "file": "de-DE.md",
     "title": "Carmaintro",
     "headline_characters": 61,
-    "description_characters": 786,
+    "description_characters": 1159,
     "candidate_search_terms": [
       "Wartung",
       "Inspektion / Service",
@@ -148,7 +148,7 @@
     "file": "it-IT.md",
     "title": "Carmaintro",
     "headline_characters": 69,
-    "description_characters": 873,
+    "description_characters": 1253,
     "candidate_search_terms": [
       "Manutenzione",
       "Tagliando",
@@ -166,7 +166,7 @@
     "file": "pt-BR.md",
     "title": "Carmaintro",
     "headline_characters": 63,
-    "description_characters": 854,
+    "description_characters": 1240,
     "candidate_search_terms": [
       "Manutenção",
       "Revisão",
@@ -184,7 +184,7 @@
     "file": "pt-PT.md",
     "title": "Carmaintro",
     "headline_characters": 62,
-    "description_characters": 868,
+    "description_characters": 1268,
     "candidate_search_terms": [
       "Manutenção",
       "Revisão",
@@ -202,7 +202,7 @@
     "file": "nl-NL.md",
     "title": "Carmaintro",
     "headline_characters": 61,
-    "description_characters": 765,
+    "description_characters": 1135,
     "candidate_search_terms": [
       "Onderhoud",
       "Onderhoudsbeurt",
@@ -220,7 +220,7 @@
     "file": "pl-PL.md",
     "title": "Carmaintro",
     "headline_characters": 52,
-    "description_characters": 774,
+    "description_characters": 1109,
     "candidate_search_terms": [
       "Konserwacja",
       "Serwis",
@@ -238,7 +238,7 @@
     "file": "sv-SE.md",
     "title": "Carmaintro",
     "headline_characters": 55,
-    "description_characters": 734,
+    "description_characters": 1097,
     "candidate_search_terms": [
       "Underhåll",
       "Service",
@@ -256,7 +256,7 @@
     "file": "ja-JP.md",
     "title": "Carmaintro",
     "headline_characters": 17,
-    "description_characters": 327,
+    "description_characters": 501,
     "candidate_search_terms": [
       "メンテナンス",
       "整備",
@@ -274,7 +274,7 @@
     "file": "hi-IN.md",
     "title": "Carmaintro",
     "headline_characters": 43,
-    "description_characters": 708,
+    "description_characters": 1036,
     "candidate_search_terms": [
       "रखरखाव",
       "सर्विस",
@@ -292,7 +292,7 @@
     "file": "ar.md",
     "title": "Carmaintro",
     "headline_characters": 36,
-    "description_characters": 612,
+    "description_characters": 905,
     "candidate_search_terms": [
       "الصيانة",
       "خدمة صيانة",
@@ -310,7 +310,7 @@
     "file": "tr-TR.md",
     "title": "Carmaintro",
     "headline_characters": 55,
-    "description_characters": 695,
+    "description_characters": 1048,
     "candidate_search_terms": [
       "Bakım",
       "Servis bakımı",
@@ -328,7 +328,7 @@
     "file": "id-ID.md",
     "title": "Carmaintro",
     "headline_characters": 56,
-    "description_characters": 732,
+    "description_characters": 1104,
     "candidate_search_terms": [
       "Perawatan",
       "Servis",
@@ -346,7 +346,7 @@
     "file": "ko-KR.md",
     "title": "Carmaintro",
     "headline_characters": 25,
-    "description_characters": 369,
+    "description_characters": 561,
     "candidate_search_terms": [
       "정비",
       "정기 정비",
@@ -364,7 +364,7 @@
     "file": "zh-Hans.md",
     "title": "Carmaintro",
     "headline_characters": 17,
-    "description_characters": 250,
+    "description_characters": 370,
     "candidate_search_terms": [
       "保养",
       "保养服务",
@@ -382,7 +382,7 @@
     "file": "zh-Hant.md",
     "title": "Carmaintro",
     "headline_characters": 17,
-    "description_characters": 249,
+    "description_characters": 372,
     "candidate_search_terms": [
       "保養",
       "保養服務",

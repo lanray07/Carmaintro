@@ -6,6 +6,7 @@ Samla underhåll, kostnader och fordonshistorik. Uppgifter stannar på enheten. 
 
 Gör dina poster till en tydlig, professionell historik.
 
+• Fordonshistorik inför försäljning
 • Underhåll
 • Registrerad historik
 • Registrerade driftskostnader
@@ -13,11 +14,13 @@ Gör dina poster till en tydlig, professionell historik.
 • Laddkostnad per kWh
 • Reparationsofferter
 • Underlag
-• Portabel krypterad säkerhetskopia
-• Fordonshistorik inför försäljning
+
+Gratisversionen omfattar ett fordon och förhandsvisning av rapporter. Premium ger fler fordon, PDF-/CSV-export och möjlighet att skapa krypterade säkerhetskopior. Befintliga uppgifter och återställning är tillgängliga utan Premium.
 
 Rapporten innehåller uppgifter som ägaren angett eller importerat. Den är ingen oberoende verifierad fordonshistorik, teknisk besiktning eller intyg om trafiksäkerhet.
 
 Dokumentinnehåll bifogas inte. Filnamn kommer från ägaren och bevisar inte äkthet.
 
 Premiumuppgradering som engångsköp. Amazon-priset visas före köp. Ingen prenumeration.
+
+Köpkontroll skickar bara Amazon-konto- och kvittoidentifierare till kontrolltjänsten. Fordonsuppgifter stannar på enheten. Internet krävs för att verifiera åtkomst.

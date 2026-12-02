@@ -146,7 +146,7 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
                             }
                             if(vehicle != null && tab != 4) item {
                                 var expanded by remember { mutableStateOf(false) }
-                                OutlinedButton(onClick={expanded=true},modifier=Modifier.fillMaxWidth()) { Icon(AppIcons.Car,null); Spacer(Modifier.width(12.dp)); Text(vehicle.name + if(vehicle.archived) " Â· " + s(R.string.archived) else ""); Icon(Icons.Outlined.KeyboardArrowDown,null) }
+                                OutlinedButton(onClick={expanded=true},modifier=Modifier.fillMaxWidth()) { Icon(AppIcons.Car,null); Spacer(Modifier.width(12.dp)); Text(vehicle.name + if(vehicle.archived) " · " + s(R.string.archived) else ""); Icon(Icons.Outlined.KeyboardArrowDown,null) }
                                 DropdownMenu(expanded=expanded,onDismissRequest={expanded=false}) { state.vehicles.forEach { v -> DropdownMenuItem(text={Text(v.name)},onClick={selectedId=v.id; expanded=false}) } }
                             }
                             when(tab) {
@@ -165,10 +165,10 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
                                     }
                                     item {
                                         val latest=latestReading(entries)
-                                        Metric(s(R.string.latest_mileage),latest?.let { "${it.odometer} ${it.unit.name.lowercase()}" } ?: s(R.string.unknown))
+                                        Metric(s(R.string.latest_mileage),latest?.let { "${it.odometer.toBigDecimalOrNull()?.let { reading -> NumberFormat.getNumberInstance().format(reading) } ?: it.odometer} ${it.unit.name.lowercase()}" } ?: s(R.string.unknown))
                                         Spacer(Modifier.height(16.dp))
                                         val overdue=schedules.count { Calculations.due(it,LocalDate.now(),latest?.odometer?.toBigDecimalOrNull())=="overdue" }
-                                        Metric(s(R.string.maintenance),if(schedules.isEmpty()) s(R.string.no_schedule) else "$overdue ${s(R.string.overdue)} Â· ${schedules.size} ${s(R.string.scheduled)}")
+                                        Metric(s(R.string.maintenance),if(schedules.isEmpty()) s(R.string.no_schedule) else "$overdue ${s(R.string.overdue)} · ${schedules.size} ${s(R.string.scheduled)}")
                                         Text(s(R.string.status_note),style=MaterialTheme.typography.bodySmall,modifier=Modifier.padding(top=8.dp))
                                     }
                                     if(!wide) item { CostSummary(entries) }
@@ -178,7 +178,7 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
                                 1 -> if(vehicle != null) {
                                     item { Row(horizontalArrangement=Arrangement.spacedBy(12.dp)) { Button(onClick={editingEntry=null;entryForm=true}) { Text(s(R.string.add_record)) }; OutlinedButton(onClick={editingSchedule=null;scheduleForm=true}) { Text(s(R.string.add_schedule)) } } }
                                     items(schedules,key={it.id}) { schedule ->
-                                        Card(Modifier.fillMaxWidth()) { Column(Modifier.padding(18.dp)) { Text(schedule.title,fontWeight=FontWeight.Bold); Text(listOf(schedule.dueDate,schedule.dueMileage).filter { it.isNotBlank() }.joinToString(" Â· ")); Text(schedule.source,style=MaterialTheme.typography.bodySmall)
+                                        Card(Modifier.fillMaxWidth()) { Column(Modifier.padding(18.dp)) { Text(schedule.title,fontWeight=FontWeight.Bold); Text(listOf(schedule.dueDate,schedule.dueMileage).filter { it.isNotBlank() }.joinToString(" · ")); Text(schedule.source,style=MaterialTheme.typography.bodySmall)
                                             TextButton(onClick={if(schedule.sourceEntryId.isNotBlank()) {editingEntry=entries.find {it.id==schedule.sourceEntryId};entryForm=true} else {editingSchedule=schedule;scheduleForm=true}}) {Text(s(R.string.edit_record))}
                                             if(schedule.sourceEntryId.isBlank()) TextButton(onClick={completing=schedule}) {Text(s(R.string.complete_maintenance))}
                                             ConfirmDelete { model.run { model.dao.delete(schedule) } }
@@ -201,7 +201,7 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
                                         val distanceKm=if(readings.size>=2 && readings.none { it.correctionReason.isNotBlank() }) Calculations.km(readings.last().odometer.toBigDecimal(),readings.last().unit)-Calculations.km(readings.first().odometer.toBigDecimal(),readings.first().unit) else BigDecimal.ZERO
                                         val distance=if(vehicle.unit==DistanceUnit.MI) distanceKm.divide(Calculations.mileInKm,8,java.math.RoundingMode.HALF_UP) else distanceKm
                                         Text(s(R.string.cost_per_distance),style=MaterialTheme.typography.titleMedium)
-                                        if(distance.signum()<=0) Text(s(R.string.distance_unavailable)) else Calculations.total(expenseEntries.filter { it.date>=readings.first().date && it.date<=readings.last().date }).forEach { (currency,total) -> Text(money(Calculations.perDistance(total,distance)!!,currency)+" / ${vehicle.unit.name.lowercase()}");Text(readings.first().date+" â€” "+readings.last().date,style=MaterialTheme.typography.bodySmall) }
+                                        if(distance.signum()<=0) Text(s(R.string.distance_unavailable)) else Calculations.total(expenseEntries.filter { it.date>=readings.first().date && it.date<=readings.last().date }).forEach { (currency,total) -> Text(money(Calculations.perDistance(total,distance)!!,currency)+" / ${vehicle.unit.name.lowercase()}");Text(readings.first().date+" — "+readings.last().date,style=MaterialTheme.typography.bodySmall) }
                                         val consumption=Calculations.fullToFull(expenseEntries)
                                         Text(s(R.string.fuel_consumption),modifier=Modifier.padding(top=16.dp),style=MaterialTheme.typography.titleMedium)
                                         Text(consumption.lastOrNull()?.let { NumberFormat.getNumberInstance().format(it) } ?: s(R.string.no_interval))
@@ -213,7 +213,7 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
                                     items(expenseEntries.filter { it.kind in Calculations.spendingKinds },key={it.id}) { row -> EntryCard(row) { editingEntry=row;entryForm=true } }
                                 }
                                 3 -> if(vehicle != null) {
-                                    item { FeatureCard(vehicle.name,listOf(vehicle.make,vehicle.model,vehicle.year).filter { it.isNotBlank() }.joinToString(" Â· "),AppIcons.Car) }
+                                    item { FeatureCard(vehicle.name,listOf(vehicle.make,vehicle.model,vehicle.year).filter { it.isNotBlank() }.joinToString(" · "),AppIcons.Car) }
                                     item { Row(horizontalArrangement=Arrangement.spacedBy(12.dp)) {
                                         OutlinedButton(onClick={editingVehicle=vehicle;vehicleForm=true}) { Text(s(R.string.edit_vehicle)) }
                                         OutlinedButton(onClick={model.run { model.dao.save(vehicle.copy(archived=!vehicle.archived)) }}) { Text(s(R.string.archive)) }
@@ -308,7 +308,7 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
     }
 }
 @Composable private fun EntryCard(entry:LogEntry,onClick:()->Unit) {
-    OutlinedCard(onClick=onClick,modifier=Modifier.fillMaxWidth()) { Row(Modifier.padding(18.dp),horizontalArrangement=Arrangement.spacedBy(14.dp)) { Icon(if(entry.kind==RecordKind.ODOMETER) AppIcons.Speed else AppIcons.Document,null,tint=MaterialTheme.colorScheme.primary); Column(Modifier.weight(1f)) { Text(entry.title,fontWeight=FontWeight.SemiBold); Text(displayDate(entry.date)+" Â· "+s(kindLabel(entry.kind)),style=MaterialTheme.typography.bodySmall); if(entry.odometer.isNotBlank()) Text("${NumberFormat.getNumberInstance().format(entry.odometer.toBigDecimal())} ${entry.unit.name.lowercase()}",style=MaterialTheme.typography.bodySmall) }; if(entry.amount.isNotBlank()) Text(money(entry.amount.toBigDecimal(),entry.currency),style=MaterialTheme.typography.labelLarge) } }
+    OutlinedCard(onClick=onClick,modifier=Modifier.fillMaxWidth()) { Row(Modifier.padding(18.dp),horizontalArrangement=Arrangement.spacedBy(14.dp)) { Icon(if(entry.kind==RecordKind.ODOMETER) AppIcons.Speed else AppIcons.Document,null,tint=MaterialTheme.colorScheme.primary); Column(Modifier.weight(1f)) { Text(entry.title,fontWeight=FontWeight.SemiBold); Text(displayDate(entry.date)+" · "+s(kindLabel(entry.kind)),style=MaterialTheme.typography.bodySmall); if(entry.odometer.isNotBlank()) Text("${NumberFormat.getNumberInstance().format(entry.odometer.toBigDecimal())} ${entry.unit.name.lowercase()}",style=MaterialTheme.typography.bodySmall) }; if(entry.amount.isNotBlank()) Text(money(entry.amount.toBigDecimal(),entry.currency),style=MaterialTheme.typography.labelLarge) } }
 }
 @Composable private fun Toggle(label:String,value:Boolean,change:(Boolean)->Unit) { Row(Modifier.fillMaxWidth().defaultMinSize(minHeight=48.dp),verticalAlignment=Alignment.CenterVertically) { Text(label,Modifier.weight(1f)); Switch(checked=value,onCheckedChange=change,modifier=Modifier.semantics {contentDescription=label}) } }
 @Composable private fun ConfirmDelete(label:Int=R.string.delete,body:Int=R.string.confirm_delete,action:()->Unit) {

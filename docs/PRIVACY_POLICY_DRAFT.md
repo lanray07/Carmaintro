@@ -1,5 +1,14 @@
 # Privacy policy draft — requires owner and legal review
 
+Prepared for owner review on 2 December 2026. Do not publish this draft with missing controller information or use a placeholder URL in the store.
+
+- Data controller/legal operator: **owner confirmation required**. The console's developer display name alone does not establish the legal controller.
+- Public privacy-policy URL: **owner confirmation/publication required**.
+- Public support contact: **banksmi@mail.com**, as approved by the owner.
+- Receipt verification host: Cloudflare Workers. The production service configuration, provider retention settings and applicable international-transfer disclosures still require review.
+
+## Records, documents and backups
+
 Carmaintro stores the vehicle profiles, mileage, service and expense records, maintenance schedules and imported documents you enter on your device. No account is required. This development build includes no advertising SDK, product analytics, location tracking or automatic cloud upload.
 
 Imported documents are encrypted with AES-GCM using a key held in Android Keystore. The local structured database is protected by the Android app sandbox and device storage protections; it is not separately application-encrypted. Protect the device with an appropriate screen lock. Optional app lock is not implemented. Android automatic backup is disabled. You can explicitly export a portable encrypted backup protected by your own passphrase. Carmaintro cannot recover that passphrase. The backup includes private notes and original document contents; protect both the file and the passphrase. Restore replaces local records only after authentication and validation.
