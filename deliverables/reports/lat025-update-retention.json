@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "version": "Amazon LAT 0.2.5/code 7",
+  "before_sha256": "dc3d21ee76433ac5614cf374b54f173c7f870f55cb4acdba681a13d4b1099fa8",
+  "after_sha256": "3c9fbbd0a66670e32b44ecab370650b010357c03ca079353ef6949225508b9b9",
+  "authenticated_decryption": true,
+  "entire_record_snapshot_identical": true,
+  "vehicles": 2,
+  "entries": 1,
+  "documents": 0,
+  "prior_exports_unchanged": {
+    "pdf": "ca48c2a82af1472a5a16bc177c82f5dd45fb44c783b5e5c8c586dde646e7b7db",
+    "csv": "1d0abed91237b0a1b6268ed2f014fac0db373f776be8cdda5e8c7ab77a645849"
+  },
+  "wrong_passphrase_attempt_preceded_export": true,
+  "new_purchases": 0,
+  "successful_restore_completed": true,
+  "post_restore_sha256": "9d20442476e5cf392c087fba948d4a3b42862fecc756ba364791ab3c700f7089",
+  "post_restore_entire_snapshot_identical": true
+}

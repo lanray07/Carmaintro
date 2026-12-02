@@ -1,0 +1,12 @@
+{
+  "version": "Amazon LAT 0.2.5/code 7",
+  "pdf_pages": 2,
+  "retained_vehicle_and_service_in_pdf": true,
+  "csv_records": 1,
+  "csv_columns": 10,
+  "pdf_sha256": "376b9ebad06c03a42c388b9a1428410f81de88096595b46558e8bc5b15acf4bf",
+  "csv_sha256": "1d0abed91237b0a1b6268ed2f014fac0db373f776be8cdda5e8c7ab77a645849",
+  "share_chooser_opened_and_dismissed": true,
+  "shared_to_recipient": false,
+  "private_originals_outside_git": true
+}

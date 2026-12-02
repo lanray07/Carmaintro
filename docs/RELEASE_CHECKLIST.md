@@ -36,7 +36,8 @@ Evidence: `deliverables/reports/LAT_RELEASE_VALIDATION.md`, `AMAZON_SANDBOX_VALI
 - [x] 2 December, actual LAT 0.2.4 encrypted-backup export/restore/re-export: complete authenticated record snapshots identical; both profiles and service retained; prior resale PDF/CSV hashes unchanged. No documents were present. Candidate 0.2.5 fixes password keyboard suggestions and settings-item operation lifetime; physical regression and keyboard checks passed. See `deliverables/reports/LAT_024_BACKUP_ROUNDTRIP.md`.
 - [x] Hosted validation resumed on 2 December 2026: [run 46909539555](https://github.com/lanray07/Carmaintro/actions/runs/46909539555) passed for the previously pushed 0.2.4 source. Each later push still requires its own result.
 - [ ] Owner signing-key/password backup that survives loss of the current Windows account/profile.
-- [ ] Owner-approved published privacy policy, controller identity and applicable regional disclosures. Billing IDs/receipts are disclosed as collected in LAT metadata.
+- [x] Owner-approved policy published with Lanray and banksmi@mail.com; URL saved in Amazon and opened from the distributed Fire app. Billing IDs/receipts are disclosed as collected.
+- [ ] Applicable regional legal/disclosure review.
 - [ ] Human automotive terminology review, screen readers, large fonts, portrait and broader supported-device QA. Console-selected compatibility is not device-test certification.
 - [ ] Successful speech input/TTS and language availability on supported devices; current Fire speech fallback is tested.
 - [ ] Remaining master-brief workflows, complete approved localized marketing screenshots/metadata and final brand/trademark review.
@@ -44,3 +45,5 @@ Evidence: `deliverables/reports/LAT_RELEASE_VALIDATION.md`, `AMAZON_SANDBOX_VALI
 - [ ] Explicit public production submission/publishing authorization.
 
 Do not promote the LAT app or test IAP to public production merely because local tests or CI pass.
+
+- [x] Private LAT 0.2.5/code 7 submitted with owner-approved export certification, installed through Amazon, and verified for code/resource provenance, Premium restore, wrong-passphrase rejection, complete record-retention snapshots, encrypted restore/re-export and new resale PDF/CSV saves. No vault documents were present in the live snapshot; broader document/device coverage remains separate.

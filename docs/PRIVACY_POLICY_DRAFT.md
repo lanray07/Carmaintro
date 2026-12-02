@@ -1,8 +1,8 @@
-# Privacy notice — publication approval pending
+# Privacy notice — published 2 December 2026
 
-The owner chose **Lanray** as operator and **banksmi@mail.com** as contact on 2 December 2026. No company suffix or registered address has been inferred. The proposed public text below is generated from `docs/public/privacy.html`. It is a factual product notice for owner/legal review, not a compliance certification. Confirm the identity, lawful bases, retention and provider/international-processing arrangements before approving publication.
+The owner approved publication naming **Lanray** as operator and **banksmi@mail.com** as public privacy contact. The text below is generated from the deployed `docs/public/privacy.html`; no company suffix or registered address has been inferred. This product notice is not a legal-compliance certification. Ongoing regional legal and provider-arrangement review remains a release responsibility.
 
-Planned address: `https://carmaintro-privacy.lanraybanks.workers.dev/privacy`. The standalone Worker has no receipt-processing route, cookies, scripts, remote requests or application logging. Do not distribute the candidate’s policy link until this notice has been approved, deployed and verified. The full external notice is English; native privacy summaries and the policy-link UI are localized drafts.
+Public address: https://carmaintro-privacy.lanraybanks.workers.dev/privacy. HTTPS GET/HEAD, exact source content, response headers, Amazon URL persistence and navigation from the Amazon-distributed Fire build were verified on 2 December 2026. The full external notice is English; native privacy summaries and policy-link UI are localized drafts.
 
 ---
 

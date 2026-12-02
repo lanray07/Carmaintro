@@ -1,0 +1,18 @@
+{
+  "url": "https://carmaintro-privacy.lanraybanks.workers.dev/privacy",
+  "sha256": "5d118ca86678b67561c10be277de451d3f5589f6fe4a8865cf00e19825897b3d",
+  "worker_version": "1c07104d-d0b9-4b04-824b-e5226d85aad1",
+  "owner_approved": "2026-12-02",
+  "checks": {
+    "get_status": 200,
+    "head_status": 200,
+    "head_empty": true,
+    "source_identical": true,
+    "csp": "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "nosniff": "nosniff",
+    "referrer_policy": "no-referrer"
+  },
+  "amazon_url_saved_and_reloaded": true,
+  "qa_fire_navigation_verified": true,
+  "amazon_lat_025_fire_navigation_verified": true
+}

@@ -1,0 +1,10 @@
+{
+  "installed_sha256": "d495e2aa72bf832b5396e84611fd5c14652ba8339ebea44f64739729dd79893d",
+  "uploaded_source_sha256": "05e55f2c6976189071d9bbe3b6e44f19d665bf77b3e16cf88ac261068b05cf4d",
+  "code_and_resources_identical": {
+    "classes.dex": true,
+    "classes2.dex": true,
+    "resources.arsc": true
+  },
+  "scope": "Compares distributed executable DEX and compiled resources to the signed upload; APK signing/container differences are expected after Amazon processing."
+}

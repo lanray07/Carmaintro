@@ -7,6 +7,6 @@
   "sandbox_endpoint_absent": true,
   "public_key_matches": true,
   "privacy_policy_url_embedded": true,
-  "privacy_publication_pending": true,
+  "privacy_publication_pending": false,
   "public_submission_performed": false
 }

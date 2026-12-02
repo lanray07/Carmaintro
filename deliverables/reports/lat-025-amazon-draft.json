@@ -16,10 +16,14 @@
   "selected_only_carmaintro_group": true,
   "verified_after_reload": true,
   "export_certification_copied_from_previous_release": true,
-  "new_submission_authorization_pending": true,
-  "submit_test_clicked": false,
+  "new_submission_authorization_pending": false,
+  "submit_test_clicked": true,
   "public_submission_performed": false,
-  "active_lat_version": "0.2.4",
+  "active_lat_version": "0.2.5",
   "download_verification_note": "Final replacement validated and saved; browser download events timed out, so the final upload has not been independently downloaded and byte-compared.",
-  "privacy_publication_pending": true
+  "privacy_publication_pending": false,
+  "status": "Test in-progress",
+  "owner_approved_submission_and_export_certification": "2026-12-02",
+  "privacy_policy_url": "https://carmaintro-privacy.lanraybanks.workers.dev/privacy",
+  "distributed_code_and_resources_match_upload": true
 }
