@@ -1,6 +1,6 @@
 # Amazon reviewer notes — draft
 
-Carmaintro is a local vehicle record organiser for Fire tablets. No Carmaintro login, official vehicle database or remote AI service is required. The current Amazon-distributed 0.2.6 build is private LAT. Candidate 0.2.7/code 9 adds page-specific accessibility text to generated resale previews; distribution-specific validation is still required.
+Carmaintro is a local vehicle record organiser for Fire tablets. No Carmaintro login, official vehicle database or remote AI service is required. The current Amazon-distributed 0.2.7/code 9 build is private LAT. It adds page-specific accessibility text to generated resale previews. Existing-account installation, purchase restore, encrypted backup roundtrip, record retention and resale exports passed; public production billing remains untested.
 
 ## Review the resale workflow without purchasing
 
@@ -27,4 +27,4 @@ Preferences support device-language selection or a manual language override, loc
 
 Before production submission, attach the final signed production build, public privacy policy and approved localized screenshots. Owner/legal attestations and final publication are separate release steps.
 
-Privacy notice: https://carmaintro-privacy.lanraybanks.workers.dev/privacy (owner approved and verified 2 December 2026). The installed 0.2.6 build opens it from More. See `deliverables/reports/LAT_026_RELEASE_VALIDATION.md` for distribution-specific results and limits.
+Privacy notice: https://carmaintro-privacy.lanraybanks.workers.dev/privacy (owner-approved production clarification published and verified 3 December 2026). The app opens it from More. See `deliverables/reports/LAT_027_RELEASE_VALIDATION.md` for distribution-specific results and limits.
