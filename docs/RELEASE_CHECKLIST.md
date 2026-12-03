@@ -66,7 +66,8 @@ Current detailed evidence: `deliverables/reports/PRODUCTION_026_RELEASE_CHECKS.m
 - [x] Fresh native resale fixtures: three PDF/CSV pairs, 21 pages, filtered semantics and PDF-hash binding validated; PDF bytes match 0.2.6.
 - [x] Regenerated 88 actual localized captures from 0.2.7 across 22 targets. Provenance rejects stale versions, wrong APKs, incomplete sets and modified captures. Human/marketing approval remains pending.
 - [x] Live production verifier readiness/rejection checks repeated without real customer receipts.
-- [ ] Private LAT 0.2.7 owner export certification, distribution, update/restore/data retention.
+- [x] Private LAT 0.2.7/code 9 submitted with owner-approved export certification; Amazon reports Test in-progress. Existing tester group and 12 Fire tablets retained.
+- [x] Amazon-distributed 0.2.7 in-place update, installed-code provenance, manual/automatic Premium recovery, authenticated backup restore/re-export and resale PDF/CSV saves passed. Complete snapshot contents unchanged: two vehicles, one service, no schedules/documents. See deliverables/reports/LAT_027_RELEASE_VALIDATION.md.
 - [x] Free-only infrastructure constraint recorded; R2 left inactive. Workers Free confirmed and a private recovery KV namespace created without public access or Worker bindings.
 - [x] Owner-entered passphrase, encrypted KV upload/download hash match and actual restore/certificate verification completed. Only encrypted data was uploaded; temporary restored signing files were removed. See deliverables/reports/signing-recovery-validation.json.
 

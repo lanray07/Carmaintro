@@ -14,7 +14,7 @@ The local companion is bound to the PDF's SHA-256 and page count. Missing, malfo
 
 ## Distribution and signing recovery
 
-The existing 0.2.6 private LAT remains installed and its historical restore/data-retention evidence remains valid for that version. A private upcoming Resale accessibility 0.2.7 draft (release amzn1.devportal.apprelease.37510cb7746a4a63a569f3282f318c81) now contains the signed LAT code 9, 12 Fire tablets, no TV/automotive selections and only the existing Carmaintro tester group. Export certification and submission await fresh owner approval. Signing and configuring a new candidate does not establish distributed 0.2.7 success. Retain the previous signed APKs outside Git for provenance.
+The owner approved private LAT 0.2.7 and export certification on 3 December. Resale accessibility 0.2.7 (release amzn1.devportal.apprelease.37510cb7746a4a63a569f3282f318c81) was submitted once and now reports Test in-progress, retaining signed LAT code 9, 12 Fire tablets, no TV/automotive selections and only the existing Carmaintro tester group. The Fire Appstore offered Update and installed code 9 in place. Installed DEX/resources match the upload. Manual purchase restore and automatic cold-start Premium recovery passed. Authenticated backups before/after update and after actual restore have identical archive contents; two vehicles and one service remained. A fresh two-page resale PDF and one-row/ten-column CSV saved successfully. See deliverables/reports/LAT_027_RELEASE_VALIDATION.md. Previous signed APKs remain outside Git for provenance.
 
 The production track's previously empty draft accepted the separately signed 0.2.6 production APK on 3 December. Its manifest showed code 8 / target API 36, with 12 Fire tablets, zero Fire TV and zero automotive selections. It was subsequently replaced with the final separately signed 0.2.7 production candidate; the console confirms Version Code 9 and Last saved. See production027-draft-upload.png. Reviewer instructions are prepared in `AMAZON_REVIEWER_GUIDE.md`; the console did not retain unsaved instructions after reload while export certification was unchecked. No export certification, public submission or IAP promotion was accepted.
 
@@ -23,7 +23,7 @@ The owner reviewed R2 and requires free subscriptions only. R2 was not activated
 ## Remaining gates
 
 - Local validation is complete: 12 Fire and 11 API 36 native tests, 40 JVM tests, lint with zero errors, 48 server checks, three delivery checks, 230 strings / 22 locale targets, 88 current captures, and final signed LAT/production artifact verification. Hosted CI verifies each resulting push independently of these local checks.
-- Owner approval of a prepared private LAT update and Amazon's export certification, followed by distributed update/restore/data retention checks.
+- Private LAT submission, distributed update/restore/data retention and resale exports are complete for the existing account and recorded fixture. No documents or schedules were present in that distributed snapshot; broader isolated native regressions are documented separately.
 - Approved localized marketing/terminology, successful audio and screen-reader/device coverage, applicable legal/disclosure and brand review. The signing backup/current-account restore gate is complete; the owner retains responsibility for the independent recovery passphrase.
 - Explicit public app submission and paid catalog promotion approval; genuine production purchasing and restore after availability.
 

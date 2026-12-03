@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "version": "Amazon LAT 0.2.7/code 9",
+  "authenticated_decryption": true,
+  "backup_sha256": {
+    "Carmaintro-LAT026-before027-20261203.crmbackup": "f9a09eeea525268d991dd7084b4568cc76083f3317549e2f371983a0c4b2f946",
+    "Carmaintro-LAT027-20261203.crmbackup": "bf42677d15ea51967312e13e46c44a44ef6c9259c9c2be041cc2ff36a35154fd",
+    "Carmaintro-LAT027-20261203-after-restore.crmbackup": "2c401c93449f948bc9ccc5c8206c0e0284aa126b36fa6e5afa2b38b5da2da56a"
+  },
+  "entire_record_snapshot_identical": true,
+  "post_restore_entire_snapshot_identical": true,
+  "counts": {
+    "vehicles": 2,
+    "entries": 1,
+    "schedules": 0,
+    "documents": 0
+  },
+  "manual_purchase_restore_verified": true,
+  "new_purchases": 0,
+  "successful_restore_completed": true,
+  "cold_process_restart_verified": true,
+  "automatic_premium_recovery_verified": true,
+  "retained_service_visible": true,
+  "resale_pdf_pages": 2,
+  "csv_data_rows": 1,
+  "csv_columns": 10,
+  "resale_pdf_sha256": "da71115d0613686fc9f9a42412bd6a1bf35065f0768c375950d6e950ccb1831b",
+  "resale_csv_sha256": "1d0abed91237b0a1b6268ed2f014fac0db373f776be8cdda5e8c7ab77a645849",
+  "prior_026_exports_unchanged": true,
+  "scope": "Existing-account update/restore with two fictional vehicles and one service; no vault documents or schedules in actual LAT snapshot. No new checkout, account switching, Kids pending approval, audible screen-reader or public production purchase test."
+}
