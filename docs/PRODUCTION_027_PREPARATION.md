@@ -18,7 +18,7 @@ The existing 0.2.6 private LAT remains installed and its historical restore/data
 
 The production track's previously empty draft accepted the separately signed 0.2.6 production APK on 3 December. Its manifest showed code 8 / target API 36, with 12 Fire tablets, zero Fire TV and zero automotive selections. It was subsequently replaced with the final separately signed 0.2.7 production candidate; the console confirms Version Code 9 and Last saved. See production027-draft-upload.png. Reviewer instructions are prepared in `AMAZON_REVIEWER_GUIDE.md`; the console did not retain unsaved instructions after reload while export certification was unchecked. No export certification, public submission or IAP promotion was accepted.
 
-The owner requested Cloudflare R2 checkout review for signing recovery. The authenticated API reports R2 is not enabled. Activation, independent local recovery passphrase entry, remote encrypted upload/download and an actual signing-certificate recovery check remain required; see `SIGNING_RECOVERY.md`. No unencrypted key or password should be uploaded, and the recovery bucket must remain private.
+The owner reviewed R2 and requires free subscriptions only. R2 was not activated. Workers Free was confirmed active, and a dedicated private KV namespace was created without a Worker binding or public endpoint. Independent local recovery passphrase entry, encrypted upload/download and a signing-certificate recovery check remain required; see `SIGNING_RECOVERY.md`. Namespace creation is not a completed backup.
 
 ## Remaining gates
 

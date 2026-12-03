@@ -67,6 +67,7 @@ Current detailed evidence: `deliverables/reports/PRODUCTION_026_RELEASE_CHECKS.m
 - [x] Regenerated 88 actual localized captures from 0.2.7 across 22 targets. Provenance rejects stale versions, wrong APKs, incomplete sets and modified captures. Human/marketing approval remains pending.
 - [x] Live production verifier readiness/rejection checks repeated without real customer receipts.
 - [ ] Private LAT 0.2.7 owner export certification, distribution, update/restore/data retention.
-- [ ] Cloudflare R2 activation review, independent local signing-recovery passphrase entry and actual remote backup/recovery verification.
+- [x] Free-only infrastructure constraint recorded; R2 left inactive. Workers Free confirmed and a private recovery KV namespace created without public access or Worker bindings.
+- [ ] Independent local signing-recovery passphrase entry and actual encrypted KV upload/download/recovery verification.
 
 See PRODUCTION_027_PREPARATION.md and deliverables/reports/production027-native-validation.json.

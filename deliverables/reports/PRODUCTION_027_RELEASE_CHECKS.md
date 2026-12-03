@@ -30,6 +30,6 @@ The live production verifier repeated readiness, malformed-input rejection, wron
 
 ## Remaining owner and release work
 
-The owner requested Cloudflare R2 checkout review for signing recovery. Its API reports R2 is not enabled. Subscription activation, independent local recovery passphrase entry, private encrypted upload/download and a verified certificate recovery are unfinished. No signing material has been uploaded. The procedure and alternatives are in `docs/SIGNING_RECOVERY.md`.
+After reviewing R2, the owner requires free subscriptions only. R2 was left inactive; the existing Workers Free plan was verified and a dedicated private recovery KV namespace created without public access or Worker binding. Independent local recovery passphrase entry, encrypted upload/download and certificate recovery remain unfinished. Namespace creation alone is not a backup. The procedure and limits are in `docs/SIGNING_RECOVERY.md`.
 
 Private LAT export certification/submission and exact distributed 0.2.7 update/restore/data-retention checks remain pending. The actual installed application remains LAT 0.2.6. Human language/marketing review, actual speech/screen-reader coverage, applicable legal/brand assessment, outstanding master-brief workflows and explicit final public release/catalog authorization remain separate. Hosted CI verifies each push independently of these local checks.

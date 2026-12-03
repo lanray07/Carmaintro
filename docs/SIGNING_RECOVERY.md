@@ -33,7 +33,17 @@ The verification command above passes the recovered password through a temporary
 
 Off-device storage and an owner-approved recovery check remain release gates until actually completed.
 
-## Private Cloudflare R2 option — checked 3 December 2026
+## Selected Cloudflare option: Workers Free KV — 3 December 2026
+
+The owner requires **free subscriptions only**, excluding metered subscriptions with free allowances. R2 activation was not accepted and its checkout was closed. The authenticated subscription page showed **Workers Free — Active**. No paid upgrade or new billing subscription was created.
+
+A dedicated KV namespace `carmaintro-signing-recovery` was created, ID `4c764948ca74445f9c3bb7b000ba832f`. It has no Worker binding or public endpoint. KV is included in Workers Free; Cloudflare documents that operations fail at the Free-plan limits instead of charging overages. See [KV pricing](https://developers.cloudflare.com/kv/platform/pricing/) and [limits](https://developers.cloudflare.com/kv/platform/limits/). Retain Workers Free; any paid-plan change requires the owner's separate authorization.
+
+Only a locally encrypted `.crmsigning` bundle belongs in this namespace. Never store the unencrypted keystore, signing password, recovery passphrase or Amazon shared secret there. Namespace creation alone is not a signing backup. The owner must enter and independently retain the recovery passphrase locally before the encrypted file can be uploaded. Upload/download hash comparison and restoration to a new private directory with certificate verification remain required.
+
+Wrangler supports `kv key put <unique-key> --namespace-id <id> --remote --path <encrypted-file>` and `kv key get <unique-key> --namespace-id <id> --remote --text`. Use a new key, capture the downloaded encrypted JSON to a private file without printing it, and verify its hash before restoration. No expiry or public binding should be added to a recovery object. Record only non-secret verification metadata in release evidence.
+
+## Unselected Cloudflare R2 option — historical checkout review
 
 R2 can hold the locally encrypted `.crmsigning` bundle, not an unencrypted keystore or its passphrase. The authenticated CLI returned Cloudflare error 10042: R2 is not enabled on the existing account. The owner requested the activation checkout for review; no subscription or backup upload has been completed. Cloudflare requires an R2 subscription checkout, with included free usage and metered charges beyond it. See [R2 setup](https://developers.cloudflare.com/r2/get-started/) and [pricing](https://developers.cloudflare.com/r2/pricing/).
 
