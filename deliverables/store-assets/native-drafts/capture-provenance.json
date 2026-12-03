@@ -1,0 +1,539 @@
+{
+  "version": "0.2.7",
+  "version_code": 9,
+  "package": "com.carmaintro.app.qa",
+  "qa_apk_sha256": "df7bacca24a08142af23e5e5b3015f40b1181dfeea31a190f0bf8825f50003b1",
+  "device": "KFTRWI",
+  "api": 28,
+  "captures": [
+    {
+      "locale": "en-GB",
+      "screen": "dashboard",
+      "file": "en-GB-dashboard.png",
+      "sha256": "40bf786f7ed620dcc13dddbadcb6ecb6a1fff96c12ba82d2d6fd4f9f03865c03"
+    },
+    {
+      "locale": "en-GB",
+      "screen": "privacy",
+      "file": "en-GB-privacy.png",
+      "sha256": "0ec7150218f11941754fe56554211395e9f2d37e8e8166ad74f76316a7fc8958"
+    },
+    {
+      "locale": "en-GB",
+      "screen": "report",
+      "file": "en-GB-report.png",
+      "sha256": "abefb945d25e9b655ec8c1a1700b419c03eb510af528a1b264bb05d71f06e6eb"
+    },
+    {
+      "locale": "en-GB",
+      "screen": "history",
+      "file": "en-GB-history.png",
+      "sha256": "13b8611411679d00f6c9087b4c1fa328f3c254b1cad38652ad41e970413b772d"
+    },
+    {
+      "locale": "en-US",
+      "screen": "dashboard",
+      "file": "en-US-dashboard.png",
+      "sha256": "ba6852ed2d8b0b474f12b12768a01d9941feddf0ce62146a769adee1a4ddf845"
+    },
+    {
+      "locale": "en-US",
+      "screen": "privacy",
+      "file": "en-US-privacy.png",
+      "sha256": "949065a022a208d296a4c48d50f50650fd502f37c7f303dbb4ff45205b133a6e"
+    },
+    {
+      "locale": "en-US",
+      "screen": "report",
+      "file": "en-US-report.png",
+      "sha256": "905087d961adde543eb7aa330fa2a142027b0a50ac5db2aed179a7ff7c0bc045"
+    },
+    {
+      "locale": "en-US",
+      "screen": "history",
+      "file": "en-US-history.png",
+      "sha256": "695df2e241a389400991d3bdbe553f426f32296a6e07caca62a1711326c4df13"
+    },
+    {
+      "locale": "en-AU",
+      "screen": "dashboard",
+      "file": "en-AU-dashboard.png",
+      "sha256": "b318c82d1c68a01cee07a56f00a59fbffd3507ebb07aea712512a7c0537a183d"
+    },
+    {
+      "locale": "en-AU",
+      "screen": "privacy",
+      "file": "en-AU-privacy.png",
+      "sha256": "d9f7608135d9012ee34cd7860c5a0096300c60b1342f60fc932255cb6d573fd2"
+    },
+    {
+      "locale": "en-AU",
+      "screen": "report",
+      "file": "en-AU-report.png",
+      "sha256": "abefb945d25e9b655ec8c1a1700b419c03eb510af528a1b264bb05d71f06e6eb"
+    },
+    {
+      "locale": "en-AU",
+      "screen": "history",
+      "file": "en-AU-history.png",
+      "sha256": "098a658402485a7eafa53b305198f5ef8329e34a497cf23eb7c3603962768619"
+    },
+    {
+      "locale": "fr-FR",
+      "screen": "dashboard",
+      "file": "fr-FR-dashboard.png",
+      "sha256": "150ae9be1289a3c3d22eb2d99d3a6f750450476c6a45291de034c25226dc1baf"
+    },
+    {
+      "locale": "fr-FR",
+      "screen": "privacy",
+      "file": "fr-FR-privacy.png",
+      "sha256": "a8e39f390d5d46d3192714e75d5f7a239ff6e4e209f1a8d4a687eb8ccfd6186e"
+    },
+    {
+      "locale": "fr-FR",
+      "screen": "report",
+      "file": "fr-FR-report.png",
+      "sha256": "f92520aae5f2a7cd5e328f2fca10cb618021ccf970179e764559dfd9dcc95a57"
+    },
+    {
+      "locale": "fr-FR",
+      "screen": "history",
+      "file": "fr-FR-history.png",
+      "sha256": "e4fa578ee1b7b119c2831eada263098772a1124cd40106505dbfd08ca029b592"
+    },
+    {
+      "locale": "fr-CA",
+      "screen": "dashboard",
+      "file": "fr-CA-dashboard.png",
+      "sha256": "150ae9be1289a3c3d22eb2d99d3a6f750450476c6a45291de034c25226dc1baf"
+    },
+    {
+      "locale": "fr-CA",
+      "screen": "privacy",
+      "file": "fr-CA-privacy.png",
+      "sha256": "a8e39f390d5d46d3192714e75d5f7a239ff6e4e209f1a8d4a687eb8ccfd6186e"
+    },
+    {
+      "locale": "fr-CA",
+      "screen": "report",
+      "file": "fr-CA-report.png",
+      "sha256": "2263a80ec12e7660e5cfeea10c81a812ebfef8d89addc39ab365b94a7262e08f"
+    },
+    {
+      "locale": "fr-CA",
+      "screen": "history",
+      "file": "fr-CA-history.png",
+      "sha256": "3c4576f165b5e03970c630910c287037c01df002dfa72556c8e5eb9b6ec6a33d"
+    },
+    {
+      "locale": "es-ES",
+      "screen": "dashboard",
+      "file": "es-ES-dashboard.png",
+      "sha256": "11ac58fcd8d55511c5c29d5cee756525dac8a67212b33369ece259b53cf3372d"
+    },
+    {
+      "locale": "es-ES",
+      "screen": "privacy",
+      "file": "es-ES-privacy.png",
+      "sha256": "bc7cef78d64c1c9e2ef0e627a84c69d2f606e72aacfbe1a6021f3c7cf34c73a0"
+    },
+    {
+      "locale": "es-ES",
+      "screen": "report",
+      "file": "es-ES-report.png",
+      "sha256": "2c3bcc2f96fdc1b05e87fbbee99b4fec929c7b07627dca984816a562f1e166ba"
+    },
+    {
+      "locale": "es-ES",
+      "screen": "history",
+      "file": "es-ES-history.png",
+      "sha256": "e2587bc1b1688fc51bebcbc3bfbcc2673afa9156811d7ec5c18717a5aa1450fb"
+    },
+    {
+      "locale": "es-419",
+      "screen": "dashboard",
+      "file": "es-419-dashboard.png",
+      "sha256": "6c7c4acb40b5b055437ec38787b9b2a31f2fed7039afd207f3ea705d48a9eeac"
+    },
+    {
+      "locale": "es-419",
+      "screen": "privacy",
+      "file": "es-419-privacy.png",
+      "sha256": "8155b15b4449611af4793a4c22b3117830babf414c5e33da6b689126ead5ee8a"
+    },
+    {
+      "locale": "es-419",
+      "screen": "report",
+      "file": "es-419-report.png",
+      "sha256": "2c3bcc2f96fdc1b05e87fbbee99b4fec929c7b07627dca984816a562f1e166ba"
+    },
+    {
+      "locale": "es-419",
+      "screen": "history",
+      "file": "es-419-history.png",
+      "sha256": "953c5ab3e40341a736080b158ad3e0afd6b45d2db4705704ee6b5356bdc06243"
+    },
+    {
+      "locale": "de-DE",
+      "screen": "dashboard",
+      "file": "de-DE-dashboard.png",
+      "sha256": "c134b171202f65c27f7b496b429afa2f58a677444a888e46a4e5cc6485226334"
+    },
+    {
+      "locale": "de-DE",
+      "screen": "privacy",
+      "file": "de-DE-privacy.png",
+      "sha256": "621f2560bc71313854cf9fda5fb791e8e2c9f3f4f281c7aff69e88b1bb426550"
+    },
+    {
+      "locale": "de-DE",
+      "screen": "report",
+      "file": "de-DE-report.png",
+      "sha256": "de8219f31c6198f6d5627e1180a88e599a6024aad8fc6c01ea3426dc229cd779"
+    },
+    {
+      "locale": "de-DE",
+      "screen": "history",
+      "file": "de-DE-history.png",
+      "sha256": "9b0eb49f184f3f41a1cb027a09746a41930e16c24ab2fbe55f027b8b1a950199"
+    },
+    {
+      "locale": "it-IT",
+      "screen": "dashboard",
+      "file": "it-IT-dashboard.png",
+      "sha256": "74d1c7fd52ddfe493683161c201706395ffb24670ba7be4f5335d138783e1cad"
+    },
+    {
+      "locale": "it-IT",
+      "screen": "privacy",
+      "file": "it-IT-privacy.png",
+      "sha256": "8d446c63043376bc242249b169955df73dabf3b1ddf612f666e5d6c9c88821f5"
+    },
+    {
+      "locale": "it-IT",
+      "screen": "report",
+      "file": "it-IT-report.png",
+      "sha256": "e26a2dcb8b77fc5ee1f7aee1e447135d66241cfb422e1bf9d67007445855df1b"
+    },
+    {
+      "locale": "it-IT",
+      "screen": "history",
+      "file": "it-IT-history.png",
+      "sha256": "64a47fe9e5ac677ad636c3e3be0f282bfb615bfb3cc222de71a83d149d378716"
+    },
+    {
+      "locale": "pt-BR",
+      "screen": "dashboard",
+      "file": "pt-BR-dashboard.png",
+      "sha256": "584a83183858c453c33b88e3e2c5656564077682599234a3aa3bf796de2592ba"
+    },
+    {
+      "locale": "pt-BR",
+      "screen": "privacy",
+      "file": "pt-BR-privacy.png",
+      "sha256": "1ae2b7008d579be2b551f240e5c5a5524fe226d0bfb583b151b5d42ca07ec955"
+    },
+    {
+      "locale": "pt-BR",
+      "screen": "report",
+      "file": "pt-BR-report.png",
+      "sha256": "93b3e03aec76b76d49184052f07b0ba74f149c832e185076db481d3c3f737873"
+    },
+    {
+      "locale": "pt-BR",
+      "screen": "history",
+      "file": "pt-BR-history.png",
+      "sha256": "85f70e413da8c5f01f2d05341337bf48c3e39f48d52d47ace867315939c30b7e"
+    },
+    {
+      "locale": "pt-PT",
+      "screen": "dashboard",
+      "file": "pt-PT-dashboard.png",
+      "sha256": "d655c15f08bb18e3f2955d3dc3b7f492b30191c18289a2237730212fbeaa7531"
+    },
+    {
+      "locale": "pt-PT",
+      "screen": "privacy",
+      "file": "pt-PT-privacy.png",
+      "sha256": "7463d1b2f42ffc6709a660631b31712953b894a561a3297821e62f3d3a25c3e5"
+    },
+    {
+      "locale": "pt-PT",
+      "screen": "report",
+      "file": "pt-PT-report.png",
+      "sha256": "a7258617ff9edc1aa81f09ac53104dbbef86cd164aa0c92e0417203131692f78"
+    },
+    {
+      "locale": "pt-PT",
+      "screen": "history",
+      "file": "pt-PT-history.png",
+      "sha256": "0a8a1c7ae8460347d62e5f4bfd0a681b759882d10cc1b6c996933daf6102dfe2"
+    },
+    {
+      "locale": "nl-NL",
+      "screen": "dashboard",
+      "file": "nl-NL-dashboard.png",
+      "sha256": "55005533152000ae2f642fc6b6b3e9f88b3dd5dc6cf42ab0478443fc3a2c0080"
+    },
+    {
+      "locale": "nl-NL",
+      "screen": "privacy",
+      "file": "nl-NL-privacy.png",
+      "sha256": "ba06846eb684df44d421c65f8b3fcbb5ac4fc89e67b659201badbdd52a9a22ed"
+    },
+    {
+      "locale": "nl-NL",
+      "screen": "report",
+      "file": "nl-NL-report.png",
+      "sha256": "dff86187fbe2574d9c289b166bad16a13125100f2f31e38bfea045c9035f4fa9"
+    },
+    {
+      "locale": "nl-NL",
+      "screen": "history",
+      "file": "nl-NL-history.png",
+      "sha256": "f88722d41838a9c899de5fff1d7cb1f88f9558d573ee04db49b0f78ae6b0fb3f"
+    },
+    {
+      "locale": "pl-PL",
+      "screen": "dashboard",
+      "file": "pl-PL-dashboard.png",
+      "sha256": "ac5da79bfa07761925bdbc5635a38b93a2d872034e02761ef2669430bfb8137f"
+    },
+    {
+      "locale": "pl-PL",
+      "screen": "privacy",
+      "file": "pl-PL-privacy.png",
+      "sha256": "10f0f35b17d6e9a0ea65d82cc1028d8a9316dfb9a3ca89c1458842ab742846e9"
+    },
+    {
+      "locale": "pl-PL",
+      "screen": "report",
+      "file": "pl-PL-report.png",
+      "sha256": "1b66b158c034a049d365d88905d20f0ec5528a30e0202f7dbf44665fc3a49b06"
+    },
+    {
+      "locale": "pl-PL",
+      "screen": "history",
+      "file": "pl-PL-history.png",
+      "sha256": "15d0826f24a2a82f5fbc48f5791928172460f6b5993b77c4a3432b130f2197d4"
+    },
+    {
+      "locale": "ar",
+      "screen": "dashboard",
+      "file": "ar-dashboard.png",
+      "sha256": "1af20579f3a4a9138be1af132b4acae4a1ab0f1c36cd4b46c0941dca540c34d3"
+    },
+    {
+      "locale": "ar",
+      "screen": "privacy",
+      "file": "ar-privacy.png",
+      "sha256": "9e10f082770d887cb90b700168eab730611711f66318dbf047baface7b54116e"
+    },
+    {
+      "locale": "ar",
+      "screen": "report",
+      "file": "ar-report.png",
+      "sha256": "2a74e1925c4bd68ceeb7698012124c5515add89deebb25b542e961d834a70c56"
+    },
+    {
+      "locale": "ar",
+      "screen": "history",
+      "file": "ar-history.png",
+      "sha256": "67bfbcc0b6d32e836f647f22af4a6e6417b3cd2f9610e3889e79fbaf72b2efdc"
+    },
+    {
+      "locale": "hi-IN",
+      "screen": "dashboard",
+      "file": "hi-IN-dashboard.png",
+      "sha256": "ab1f19510c108cc6ed7de108c16a99c1d3de20205b11032f690f9d4a17a010e6"
+    },
+    {
+      "locale": "hi-IN",
+      "screen": "privacy",
+      "file": "hi-IN-privacy.png",
+      "sha256": "219aa2dfc00ab8d86654cb6ceb4bd0e556a4b3e944062dc89355b67f8294c6e2"
+    },
+    {
+      "locale": "hi-IN",
+      "screen": "report",
+      "file": "hi-IN-report.png",
+      "sha256": "21e2b84e836a35e91056c2cad823e31d01a190225cb8900aa55f97dfeb6bd93e"
+    },
+    {
+      "locale": "hi-IN",
+      "screen": "history",
+      "file": "hi-IN-history.png",
+      "sha256": "d1884b75cf908fe7da6054c2ebb072a8c79bc0de0b32c3bea3499778e7970f6e"
+    },
+    {
+      "locale": "ja-JP",
+      "screen": "dashboard",
+      "file": "ja-JP-dashboard.png",
+      "sha256": "b002fc1b980421aeef1931e1a5d258fdc884d03ebca61c1f03cb952dd5b0e71f"
+    },
+    {
+      "locale": "ja-JP",
+      "screen": "privacy",
+      "file": "ja-JP-privacy.png",
+      "sha256": "96dcada8974999f72ad4780d07cf8803d20a6291e8ac443f2b96bf6bec95493c"
+    },
+    {
+      "locale": "ja-JP",
+      "screen": "report",
+      "file": "ja-JP-report.png",
+      "sha256": "4da3651efda1d6945583ab277fae24251f1dcf7225a1ce997a80e770e90f1907"
+    },
+    {
+      "locale": "ja-JP",
+      "screen": "history",
+      "file": "ja-JP-history.png",
+      "sha256": "9e64a2bb15d76052a39878f577e788e02115b92ae5540bf874217ca3c62de7fd"
+    },
+    {
+      "locale": "ko-KR",
+      "screen": "dashboard",
+      "file": "ko-KR-dashboard.png",
+      "sha256": "dcac476c666841886b204f06caff79ceca4466c3db138b105c4b21d6fcf67121"
+    },
+    {
+      "locale": "ko-KR",
+      "screen": "privacy",
+      "file": "ko-KR-privacy.png",
+      "sha256": "e1387c6339250ac214230b9f78e6980e86c302d85ced63f634af1d6458f62870"
+    },
+    {
+      "locale": "ko-KR",
+      "screen": "report",
+      "file": "ko-KR-report.png",
+      "sha256": "d5f85d96a6269bc1e06d5ad4fcdd849845f02910f0ca105f14ee341556e3a51d"
+    },
+    {
+      "locale": "ko-KR",
+      "screen": "history",
+      "file": "ko-KR-history.png",
+      "sha256": "2008613ac79c1b6a025803191af02629f87160571d61001fcf44f73e1612091c"
+    },
+    {
+      "locale": "zh-Hans",
+      "screen": "dashboard",
+      "file": "zh-Hans-dashboard.png",
+      "sha256": "b7faef9195aaa59c010d3d6dedbac0e7333fa66921cea673f79d58be562dbdcb"
+    },
+    {
+      "locale": "zh-Hans",
+      "screen": "privacy",
+      "file": "zh-Hans-privacy.png",
+      "sha256": "b30ad08aea7006b6640814d4cd828f2f68be5fbc70f26ea4f078e7b4222f1e45"
+    },
+    {
+      "locale": "zh-Hans",
+      "screen": "report",
+      "file": "zh-Hans-report.png",
+      "sha256": "bb967de13b53be3dc55306ceffd7f7169baf3257fcb59a83fe4e1ea93de3a0a5"
+    },
+    {
+      "locale": "zh-Hans",
+      "screen": "history",
+      "file": "zh-Hans-history.png",
+      "sha256": "a556508d26bd6abfe40c8d09f37701e43963b0eade0e34d7c6eaaf013fc1a9dc"
+    },
+    {
+      "locale": "zh-Hant",
+      "screen": "dashboard",
+      "file": "zh-Hant-dashboard.png",
+      "sha256": "73d00c8d34951f50edcb8ba36156162f260035efca10103a45f301ea28235a03"
+    },
+    {
+      "locale": "zh-Hant",
+      "screen": "privacy",
+      "file": "zh-Hant-privacy.png",
+      "sha256": "26b9b4f1da4ef9c9f08f58e79bc6ff79a496de66adbd1c426fc2701647291c7f"
+    },
+    {
+      "locale": "zh-Hant",
+      "screen": "report",
+      "file": "zh-Hant-report.png",
+      "sha256": "dd10fda9fe213af02e37e8116b5babe31a5e966dbe7e0d1108b32b8464dad2f6"
+    },
+    {
+      "locale": "zh-Hant",
+      "screen": "history",
+      "file": "zh-Hant-history.png",
+      "sha256": "a6239815702ba32e9681aa7b65c7695881061bc63de3e90c35da2e4db3a3e3a1"
+    },
+    {
+      "locale": "tr-TR",
+      "screen": "dashboard",
+      "file": "tr-TR-dashboard.png",
+      "sha256": "d239632cc25e6eed7db77dd72157ff158ffa0e5ef7f41653594c6c877776830b"
+    },
+    {
+      "locale": "tr-TR",
+      "screen": "privacy",
+      "file": "tr-TR-privacy.png",
+      "sha256": "9832bd67e56b871bd000886f27adaa207576e2163eff8a394617de1d3b87eaf7"
+    },
+    {
+      "locale": "tr-TR",
+      "screen": "report",
+      "file": "tr-TR-report.png",
+      "sha256": "b1f62cd47a536db58c7344eefa2589bfe3b13498849b4da4a7f2423dd8962270"
+    },
+    {
+      "locale": "tr-TR",
+      "screen": "history",
+      "file": "tr-TR-history.png",
+      "sha256": "39478590c29d35ce632ddb86a506407cf9b3b7fb797a01df347ad7264ad2ab53"
+    },
+    {
+      "locale": "id-ID",
+      "screen": "dashboard",
+      "file": "id-ID-dashboard.png",
+      "sha256": "86dc401b92dfad87c6810c7a15e23ec30559ccc7280a56a49c660bd373278721"
+    },
+    {
+      "locale": "id-ID",
+      "screen": "privacy",
+      "file": "id-ID-privacy.png",
+      "sha256": "c172a1ca27a5826964ab547a922a1ee0bca5ac499c4b487cef347677f4258f2d"
+    },
+    {
+      "locale": "id-ID",
+      "screen": "report",
+      "file": "id-ID-report.png",
+      "sha256": "eb774194d59856af82abdbb9200b9e403a835197b10b3847728e5237282920bc"
+    },
+    {
+      "locale": "id-ID",
+      "screen": "history",
+      "file": "id-ID-history.png",
+      "sha256": "a7464881bf5dbc405c06538f3466966bd9852daee1c3853db7db515e70937e69"
+    },
+    {
+      "locale": "sv-SE",
+      "screen": "dashboard",
+      "file": "sv-SE-dashboard.png",
+      "sha256": "c575e5013d7447bdb22aabdd5a3300ebfe664a6a77934abeb98b23dfbbcd00b7"
+    },
+    {
+      "locale": "sv-SE",
+      "screen": "privacy",
+      "file": "sv-SE-privacy.png",
+      "sha256": "51e6c244d9bb4d3e794516f89c1d3decad8ebc922e96559f91cee65c20a45ed2"
+    },
+    {
+      "locale": "sv-SE",
+      "screen": "report",
+      "file": "sv-SE-report.png",
+      "sha256": "e273c50e6efaaab2d847448eaa3c0fa003f7c2c36395080beabc1f8f83750c1b"
+    },
+    {
+      "locale": "sv-SE",
+      "screen": "history",
+      "file": "sv-SE-history.png",
+      "sha256": "b5b33ae2563ae2628cc7fe6cc3980d658cd7bcf33ee7a92c90094661eef74055"
+    }
+  ],
+  "completed": true
+}

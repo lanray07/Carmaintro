@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-12-03T06:54:40.118802+00:00",
+  "url": "https://carmaintro-amazon-production-verification.lanraybanks.workers.dev",
+  "environment": "production",
+  "ready": true,
+  "malformed_input": 400,
+  "wrong_method": 405,
+  "unknown_route": 404,
+  "invalid_receipt_rejected": true,
+  "genuine_production_purchase": "NOT_TESTED",
+  "public_submission": false
+}

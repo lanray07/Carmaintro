@@ -1,0 +1,34 @@
+{
+  "version_name": "0.2.6",
+  "version_code": 8,
+  "artifacts": [
+    {
+      "mode": "lat",
+      "path": "deliverables/android/lat/Carmaintro-LAT.apk",
+      "sha256": "8eaa0efd9c1fb26d8a4d098659479e033baa379dd02be0a7f2911955102d6f98",
+      "certificate_sha256": "e50bf5015b9cab40ea0c076fe890ef65548fbada8b81bc9ecd13aa1750ecfd96",
+      "public_key_sha256": "ccb91e0231d281123bf0c595c74541affddfc18dea61284854fc3c4dab389760",
+      "checks": "PASS",
+      "package": "com.carmaintro.app",
+      "min_sdk": 26,
+      "target_sdk": 36,
+      "compose_ui_version": "1.8.3",
+      "verification_url": "https://carmaintro-amazon-lat-verification.lanraybanks.workers.dev/verify-amazon",
+      "debuggable": false
+    },
+    {
+      "mode": "production",
+      "path": "deliverables/android/production/Carmaintro-production.apk",
+      "sha256": "d2c16661593a2ea8a79c6e008cd198c6970f7d18f5c389b2af109f856d77e940",
+      "certificate_sha256": "e50bf5015b9cab40ea0c076fe890ef65548fbada8b81bc9ecd13aa1750ecfd96",
+      "public_key_sha256": "ccb91e0231d281123bf0c595c74541affddfc18dea61284854fc3c4dab389760",
+      "checks": "PASS",
+      "package": "com.carmaintro.app",
+      "min_sdk": 26,
+      "target_sdk": 36,
+      "compose_ui_version": "1.8.3",
+      "verification_url": "https://carmaintro-amazon-production-verification.lanraybanks.workers.dev/verify-amazon",
+      "debuggable": false
+    }
+  ]
+}

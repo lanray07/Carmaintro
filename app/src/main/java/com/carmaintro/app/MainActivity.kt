@@ -491,15 +491,17 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
     var tts by remember { mutableStateOf<TextToSpeech?>(null) };var ttsReady by remember {mutableStateOf(false)}
     var zoom by rememberSaveable(file.name) {mutableStateOf(false)}
     var renderedIndex by remember {mutableIntStateOf(-1)}
+    var renderedText by remember {mutableStateOf("")}
     val pageScroll=remember(index,zoom) {ScrollState(0)}
     DisposableEffect(Unit) { val engine=TextToSpeech(context) { status -> ttsReady=status==TextToSpeech.SUCCESS };tts=engine;onDispose {engine.stop();engine.shutdown()} }
     LaunchedEffect(index,file) { val requestedIndex=index;error=false;try {
         val result=withContext(Dispatchers.IO) { ParcelFileDescriptor.open(file,ParcelFileDescriptor.MODE_READ_ONLY).use { descriptor -> PdfRenderer(descriptor).use { renderer -> renderer.openPage(requestedIndex).use { page ->
             val scale=minOf(2f,1600f/page.width.coerceAtLeast(1),2200f/page.height.coerceAtLeast(1))
             val image=Bitmap.createBitmap((page.width*scale).toInt().coerceIn(1,1600),(page.height*scale).toInt().coerceIn(1,2200),Bitmap.Config.ARGB_8888)
-            page.render(image,null,null,PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY);renderer.pageCount to image
+            page.render(image,null,null,PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
+            Triple(renderer.pageCount,image,ReportPageText.read(file,renderer.pageCount).getOrNull(requestedIndex).orEmpty())
         } } } }
-        count=result.first;bitmap=result.second;renderedIndex=requestedIndex
+        count=result.first;bitmap=result.second;renderedText=result.third;renderedIndex=requestedIndex
     } catch(cancelled:kotlinx.coroutines.CancellationException) {throw cancelled} catch(_:Exception) { error=true } }
     androidx.compose.ui.window.Dialog(onDismissRequest=onDismiss,properties=androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth=false,decorFitsSystemWindows=false)) {
         // Target API 36 enforces edge-to-edge windows. Keep the final report
@@ -524,8 +526,9 @@ private fun latestReading(entries:List<LogEntry>)=entries.filter {it.odometer.is
                             if(renderedIndex==index && bitmap!=null) {
                                 val page=bitmap!!
                                 val description=s(R.string.page_of,index+1,count)
-                                if(zoom) Box(Modifier.fillMaxSize().verticalScroll(pageScroll)) {Image(page.asImageBitmap(),description,modifier=Modifier.fillMaxWidth(),contentScale=androidx.compose.ui.layout.ContentScale.FillWidth)}
-                                else Image(page.asImageBitmap(),description,modifier=Modifier.fillMaxSize().padding(8.dp),contentScale=androidx.compose.ui.layout.ContentScale.Fit)
+                                val accessiblePage=Modifier.semantics {this[androidx.compose.ui.semantics.SemanticsProperties.ContentDescription]=listOf(description)+listOf(renderedText).filter {it.isNotBlank()}}
+                                if(zoom) Box(Modifier.fillMaxSize().verticalScroll(pageScroll)) {Image(page.asImageBitmap(),null,modifier=Modifier.fillMaxWidth().then(accessiblePage),contentScale=androidx.compose.ui.layout.ContentScale.FillWidth)}
+                                else Image(page.asImageBitmap(),null,modifier=Modifier.fillMaxSize().padding(8.dp).then(accessiblePage),contentScale=androidx.compose.ui.layout.ContentScale.Fit)
                             } else if(!error) Column(Modifier.align(Alignment.Center),horizontalAlignment=Alignment.CenterHorizontally) {CircularProgressIndicator();Text(s(R.string.loading_page))}
                         }
                         FlowRow(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween,verticalArrangement=Arrangement.spacedBy(4.dp)) {

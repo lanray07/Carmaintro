@@ -16,7 +16,7 @@ def normalized(value):return ' '.join(unicodedata.normalize('NFKC',value).split(
 
 def validate():
     OUT.mkdir(parents=True,exist_ok=True)
-    paths=[ROOT/'app/src/main/java/com/carmaintro/app'/name for name in ['Domain.kt','ReportPdf.kt','ReportCsv.kt']]
+    paths=[ROOT/'app/src/main/java/com/carmaintro/app'/name for name in ['Domain.kt','ReportPdf.kt','ReportCsv.kt','ReportPageText.kt']]
     paths.append(ROOT/'app/src/androidTest/java/com/carmaintro/app/ResaleReleaseTest.kt')
     paths.extend(path for folder in ['values','values-en-rGB','values-ar','values-ja'] for path in (ROOT/'app/src/main/res'/folder).glob('*.xml'))
     fingerprints={path.relative_to(ROOT).as_posix():hashlib.sha256(path.read_text(encoding='utf-8').encode()).hexdigest() for path in sorted(paths)}
@@ -30,6 +30,11 @@ def validate():
         assert 'DO_NOT_SHARE' not in text,item['locale']
         assert 'km' in text and len(doc)==item['pages']>=5
         assert sum(len(page.get_images()) for page in doc)>=1,'Selected photo missing'
+        accessible=json.loads((SOURCE/f"{Path(item['file']).stem}.pages.json").read_text(encoding='utf-8'))
+        assert accessible['format']==1 and accessible['pdf_sha256']==hashlib.sha256((SOURCE/item['file']).read_bytes()).hexdigest(),'Preview text does not match PDF'
+        assert len(accessible['pages'])==len(doc),'Preview text page count'
+        assert 'DO_NOT_SHARE' not in '\n'.join(accessible['pages']),'Private data in preview semantics'
+        assert all(item['disclosure'] in page for page in accessible['pages']),'Missing accessible disclosure'
         footer_hashes=[];thumbs=[]
         for number,page in enumerate(doc):
             assert all(x0>=0 and y0>=0 and x1<=595.5 and y1<=842.5 for x0,y0,x1,y1,*_ in page.get_text('words')),'Text outside page'

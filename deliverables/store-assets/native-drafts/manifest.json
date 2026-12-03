@@ -1,7 +1,7 @@
 {
-  "version": "0.2.5",
-  "version_code": 7,
-  "qa_apk_sha256": "bc6f17ecac278619a8a881c73c4b52410cae0e823aa410154f8e4a4a1969ecba",
+  "version": "0.2.7",
+  "version_code": 9,
+  "qa_apk_sha256": "df7bacca24a08142af23e5e5b3015f40b1181dfeea31a190f0bf8825f50003b1",
   "capture_test": "com.carmaintro.app.StoreScreenshotTest.localizedResaleListingCaptures",
   "assets": [
     {
@@ -12,8 +12,8 @@
         1920,
         1200
       ],
-      "sha256": "a54d02af2a6a6ccb756fa3f549233987499bb2d4fe97076744ec79e46227b73f",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "40bf786f7ed620dcc13dddbadcb6ecb6a1fff96c12ba82d2d6fd4f9f03865c03",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -25,8 +25,8 @@
         1920,
         1200
       ],
-      "sha256": "4924aad78e7066ec786f97439b97ac7dfdea8e5f260185d2234bbff0213e6a77",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "0ec7150218f11941754fe56554211395e9f2d37e8e8166ad74f76316a7fc8958",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -38,8 +38,8 @@
         1920,
         1200
       ],
-      "sha256": "1527d9a9ce4f9c0298ba942e911f987a7b7a96aae9d258c8f34b971e6153dcef",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "abefb945d25e9b655ec8c1a1700b419c03eb510af528a1b264bb05d71f06e6eb",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -51,8 +51,8 @@
         1920,
         1200
       ],
-      "sha256": "a379efa0d3b24cbfcfabbdda335b0a22d76c1e5cb180ea9b1eea80ff8ad4ac54",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "13b8611411679d00f6c9087b4c1fa328f3c254b1cad38652ad41e970413b772d",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -64,8 +64,8 @@
         1920,
         1200
       ],
-      "sha256": "cdafddfa97ec681bdba768ded826f110b8e4cd901e0bdcec6e2a524aaf94cde5",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "ba6852ed2d8b0b474f12b12768a01d9941feddf0ce62146a769adee1a4ddf845",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -77,8 +77,8 @@
         1920,
         1200
       ],
-      "sha256": "1cc92d82781f1d0c303cf55aaff40db13ab8efe5daa38a348859d77776ec3d9d",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "949065a022a208d296a4c48d50f50650fd502f37c7f303dbb4ff45205b133a6e",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -90,8 +90,8 @@
         1920,
         1200
       ],
-      "sha256": "3371ad5699b584c5343ec70734b3f0693e66abf135816e82434502152a20e067",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "905087d961adde543eb7aa330fa2a142027b0a50ac5db2aed179a7ff7c0bc045",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -103,8 +103,8 @@
         1920,
         1200
       ],
-      "sha256": "1ff51b4004dfe64c7eacccca1602613ad24d02b87c0c0b8931ad7674617fe2c0",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "695df2e241a389400991d3bdbe553f426f32296a6e07caca62a1711326c4df13",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -116,8 +116,8 @@
         1920,
         1200
       ],
-      "sha256": "d8fd0deb1277268cc3265c02ba1c27044e311065108fbef1e8f2f1ca8c85177f",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "b318c82d1c68a01cee07a56f00a59fbffd3507ebb07aea712512a7c0537a183d",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -129,8 +129,8 @@
         1920,
         1200
       ],
-      "sha256": "9b4ce11edb5c6e51e24fb176b4e6814c721bc24b675131162233250f1930ff4f",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "d9f7608135d9012ee34cd7860c5a0096300c60b1342f60fc932255cb6d573fd2",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -142,8 +142,8 @@
         1920,
         1200
       ],
-      "sha256": "1527d9a9ce4f9c0298ba942e911f987a7b7a96aae9d258c8f34b971e6153dcef",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "abefb945d25e9b655ec8c1a1700b419c03eb510af528a1b264bb05d71f06e6eb",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -155,8 +155,8 @@
         1920,
         1200
       ],
-      "sha256": "a379efa0d3b24cbfcfabbdda335b0a22d76c1e5cb180ea9b1eea80ff8ad4ac54",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "098a658402485a7eafa53b305198f5ef8329e34a497cf23eb7c3603962768619",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -168,8 +168,8 @@
         1920,
         1200
       ],
-      "sha256": "c448a95bfdbe44709b36f3a4a32cc36626b67de8320fa2ef59e9817f6630ca05",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "11ac58fcd8d55511c5c29d5cee756525dac8a67212b33369ece259b53cf3372d",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -181,8 +181,8 @@
         1920,
         1200
       ],
-      "sha256": "0dc594702aeb13f9817e167a5216777486bff1904688a805e1b2ab1ebdde38e4",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "bc7cef78d64c1c9e2ef0e627a84c69d2f606e72aacfbe1a6021f3c7cf34c73a0",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -194,8 +194,8 @@
         1920,
         1200
       ],
-      "sha256": "842b324d75f5bafcfe2558a6406d76293d579510f5bf939523091ee3cfd3a220",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "2c3bcc2f96fdc1b05e87fbbee99b4fec929c7b07627dca984816a562f1e166ba",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -207,8 +207,8 @@
         1920,
         1200
       ],
-      "sha256": "27d6fd8f3b9d38f5b35bfea4092ea55d46056853089751654cafe4413c4c93e9",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "e2587bc1b1688fc51bebcbc3bfbcc2673afa9156811d7ec5c18717a5aa1450fb",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -220,8 +220,8 @@
         1920,
         1200
       ],
-      "sha256": "7ad8d39115642c173d67f64b2ddf31194f452ad9a9a425a3277994260c94db1b",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "6c7c4acb40b5b055437ec38787b9b2a31f2fed7039afd207f3ea705d48a9eeac",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -233,8 +233,8 @@
         1920,
         1200
       ],
-      "sha256": "f5890ed274a529c0c420cb461254a863957563d638a789fcffa92f436dd95a61",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "8155b15b4449611af4793a4c22b3117830babf414c5e33da6b689126ead5ee8a",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -246,8 +246,8 @@
         1920,
         1200
       ],
-      "sha256": "03664d3e1ba817e7ee5ed7da379faf4dd3d3b25cd9dfd9d503fd6d4d7d7fbf62",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "2c3bcc2f96fdc1b05e87fbbee99b4fec929c7b07627dca984816a562f1e166ba",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -259,8 +259,8 @@
         1920,
         1200
       ],
-      "sha256": "b3945fb735142c553cc8724848d6cd1e1c22aec682e90045eb95d57938433038",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "953c5ab3e40341a736080b158ad3e0afd6b45d2db4705704ee6b5356bdc06243",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -272,8 +272,8 @@
         1920,
         1200
       ],
-      "sha256": "af1aec0d0bc067215d1d73e8b55ac1c790c35eb79ab2a6bea77da315fb6ea9fe",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "150ae9be1289a3c3d22eb2d99d3a6f750450476c6a45291de034c25226dc1baf",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -285,8 +285,8 @@
         1920,
         1200
       ],
-      "sha256": "d579e6688d324b2ea1ef4f76d0dfa7677f4da468b65d5a1ed8f91c80cca7ed75",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "a8e39f390d5d46d3192714e75d5f7a239ff6e4e209f1a8d4a687eb8ccfd6186e",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -298,8 +298,8 @@
         1920,
         1200
       ],
-      "sha256": "3363ceba63fb017575965ddb10bf0c660c426eee437034262c0a6d014c782807",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "f92520aae5f2a7cd5e328f2fca10cb618021ccf970179e764559dfd9dcc95a57",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -311,8 +311,8 @@
         1920,
         1200
       ],
-      "sha256": "e2a4004051e058196a284183de2c1811dc944088e8485bf4b36f94bac1a5acab",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "e4fa578ee1b7b119c2831eada263098772a1124cd40106505dbfd08ca029b592",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -324,8 +324,8 @@
         1920,
         1200
       ],
-      "sha256": "8c1d7fffd1e70d0b381dff62aa3e52f0d630ef357a4f3e744179fc4966ba0e47",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "150ae9be1289a3c3d22eb2d99d3a6f750450476c6a45291de034c25226dc1baf",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -337,8 +337,8 @@
         1920,
         1200
       ],
-      "sha256": "5421fb12ccd82fc32f6ef73358100dd50a1e7dbd01e9450df3a17520d09d37a1",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "a8e39f390d5d46d3192714e75d5f7a239ff6e4e209f1a8d4a687eb8ccfd6186e",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -350,8 +350,8 @@
         1920,
         1200
       ],
-      "sha256": "feb1aba10b29a18c68b96ed4a5aeb4e957984e4a413da9c91cd4581129b58373",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "2263a80ec12e7660e5cfeea10c81a812ebfef8d89addc39ab365b94a7262e08f",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -363,8 +363,8 @@
         1920,
         1200
       ],
-      "sha256": "a5b6edae70ebeb5478be0fd0ebbd1d22b24097a9f4c0d5879471c7232a49bc9e",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "3c4576f165b5e03970c630910c287037c01df002dfa72556c8e5eb9b6ec6a33d",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -376,8 +376,8 @@
         1920,
         1200
       ],
-      "sha256": "f366754ff1dad3b64f11ec73a0bb401feed3166974626fe972a0e75a5abcc979",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "c134b171202f65c27f7b496b429afa2f58a677444a888e46a4e5cc6485226334",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -389,8 +389,8 @@
         1920,
         1200
       ],
-      "sha256": "4e0ff39dc7b64ac278fe2d0a41f4f241c5de0db476b553493b57649576dbda32",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "621f2560bc71313854cf9fda5fb791e8e2c9f3f4f281c7aff69e88b1bb426550",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -402,8 +402,8 @@
         1920,
         1200
       ],
-      "sha256": "006ed588f2e55597c32cb5f214b8ffe89d3caaba01a8eec35897c94ac8fcbf4f",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "de8219f31c6198f6d5627e1180a88e599a6024aad8fc6c01ea3426dc229cd779",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -415,8 +415,8 @@
         1920,
         1200
       ],
-      "sha256": "fb696e0e93fa8bb7ecd7c51a8e86db55196f9f9a8b0b18d376b832714402ef4b",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "9b0eb49f184f3f41a1cb027a09746a41930e16c24ab2fbe55f027b8b1a950199",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -428,8 +428,8 @@
         1920,
         1200
       ],
-      "sha256": "2c2ab6bda425cf5defacb220601aff9cb2c48dc21b2f7adca53f953588c1b734",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "74d1c7fd52ddfe493683161c201706395ffb24670ba7be4f5335d138783e1cad",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -441,8 +441,8 @@
         1920,
         1200
       ],
-      "sha256": "02b3b03f21545bb9a24a5be1368905a2cc43460390c20e1745f49d78c1091344",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "8d446c63043376bc242249b169955df73dabf3b1ddf612f666e5d6c9c88821f5",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -454,8 +454,8 @@
         1920,
         1200
       ],
-      "sha256": "edcd5cc40e79e2f9f9dcc47bc6a3d90d1ba02310788c7c9fb96fcdc902995f1c",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "e26a2dcb8b77fc5ee1f7aee1e447135d66241cfb422e1bf9d67007445855df1b",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -467,8 +467,8 @@
         1920,
         1200
       ],
-      "sha256": "9d05808e9bd7d8d6453c958f824507ae43d106d59523ee1f2b5b6aeaec7c040c",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "64a47fe9e5ac677ad636c3e3be0f282bfb615bfb3cc222de71a83d149d378716",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -480,8 +480,8 @@
         1920,
         1200
       ],
-      "sha256": "ede6da6df6aebb8f42b8072992930f863cc66e71598d334ba54db126f31b0690",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "584a83183858c453c33b88e3e2c5656564077682599234a3aa3bf796de2592ba",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -493,8 +493,8 @@
         1920,
         1200
       ],
-      "sha256": "47582ea34e3e9f1b42796483709a9e1dd2034e61e23673ada9c31be20dbefd74",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "1ae2b7008d579be2b551f240e5c5a5524fe226d0bfb583b151b5d42ca07ec955",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -506,8 +506,8 @@
         1920,
         1200
       ],
-      "sha256": "162365a411c3dd50711ae5513a8cba9dc0c4d9e642ca3786921e811d5e3fd7a6",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "93b3e03aec76b76d49184052f07b0ba74f149c832e185076db481d3c3f737873",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -519,8 +519,8 @@
         1920,
         1200
       ],
-      "sha256": "3de9a2e6749dad85aeae550377293709e7b8e710fe17bb660c011cfc3d65e7c0",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "85f70e413da8c5f01f2d05341337bf48c3e39f48d52d47ace867315939c30b7e",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -532,8 +532,8 @@
         1920,
         1200
       ],
-      "sha256": "7fb62614bf1e6a1a6d1a0515fd1160649f0841e5515ce34549f68e93eb8e11b2",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "d655c15f08bb18e3f2955d3dc3b7f492b30191c18289a2237730212fbeaa7531",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -545,8 +545,8 @@
         1920,
         1200
       ],
-      "sha256": "d8a9ab98df553a0b765031746ea790166df099960c2bdd0730e3f786fcc531a2",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "7463d1b2f42ffc6709a660631b31712953b894a561a3297821e62f3d3a25c3e5",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -558,8 +558,8 @@
         1920,
         1200
       ],
-      "sha256": "f4b243b8d044bfcadec9be3e4c35116027cc139631efd2e20e24439f6a19353a",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "a7258617ff9edc1aa81f09ac53104dbbef86cd164aa0c92e0417203131692f78",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -571,8 +571,8 @@
         1920,
         1200
       ],
-      "sha256": "a15247b85830d85fd2596bbf044e5e6596866278d041349eb2ad7f3aafa490d1",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "0a8a1c7ae8460347d62e5f4bfd0a681b759882d10cc1b6c996933daf6102dfe2",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -584,8 +584,8 @@
         1920,
         1200
       ],
-      "sha256": "c654f84895d1bdeaa91cdf9a6d545d13474f8093c5203e07a7fed96568c02fa1",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "55005533152000ae2f642fc6b6b3e9f88b3dd5dc6cf42ab0478443fc3a2c0080",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -597,8 +597,8 @@
         1920,
         1200
       ],
-      "sha256": "17338eb5a15ee6b327c4316dbd78356173791c0e50d397c988259d53e3e9a27d",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "ba06846eb684df44d421c65f8b3fcbb5ac4fc89e67b659201badbdd52a9a22ed",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -610,8 +610,8 @@
         1920,
         1200
       ],
-      "sha256": "4c469cfc4eb351d1d1a74c2cb406457e936c81b45761f1c5efa53ead2a237702",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "dff86187fbe2574d9c289b166bad16a13125100f2f31e38bfea045c9035f4fa9",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -623,8 +623,8 @@
         1920,
         1200
       ],
-      "sha256": "e4cb899760bc205f3c08f5e1234279f63c0704f1c48b73f2b7e556b84ab1b68a",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "f88722d41838a9c899de5fff1d7cb1f88f9558d573ee04db49b0f78ae6b0fb3f",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -636,8 +636,8 @@
         1920,
         1200
       ],
-      "sha256": "b76b3c92cd80aae11d58a381da0c66b67101220c13c63563cca00838a992ff92",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "ac5da79bfa07761925bdbc5635a38b93a2d872034e02761ef2669430bfb8137f",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -649,8 +649,8 @@
         1920,
         1200
       ],
-      "sha256": "b554ea5ea6028bf3bfd30e61b553a9ea8e1ce25b1793bf84c384bfdfbabba2e4",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "10f0f35b17d6e9a0ea65d82cc1028d8a9316dfb9a3ca89c1458842ab742846e9",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -662,8 +662,8 @@
         1920,
         1200
       ],
-      "sha256": "27823dafa6c6098f677bebcdf877461e862c3724fdf636fa9f45ec27b386de94",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "1b66b158c034a049d365d88905d20f0ec5528a30e0202f7dbf44665fc3a49b06",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -675,8 +675,8 @@
         1920,
         1200
       ],
-      "sha256": "5d733ad6f344a3cc40b3d365a4310decd059132223e15d9e0bc854f6c92df884",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "15d0826f24a2a82f5fbc48f5791928172460f6b5993b77c4a3432b130f2197d4",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -688,8 +688,8 @@
         1920,
         1200
       ],
-      "sha256": "e1ca8a66fc9aa6bc5c205d528788bce864e3775155757971ab24cc32e05f224e",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "c575e5013d7447bdb22aabdd5a3300ebfe664a6a77934abeb98b23dfbbcd00b7",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -701,8 +701,8 @@
         1920,
         1200
       ],
-      "sha256": "c664d1711dd7d96aa287c798e2986ef8897cf0f05c87b7480fcfd523097403ab",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "51e6c244d9bb4d3e794516f89c1d3decad8ebc922e96559f91cee65c20a45ed2",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -714,8 +714,8 @@
         1920,
         1200
       ],
-      "sha256": "9b1f2ebadf6fdb09cac325fbba7f3d8c088e66189ba2fd397146af660ecade92",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "e273c50e6efaaab2d847448eaa3c0fa003f7c2c36395080beabc1f8f83750c1b",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -727,8 +727,8 @@
         1920,
         1200
       ],
-      "sha256": "ba9907994e92761cfd8d100e1d0d1c565b7bd82e6e6dc822ed8df58a53600da5",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "b5b33ae2563ae2628cc7fe6cc3980d658cd7bcf33ee7a92c90094661eef74055",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -740,8 +740,8 @@
         1920,
         1200
       ],
-      "sha256": "a49233b333a41c30737607e7aaba51befa644edb2746fb69122320515584797e",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "b002fc1b980421aeef1931e1a5d258fdc884d03ebca61c1f03cb952dd5b0e71f",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -753,8 +753,8 @@
         1920,
         1200
       ],
-      "sha256": "a659665410aa909e8800de60acaff09c8cec54182dab1695d1d53f2d67b19f10",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "96dcada8974999f72ad4780d07cf8803d20a6291e8ac443f2b96bf6bec95493c",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -766,8 +766,8 @@
         1920,
         1200
       ],
-      "sha256": "4b47507351e7db7722a8fc4b768454cd670cef3a77757f4f44df4de07dc58d93",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "4da3651efda1d6945583ab277fae24251f1dcf7225a1ce997a80e770e90f1907",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -779,8 +779,8 @@
         1920,
         1200
       ],
-      "sha256": "4e22576d7c5033e1ae2f56d50257a5c98af1eae8a892ac2dcfbcff59f1d629f9",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "9e64a2bb15d76052a39878f577e788e02115b92ae5540bf874217ca3c62de7fd",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -792,8 +792,8 @@
         1920,
         1200
       ],
-      "sha256": "185551690fc9b999b0953b4383b449313d029909fb57aea1e576b60945d012d3",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "ab1f19510c108cc6ed7de108c16a99c1d3de20205b11032f690f9d4a17a010e6",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -805,8 +805,8 @@
         1920,
         1200
       ],
-      "sha256": "8ce8db3cd794208e19c9d2f20ec1cd5b2356466fee815479898a9b9008493ec1",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "219aa2dfc00ab8d86654cb6ceb4bd0e556a4b3e944062dc89355b67f8294c6e2",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -818,8 +818,8 @@
         1920,
         1200
       ],
-      "sha256": "2ec5ed4ec566de18d4d3877c73beecf1ee8242db940aaf321b84e5cb37f176a9",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "21e2b84e836a35e91056c2cad823e31d01a190225cb8900aa55f97dfeb6bd93e",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -831,8 +831,8 @@
         1920,
         1200
       ],
-      "sha256": "9a4a6833bae3a9b798ae617355caac18a663bec2af518a7878c71020ee48873a",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "d1884b75cf908fe7da6054c2ebb072a8c79bc0de0b32c3bea3499778e7970f6e",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -844,8 +844,8 @@
         1920,
         1200
       ],
-      "sha256": "7774cb8428eac6d93cf51529b375fb8cd96565c29f4479e3638fbbf7e58c714d",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "1af20579f3a4a9138be1af132b4acae4a1ab0f1c36cd4b46c0941dca540c34d3",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -857,8 +857,8 @@
         1920,
         1200
       ],
-      "sha256": "dea48db4f8fbc5d7c972dd2aabc2f4900bff791a13cc5acefaa56e4351faacef",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "9e10f082770d887cb90b700168eab730611711f66318dbf047baface7b54116e",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -870,8 +870,8 @@
         1920,
         1200
       ],
-      "sha256": "19e521600467227d41ff9e89b38c3563391587b551ea4a71cb61c5b190a923c6",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "2a74e1925c4bd68ceeb7698012124c5515add89deebb25b542e961d834a70c56",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -883,8 +883,8 @@
         1920,
         1200
       ],
-      "sha256": "a722ee14fe53d461723a74d097de4e02e6810d1cb49e4298f34e745c81c6cd66",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "67bfbcc0b6d32e836f647f22af4a6e6417b3cd2f9610e3889e79fbaf72b2efdc",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -896,8 +896,8 @@
         1920,
         1200
       ],
-      "sha256": "15f57612ef32b4ffc18763a8282e4244ab7fb78eb4acbedf197efdcb78665d1a",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "d239632cc25e6eed7db77dd72157ff158ffa0e5ef7f41653594c6c877776830b",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -909,8 +909,8 @@
         1920,
         1200
       ],
-      "sha256": "87dd4e3840ec08d809efb2179bd2143b51520ff4eed544adbe40261c81f200e1",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "9832bd67e56b871bd000886f27adaa207576e2163eff8a394617de1d3b87eaf7",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -922,8 +922,8 @@
         1920,
         1200
       ],
-      "sha256": "51591b95b067e08c4a7a3fd13323d504d95ea9588e5c85d85eb7f5c891842e90",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "b1f62cd47a536db58c7344eefa2589bfe3b13498849b4da4a7f2423dd8962270",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -935,8 +935,8 @@
         1920,
         1200
       ],
-      "sha256": "34159ff1c05100c5b2539779e89e7fd5e09bb0d2a096ca70ef01bbbf63cf181b",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "39478590c29d35ce632ddb86a506407cf9b3b7fb797a01df347ad7264ad2ab53",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -948,8 +948,8 @@
         1920,
         1200
       ],
-      "sha256": "3dcc065eb1580a036e0a9d083d5e3cec63c77e6ad343b2b71cb35cf20c5958f7",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "86dc401b92dfad87c6810c7a15e23ec30559ccc7280a56a49c660bd373278721",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -961,8 +961,8 @@
         1920,
         1200
       ],
-      "sha256": "8705e50e52e91349663c50c0fdaecdc0020fa940688e0fad636aecf3c7d3de0d",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "c172a1ca27a5826964ab547a922a1ee0bca5ac499c4b487cef347677f4258f2d",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -974,8 +974,8 @@
         1920,
         1200
       ],
-      "sha256": "22e3ffbd63e941c491ad522189cb30264b947901bf8e0818479b1f32c4c48734",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "eb774194d59856af82abdbb9200b9e403a835197b10b3847728e5237282920bc",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -987,8 +987,8 @@
         1920,
         1200
       ],
-      "sha256": "c174fe29cee0a4d82f7fadbd95d763554b0c94520e2d1e99ae8914fd4269164b",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "a7464881bf5dbc405c06538f3466966bd9852daee1c3853db7db515e70937e69",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -1000,8 +1000,8 @@
         1920,
         1200
       ],
-      "sha256": "f12a4fc7510d6b129b20134b105e83011a6b83610a32f3893eb84c53a9da9145",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "dcac476c666841886b204f06caff79ceca4466c3db138b105c4b21d6fcf67121",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -1013,8 +1013,8 @@
         1920,
         1200
       ],
-      "sha256": "6835998480b8fbdfcdfba50f54d761192be8a0a0752a59cad1cac496fdc4022b",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "e1387c6339250ac214230b9f78e6980e86c302d85ced63f634af1d6458f62870",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -1026,8 +1026,8 @@
         1920,
         1200
       ],
-      "sha256": "ffbb9e1b3fd53998341c2d086b2025ad2d9ec36ecfe4bfbb6f7348854181a1cd",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "d5f85d96a6269bc1e06d5ad4fcdd849845f02910f0ca105f14ee341556e3a51d",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -1039,8 +1039,8 @@
         1920,
         1200
       ],
-      "sha256": "0164cc0976cc1cc89d35ae59c470799e3c9bbe58fd429c1c6c95b80da860adbc",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "2008613ac79c1b6a025803191af02629f87160571d61001fcf44f73e1612091c",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -1052,8 +1052,8 @@
         1920,
         1200
       ],
-      "sha256": "5216c4cf4aea79ddc9c076fef9a546708a04f0177aa851ba9ef811973f0602f0",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "b7faef9195aaa59c010d3d6dedbac0e7333fa66921cea673f79d58be562dbdcb",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -1065,8 +1065,8 @@
         1920,
         1200
       ],
-      "sha256": "a25ad9e1b0e5e1235af6a392dbf7b65008bca127bd3f840cc86456e495ad9316",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "b30ad08aea7006b6640814d4cd828f2f68be5fbc70f26ea4f078e7b4222f1e45",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -1078,8 +1078,8 @@
         1920,
         1200
       ],
-      "sha256": "618357ce310a3a7cfe0f3eb8f401e9e2e6da47f851c06761695c36ca51551ecc",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "bb967de13b53be3dc55306ceffd7f7169baf3257fcb59a83fe4e1ea93de3a0a5",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -1091,8 +1091,8 @@
         1920,
         1200
       ],
-      "sha256": "1e00b70c8911da7afaa9cbf6b514bf9e6c4cafb45507e4d2c60a0172dc26f1f9",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "a556508d26bd6abfe40c8d09f37701e43963b0eade0e34d7c6eaaf013fc1a9dc",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -1104,8 +1104,8 @@
         1920,
         1200
       ],
-      "sha256": "063d8bd7b7f06be6a151253ba3dfd15a541a66c322e342a2f1d2a590569fc51b",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "73d00c8d34951f50edcb8ba36156162f260035efca10103a45f301ea28235a03",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -1117,8 +1117,8 @@
         1920,
         1200
       ],
-      "sha256": "f30c8c95a08251ecfb57d930e7849d47091ce3227feac2c98d5ee6ae419bdfdf",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "26b9b4f1da4ef9c9f08f58e79bc6ff79a496de66adbd1c426fc2701647291c7f",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -1130,8 +1130,8 @@
         1920,
         1200
       ],
-      "sha256": "9fe66308f21b375aafce4888fc1fd98c13aee13be23da00028dbb1ccb3d4c3fa",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "dd10fda9fe213af02e37e8116b5babe31a5e966dbe7e0d1108b32b8464dad2f6",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     },
@@ -1143,8 +1143,8 @@
         1920,
         1200
       ],
-      "sha256": "3adbccd69c8773942a4752d6339c75e7935fe295e8eed740afcfd4d476e494b7",
-      "source": "StoreScreenshotTest, isolated QA 0.2.5 on KFTRWI/API 28; fictional Tourer 2020 record",
+      "sha256": "a6239815702ba32e9681aa7b65c7695881061bc63de3e90c35da2e4db3a3e3a1",
+      "source": "StoreScreenshotTest, isolated QA 0.2.7 on KFTRWI/API 28; fictional Tourer 2020 record",
       "linguistic_review": "PENDING",
       "marketing_approved": false
     }

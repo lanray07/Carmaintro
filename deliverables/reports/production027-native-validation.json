@@ -1,0 +1,69 @@
+{
+  "checked_at": "2026-12-03T07:01:12.776983+00:00",
+  "candidate": "0.2.7/code 9",
+  "package": "com.carmaintro.app.qa",
+  "native_runs": [
+    {
+      "device": "KFTRWI Fire/API 28",
+      "tests": 12,
+      "failures": 0,
+      "seconds": 219.957,
+      "scope": {
+        "ReportPageTextTest": 1,
+        "ReportAccessibilityTest": 5,
+        "ReportRecreationTest": 1,
+        "ResaleReleaseTest": 1,
+        "UpgradeBackupTests": 2,
+        "BackupUiLifecycleTest": 1,
+        "StoreScreenshotTest": 1
+      },
+      "result_sha256": "37e16935e736f7eb4d29c4beafc1cf6706d35c21291f921302c435f05372a318"
+    },
+    {
+      "device": "AOSP Android 16 tablet emulator/API 36",
+      "tests": 11,
+      "failures": 0,
+      "seconds": 96.335,
+      "result_sha256": "437dfd3ef0a8eadae7fa9d199a3b51f90ca184bdad1e703b2b522ebe3c6a9ce3"
+    }
+  ],
+  "artifacts": {
+    "app/build/outputs/apk/qa/app-qa.apk": "df7bacca24a08142af23e5e5b3015f40b1181dfeea31a190f0bf8825f50003b1",
+    "app/build/outputs/apk/androidTest/qa/app-qa-androidTest.apk": "dede1512fb328dcbacd84f7348f35fab1313da56e8d780ae423c849553b4fc6c"
+  },
+  "source_files": {
+    "app/build.gradle.kts": "3d7fd271d838c6557751553465050ab8b50e2a0b9f0d8e07a93ad9ebb0f1370b",
+    "app/src/main/java/com/carmaintro/app/ReportPdf.kt": "db36fa86d0dff2c5abf3fc1e058e7860f83ee6b382cede67286f6a34a2a375ce",
+    "app/src/main/java/com/carmaintro/app/ReportPageText.kt": "4635a5bad774e9b25bb845ef02fdeff70203d8f9acc36ad0dbe18e88f4b66e73",
+    "app/src/main/java/com/carmaintro/app/MainActivity.kt": "7e91bbe640ea82c091172a5258ffd2aa3941f33040e8ac3346cbca8ff078009a",
+    "app/src/androidTest/java/com/carmaintro/app/ReportPageTextTest.kt": "e6387c034f43cdaba21efa4ac62de93e09984bd682c4615baffda8efc7e4a0ee",
+    "app/src/androidTest/java/com/carmaintro/app/StoreScreenshotTest.kt": "dfe10c82d1fe1510f3e1900e6e1f99bf49e902be2f7292455436bc91a9e8caf3"
+  },
+  "pdf_bytes_unchanged_from026": {
+    "en-GB": true,
+    "ar": true,
+    "ja-JP": true
+  },
+  "resale_fixtures": {
+    "pairs": 3,
+    "pages": 21,
+    "page_text_pdf_hash_binding": true,
+    "private_markers_excluded": true,
+    "poppler_visual_review": [
+      "ar page 1",
+      "ja-JP page 7"
+    ]
+  },
+  "jvm_tests": 40,
+  "lint": {
+    "errors": 0,
+    "warnings": 38
+  },
+  "scope_limitations": [
+    "Android accessibility semantics verified; no audible VoiceView/TalkBack certification",
+    "Exported PDFs remain untagged",
+    "Successful speech output not certified",
+    "No distributed LAT 0.2.7 or genuine production purchase yet"
+  ],
+  "initial_failures": "Compilation corrected semantics property assignment; initial new privacy fixture mistakenly enabled provider inclusion. Final physical full suite and API 36 full suite passed."
+}

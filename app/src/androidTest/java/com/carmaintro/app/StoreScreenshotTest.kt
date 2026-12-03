@@ -10,6 +10,9 @@ import org.junit.Assume.assumeTrue
 import org.junit.Rule
 import org.junit.Test
 import java.io.File
+import java.security.MessageDigest
+import org.json.JSONArray
+import org.json.JSONObject
 
 /** Real localized UI and report pages, using fictional records in the isolated QA app. */
 class StoreScreenshotTest {
@@ -20,6 +23,10 @@ class StoreScreenshotTest {
         val dao=GarageDatabase.get(ui.activity).dao()
         val prefs=ui.activity.getSharedPreferences("preferences",0)
         val previous=prefs.getString("language","")
+        val captures=JSONArray()
+        val folder=File(ui.activity.getExternalFilesDir(null),"store-ui").apply {mkdirs()}
+        // An interrupted run must never leave a previous completion marker usable.
+        File(folder,"capture-provenance.json").delete()
         // Stable identity makes interrupted capture runs safe to rerun without duplicate fixtures.
         val vehicle=Vehicle(id="store-screenshot-tourer-2020",name="Carmaintro Tourer",year="2020",currency="EUR",unit=DistanceUnit.KM)
         val record=LogEntry(id="store-screenshot-service",vehicleId=vehicle.id,kind=RecordKind.SERVICE,date="2026-11-01",title="",odometer="72500",unit=DistanceUnit.KM,amount="180.00",currency="EUR")
@@ -46,22 +53,28 @@ class StoreScreenshotTest {
                 ui.onAllNodesWithText(ui.activity.getString(R.string.service)).onFirst().assertExists()
                 val mileage=java.text.NumberFormat.getNumberInstance().format(72500)+" km"
                 ui.onAllNodesWithText(mileage).onFirst().assertIsDisplayed()
-                capture(tag,"dashboard")
+                captures.put(capture(tag,"dashboard"))
                 ui.onNodeWithText(cta).performScrollTo().performClick()
                 ui.onNodeWithText(ui.activity.getString(R.string.report_privacy)).assertExists()
-                capture(tag,"privacy")
+                captures.put(capture(tag,"privacy"))
                 ui.onNodeWithText(ui.activity.getString(R.string.generate_preview)).assertIsDisplayed().performClick()
                 ui.waitUntil(20000) {ui.onAllNodesWithText(ui.activity.getString(R.string.preview)).fetchSemanticsNodes().isNotEmpty()}
                 val next=ui.activity.getString(R.string.next)
                 ui.waitUntil(20000) {runCatching {ui.onNodeWithText(next).assertIsEnabled();true}.getOrDefault(false)}
                 ui.waitUntil(20000) {ui.onAllNodesWithContentDescription(ui.activity.getString(R.string.page_of,1,2)).fetchSemanticsNodes().isNotEmpty()}
-                capture(tag,"report")
+                captures.put(capture(tag,"report"))
                 ui.onNodeWithText(next).performClick()
                 ui.waitUntil(20000) {ui.onAllNodesWithContentDescription(ui.activity.getString(R.string.page_of,2,2)).fetchSemanticsNodes().isNotEmpty()}
-                capture(tag,"history")
+                captures.put(capture(tag,"history"))
                 ui.onNodeWithContentDescription(ui.activity.getString(R.string.close)).performClick()
                 ui.waitUntil(10000) {ui.onAllNodesWithText(previewTitle).fetchSemanticsNodes().isEmpty()}
             }
+            File(folder,"capture-provenance.json").writeText(JSONObject()
+                .put("version",BuildConfig.VERSION_NAME).put("version_code",BuildConfig.VERSION_CODE)
+                .put("package",ui.activity.packageName)
+                .put("qa_apk_sha256",sha256(File(ui.activity.applicationInfo.sourceDir)))
+                .put("device",android.os.Build.MODEL).put("api",android.os.Build.VERSION.SDK_INT)
+                .put("captures",captures).put("completed",true).toString(2))
         } finally {
             runBlocking {dao.delete(vehicle)}
             prefs.edit().putString("language",previous).commit()
@@ -69,7 +82,9 @@ class StoreScreenshotTest {
         }
     }
 
-    private fun capture(locale:String,screen:String) {
+    private fun sha256(file:File)=MessageDigest.getInstance("SHA-256").digest(file.readBytes()).joinToString("") {"%02x".format(it)}
+
+    private fun capture(locale:String,screen:String):JSONObject {
         ui.waitForIdle()
         android.os.SystemClock.sleep(650) // Native dialog fades are outside Compose's clock.
         val target=File(ui.activity.getExternalFilesDir(null),"store-ui/$locale-$screen.png")
@@ -77,5 +92,6 @@ class StoreScreenshotTest {
         val image=InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot()
         target.outputStream().use {image.compress(Bitmap.CompressFormat.PNG,100,it)}
         image.recycle()
+        return JSONObject().put("locale",locale).put("screen",screen).put("file",target.name).put("sha256",sha256(target))
     }
 }

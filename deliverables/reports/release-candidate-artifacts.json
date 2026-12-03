@@ -1,11 +1,11 @@
 {
-  "version_name": "0.2.6",
-  "version_code": 8,
+  "version_name": "0.2.7",
+  "version_code": 9,
   "artifacts": [
     {
       "mode": "lat",
       "path": "deliverables/android/lat/Carmaintro-LAT.apk",
-      "sha256": "8eaa0efd9c1fb26d8a4d098659479e033baa379dd02be0a7f2911955102d6f98",
+      "sha256": "a97a572ccfac351be46ff91b23b12baff5893ae7b23ca6d5af56eb40c49e73fa",
       "certificate_sha256": "e50bf5015b9cab40ea0c076fe890ef65548fbada8b81bc9ecd13aa1750ecfd96",
       "public_key_sha256": "ccb91e0231d281123bf0c595c74541affddfc18dea61284854fc3c4dab389760",
       "checks": "PASS",
@@ -19,7 +19,7 @@
     {
       "mode": "production",
       "path": "deliverables/android/production/Carmaintro-production.apk",
-      "sha256": "d2c16661593a2ea8a79c6e008cd198c6970f7d18f5c389b2af109f856d77e940",
+      "sha256": "639253f6a6e1a81351e7c2b06ac0f328c86381cb154956c0798d80ae61991f65",
       "certificate_sha256": "e50bf5015b9cab40ea0c076fe890ef65548fbada8b81bc9ecd13aa1750ecfd96",
       "public_key_sha256": "ccb91e0231d281123bf0c595c74541affddfc18dea61284854fc3c4dab389760",
       "checks": "PASS",

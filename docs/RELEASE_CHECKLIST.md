@@ -57,3 +57,16 @@ Do not promote the LAT app or test IAP to public production merely because local
 - [x] Amazon-distributed 0.2.6/code 8 in-place update, executable provenance, manual/automatic Premium restore, cold-start recovery, authenticated full-record backup roundtrip and native resale PDF/CSV saves passed. Two vehicles/one service retained; no documents present. Owner approved £0 delivery and terms. See deliverables/reports/LAT_026_RELEASE_VALIDATION.md.
 
 Current detailed evidence: `deliverables/reports/PRODUCTION_026_RELEASE_CHECKS.md`.
+
+
+## 3 December 2026 — candidate 0.2.7
+
+- [x] Correct generated-preview accessibility: expose actual drawn public text per page, bind it to the PDF hash/page count, and fail closed on missing/mismatched text. Exported PDFs remain untagged; successful screen-reader/audio operation remains unqualified.
+- [x] Twelve physical Fire tests and eleven AOSP API 36 tests passed, including current-page semantics/privacy, large text, orientation, report recreation/export and backup regressions. Forty JVM tests and lint passed (zero errors).
+- [x] Fresh native resale fixtures: three PDF/CSV pairs, 21 pages, filtered semantics and PDF-hash binding validated; PDF bytes match 0.2.6.
+- [x] Regenerated 88 actual localized captures from 0.2.7 across 22 targets. Provenance rejects stale versions, wrong APKs, incomplete sets and modified captures. Human/marketing approval remains pending.
+- [x] Live production verifier readiness/rejection checks repeated without real customer receipts.
+- [ ] Private LAT 0.2.7 owner export certification, distribution, update/restore/data retention.
+- [ ] Cloudflare R2 activation review, independent local signing-recovery passphrase entry and actual remote backup/recovery verification.
+
+See PRODUCTION_027_PREPARATION.md and deliverables/reports/production027-native-validation.json.

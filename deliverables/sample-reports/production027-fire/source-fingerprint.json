@@ -1,0 +1,14 @@
+{
+  "app/src/androidTest/java/com/carmaintro/app/ResaleReleaseTest.kt": "2b6890a36df7b64362f7cc59797fb301a84a7096024a04ef273f0070d5642d55",
+  "app/src/main/java/com/carmaintro/app/Domain.kt": "f4b77bba65a0c36a297a888293fdec432d96b6c1e19526e52f0f0e4eb5fa3d8b",
+  "app/src/main/java/com/carmaintro/app/ReportCsv.kt": "177a7f8c438f0c7933139b39dc87143341e59a0670e210094e94fda6ae9e0355",
+  "app/src/main/java/com/carmaintro/app/ReportPageText.kt": "4635a5bad774e9b25bb845ef02fdeff70203d8f9acc36ad0dbe18e88f4b66e73",
+  "app/src/main/java/com/carmaintro/app/ReportPdf.kt": "db36fa86d0dff2c5abf3fc1e058e7860f83ee6b382cede67286f6a34a2a375ce",
+  "app/src/main/res/values/colors.xml": "e92237add56aa3e738de6c71248e54769f2be2f5c13888dcc614f4cd01d88d1e",
+  "app/src/main/res/values/plurals.xml": "bb8ff8024079ac292a9f7260f7ff35ec34695234760aec79dfecc70a2306aa34",
+  "app/src/main/res/values/strings.xml": "e0aaa6ca1150852d292867726dc84da0ac2f3f9c169bf036384a4a7f3f1dc6b0",
+  "app/src/main/res/values-ar/plurals.xml": "82e550bcca2a1a881eb956bed4958aa3963e15c0adee20dfdcf2aa44453d7e60",
+  "app/src/main/res/values-ar/strings.xml": "b3c1e0e6807bbcae140938c6c496446e651c79b55ac4d3a8bc6d45863776b67e",
+  "app/src/main/res/values-ja/plurals.xml": "46bd58abbb4459649437b6aff9332255e5a35bc55e15a33838b6a37fe24f452e",
+  "app/src/main/res/values-ja/strings.xml": "64f85166865d38a3ce23cfa2a72ca5163752ecf59c23147528da50055873efa7"
+}

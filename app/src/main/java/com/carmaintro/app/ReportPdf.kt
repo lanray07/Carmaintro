@@ -22,6 +22,7 @@ class ReportPdf(private val context: Context, private val locale: Locale = Local
     private var page: PdfDocument.Page? = null
     private var y = 0f
     private var number = 0
+    private val pageText=mutableListOf<StringBuilder>()
     private val canvas get() = page!!.canvas
     private fun date(value: String) = runCatching { LocalDate.parse(value).format(DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM).withLocale(locale)) }.getOrDefault(value)
     private fun label(id: Int) = context.getString(id)
@@ -33,6 +34,7 @@ class ReportPdf(private val context: Context, private val locale: Locale = Local
     private fun newPage() {
         page?.let { finishPage() }
         number++
+        pageText.add(StringBuilder())
         page = pdf.startPage(PdfDocument.PageInfo.Builder(595,842,number).create())
         canvas.drawColor(Color.WHITE)
         canvas.drawRect(0f,0f,595f,6f,Paint().apply { color = teal })
@@ -41,6 +43,7 @@ class ReportPdf(private val context: Context, private val locale: Locale = Local
         y = 88f
     }
     private fun drawAt(text: String, x: Float, top: Float, size: Float, color: Int, bold: Boolean = false, width: Int = 491) {
+        pageText.last().append(text).append('\n')
         val block = layout(text,size,color,bold,width)
         canvas.save(); canvas.translate(x,top); block.draw(canvas); canvas.restore()
     }
@@ -63,6 +66,7 @@ class ReportPdf(private val context: Context, private val locale: Locale = Local
             val offset = block.getLineTop(firstLine)
             while (lastLine + 1 < block.lineCount && y + block.getLineBottom(lastLine + 1) - offset <= 735) lastLine++
             val height = block.getLineBottom(lastLine) - offset
+            pageText.last().append(value.substring(block.getLineStart(firstLine),block.getLineEnd(lastLine))).append('\n')
             canvas.save(); canvas.clipRect(52f,y,543f,y+height); canvas.translate(52f,y-offset); block.draw(canvas); canvas.restore()
             y += height + gap
             firstLine = lastLine + 1
@@ -157,6 +161,7 @@ class ReportPdf(private val context: Context, private val locale: Locale = Local
             finishPage()
             output.parentFile?.mkdirs()
             output.outputStream().use(pdf::writeTo)
+            ReportPageText.write(output,pageText.map {it.toString()})
             return output
         } finally { pdf.close() }
     }

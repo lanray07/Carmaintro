@@ -1,0 +1,24 @@
+{
+  "version": "0.2.7",
+  "captures": 88,
+  "locale_targets": 22,
+  "positive_validation": true,
+  "negative_cases": {
+    "stale_version": {
+      "rejected": true,
+      "reason": "Stale capture version"
+    },
+    "wrong_apk": {
+      "rejected": true,
+      "reason": "Screenshots were captured from a different QA APK"
+    },
+    "missing_capture": {
+      "rejected": true,
+      "reason": "Incomplete or duplicate capture set"
+    },
+    "modified_capture": {
+      "rejected": true,
+      "reason": "Stale or modified capture: en-GB-dashboard.png"
+    }
+  }
+}
