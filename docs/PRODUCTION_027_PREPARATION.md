@@ -18,13 +18,13 @@ The existing 0.2.6 private LAT remains installed and its historical restore/data
 
 The production track's previously empty draft accepted the separately signed 0.2.6 production APK on 3 December. Its manifest showed code 8 / target API 36, with 12 Fire tablets, zero Fire TV and zero automotive selections. It was subsequently replaced with the final separately signed 0.2.7 production candidate; the console confirms Version Code 9 and Last saved. See production027-draft-upload.png. Reviewer instructions are prepared in `AMAZON_REVIEWER_GUIDE.md`; the console did not retain unsaved instructions after reload while export certification was unchecked. No export certification, public submission or IAP promotion was accepted.
 
-The owner reviewed R2 and requires free subscriptions only. R2 was not activated. Workers Free was confirmed active, and a dedicated private KV namespace was created without a Worker binding or public endpoint. Independent local recovery passphrase entry, encrypted upload/download and a signing-certificate recovery check remain required; see `SIGNING_RECOVERY.md`. Namespace creation is not a completed backup.
+The owner reviewed R2 and requires free subscriptions only. R2 was not activated. Workers Free was confirmed active, and a dedicated private KV namespace was created without a Worker binding or public endpoint. The owner-entered encrypted bundle was uploaded/downloaded with matching hashes, restored from that remote copy, and verified for byte-identical keystore, valid recovered store password and the expected PrivateKeyEntry/certificate. Temporary restored signing files were removed. See `SIGNING_RECOVERY.md` and `deliverables/reports/signing-recovery-validation.json`. Separate-machine recovery has not been tested.
 
 ## Remaining gates
 
 - Local validation is complete: 12 Fire and 11 API 36 native tests, 40 JVM tests, lint with zero errors, 48 server checks, three delivery checks, 230 strings / 22 locale targets, 88 current captures, and final signed LAT/production artifact verification. Hosted CI verifies each resulting push independently of these local checks.
 - Owner approval of a prepared private LAT update and Amazon's export certification, followed by distributed update/restore/data retention checks.
-- Independent signing recovery, approved localized marketing/terminology, successful audio and screen-reader/device coverage, applicable legal/disclosure and brand review.
+- Approved localized marketing/terminology, successful audio and screen-reader/device coverage, applicable legal/disclosure and brand review. The signing backup/current-account restore gate is complete; the owner retains responsibility for the independent recovery passphrase.
 - Explicit public app submission and paid catalog promotion approval; genuine production purchasing and restore after availability.
 
 The full original master brief remains incomplete as recorded in `KNOWN_LIMITATIONS.md`. Passing the stated checks does not certify complete production readiness.

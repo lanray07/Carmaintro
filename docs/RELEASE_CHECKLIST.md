@@ -35,7 +35,7 @@ Evidence: `deliverables/reports/LAT_RELEASE_VALIDATION.md`, `AMAZON_SANDBOX_VALI
 - [x] Amazon-distributed 0.2.4: seven preflight checks, two cold starts, two manual Restores, retained fictional vehicles/service record and byte-identical prior PDF/CSV exports. Regional speech label verified.
 - [x] 2 December, actual LAT 0.2.4 encrypted-backup export/restore/re-export: complete authenticated record snapshots identical; both profiles and service retained; prior resale PDF/CSV hashes unchanged. No documents were present. Candidate 0.2.5 fixes password keyboard suggestions and settings-item operation lifetime; physical regression and keyboard checks passed. See `deliverables/reports/LAT_024_BACKUP_ROUNDTRIP.md`.
 - [x] Hosted validation resumed on 2 December 2026: [run 46909539555](https://github.com/lanray07/Carmaintro/actions/runs/46909539555) passed for the previously pushed 0.2.4 source. Each later push still requires its own result.
-- [ ] Owner signing-key/password backup that survives loss of the current Windows account/profile.
+- [x] Independently passphrase-encrypted signing-key/password backup stored in private Workers Free KV, downloaded with matching hash, and restored using owner-entered secure input. Keystore bytes, recovered store password, PrivateKeyEntry and signing certificate verified. Separate-machine recovery is not tested; the owner must retain the passphrase independently.
 - [x] Owner-approved policy published with Lanray and banksmi@mail.com; URL saved in Amazon and opened from the distributed Fire app. Billing IDs/receipts are disclosed as collected.
 - [ ] Applicable regional legal/disclosure review.
 - [ ] Human automotive terminology review, screen readers, large fonts, portrait and broader supported-device QA. Console-selected compatibility is not device-test certification.
@@ -68,6 +68,6 @@ Current detailed evidence: `deliverables/reports/PRODUCTION_026_RELEASE_CHECKS.m
 - [x] Live production verifier readiness/rejection checks repeated without real customer receipts.
 - [ ] Private LAT 0.2.7 owner export certification, distribution, update/restore/data retention.
 - [x] Free-only infrastructure constraint recorded; R2 left inactive. Workers Free confirmed and a private recovery KV namespace created without public access or Worker bindings.
-- [ ] Independent local signing-recovery passphrase entry and actual encrypted KV upload/download/recovery verification.
+- [x] Owner-entered passphrase, encrypted KV upload/download hash match and actual restore/certificate verification completed. Only encrypted data was uploaded; temporary restored signing files were removed. See deliverables/reports/signing-recovery-validation.json.
 
 See PRODUCTION_027_PREPARATION.md and deliverables/reports/production027-native-validation.json.

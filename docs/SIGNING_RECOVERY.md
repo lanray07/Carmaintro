@@ -6,7 +6,7 @@ The existing release keystore and its Windows-DPAPI-protected password remain ou
 
 The local self-test passed authenticated roundtrip, wrong-password rejection and tamper rejection with fictional data. It did not read the owner's signing material or establish an off-device backup.
 
-The owner must perform the remaining secure-input step in a local PowerShell 7 terminal, using an existing owner-controlled destination outside this project:
+The reusable secure-input procedure runs in a local PowerShell 7 terminal, using an owner-controlled destination outside this project:
 
 ```powershell
 .\tools\signing_recovery.ps1 -Mode Export -Path 'E:\Carmaintro-signing.crmsigning'
@@ -31,7 +31,7 @@ try {
 
 The verification command above passes the recovered password through a temporary process environment value without printing it. The expected SHA-256 certificate fingerprint is `E5:0B:F5:01:5B:9C:AB:40:EA:0C:07:6F:E8:90:EF:65:54:8F:BA:DA:8B:81:BC:9E:CD:13:AA:17:50:EC:FD:96`. Restored password protection belongs to the Windows account doing the restore. Keep the recovery bundle/passphrase available independently of that account.
 
-Off-device storage and an owner-approved recovery check remain release gates until actually completed.
+Off-device storage and the owner-entered recovery check completed on 3 December 2026, as detailed below. A separate-machine test has not been performed.
 
 ## Selected Cloudflare option: Workers Free KV — 3 December 2026
 
@@ -39,11 +39,15 @@ The owner requires **free subscriptions only**, excluding metered subscriptions 
 
 A dedicated KV namespace `carmaintro-signing-recovery` was created, ID `4c764948ca74445f9c3bb7b000ba832f`. It has no Worker binding or public endpoint. KV is included in Workers Free; Cloudflare documents that operations fail at the Free-plan limits instead of charging overages. See [KV pricing](https://developers.cloudflare.com/kv/platform/pricing/) and [limits](https://developers.cloudflare.com/kv/platform/limits/). Retain Workers Free; any paid-plan change requires the owner's separate authorization.
 
-Only a locally encrypted `.crmsigning` bundle belongs in this namespace. Never store the unencrypted keystore, signing password, recovery passphrase or Amazon shared secret there. Namespace creation alone is not a signing backup. The owner must enter and independently retain the recovery passphrase locally before the encrypted file can be uploaded. Upload/download hash comparison and restoration to a new private directory with certificate verification remain required.
+Only a locally encrypted `.crmsigning` bundle belongs in this namespace. Never store the unencrypted keystore, signing password, recovery passphrase or Amazon shared secret there. Namespace creation alone is not a signing backup. The owner must enter and independently retain the recovery passphrase locally before the encrypted file can be uploaded. Each backup needs an upload/download hash comparison and restoration to a new private directory with certificate verification.
+
+The owner created the encrypted bundle through local secure input. Its 5,477 encrypted bytes were uploaded and downloaded from the private namespace, and the SHA-256 hashes match. Using the same owner-entered passphrase, the downloaded copy restored successfully into a separate private check directory. The restored keystore was byte-identical to the original, its recovered store password was valid, and alias `carmaintro` was a PrivateKeyEntry with the expected certificate fingerprint. The two temporary restored signing files were removed after verification; active signing files and encrypted backups were retained. No passphrase or unencrypted signing material was transmitted. Evidence: `../deliverables/reports/signing-recovery-validation.json`. This verifies recovery on the current Windows account; it is not a separate-machine test. Retain the recovery passphrase independently of this computer and Cloudflare.
 
 Wrangler supports `kv key put <unique-key> --namespace-id <id> --remote --path <encrypted-file>` and `kv key get <unique-key> --namespace-id <id> --remote --text`. Use a new key, capture the downloaded encrypted JSON to a private file without printing it, and verify its hash before restoration. No expiry or public binding should be added to a recovery object. Record only non-secret verification metadata in release evidence.
 
 ## Unselected Cloudflare R2 option — historical checkout review
+
+Do not activate R2 under the current free-only instruction. This historical option is not the selected backup service.
 
 R2 can hold the locally encrypted `.crmsigning` bundle, not an unencrypted keystore or its passphrase. The authenticated CLI returned Cloudflare error 10042: R2 is not enabled on the existing account. The owner requested the activation checkout for review; no subscription or backup upload has been completed. Cloudflare requires an R2 subscription checkout, with included free usage and metered charges beyond it. See [R2 setup](https://developers.cloudflare.com/r2/get-started/) and [pricing](https://developers.cloudflare.com/r2/pricing/).
 
