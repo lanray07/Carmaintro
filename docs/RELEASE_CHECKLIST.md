@@ -42,7 +42,7 @@ Evidence: `deliverables/reports/LAT_RELEASE_VALIDATION.md`, `AMAZON_SANDBOX_VALI
 - [ ] Successful speech input/TTS and language availability on supported devices; current Fire speech fallback is tested.
 - [ ] Remaining master-brief workflows, complete approved localized marketing screenshots/metadata and final brand/trademark review.
 - [ ] Production verification endpoint/environment, release entitlement policy and exact distributed release checks.
-- [ ] Explicit public production submission/publishing authorization.
+- [x] Explicit public production submission/publishing authorization on 3 December 2026; owner separately approved production export/import certification.
 
 Do not promote the LAT app or test IAP to public production merely because local tests or CI pass.
 
@@ -72,3 +72,11 @@ Current detailed evidence: `deliverables/reports/PRODUCTION_026_RELEASE_CHECKS.m
 - [x] Owner-entered passphrase, encrypted KV upload/download hash match and actual restore/certificate verification completed. Only encrypted data was uploaded; temporary restored signing files were removed. See deliverables/reports/signing-recovery-validation.json.
 
 See PRODUCTION_027_PREPARATION.md and deliverables/reports/production027-native-validation.json.
+
+## 3 December 2026 — public production submission
+
+- [x] Owner-approved production export/import certification and 0.2.7/code 9 submission; Amazon shows App Submission Under Review. Existing 12 Fire-tablet selections retained.
+- [x] Existing one-time Premium entitlement promoted; production catalog shows Approved at GBP 4.99.
+- [ ] Amazon review outcome, public availability and genuine production purchase/restore validation.
+
+See deliverables/reports/PRODUCTION_027_SUBMISSION.md. Submission does not complete the outstanding language, accessibility, device, legal/brand or broader master-brief work.

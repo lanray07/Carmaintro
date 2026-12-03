@@ -1,6 +1,6 @@
 # Production preparation 0.2.7 / code 9
 
-This candidate follows the verified private LAT 0.2.6. It is not a public release. The owner has not approved public submission or paid-catalog activation.
+This candidate follows the verified private LAT releases. On 3 December 2026 the owner approved public production submission and Amazon export certification. Amazon now reports App Submission Under Review for code 9; the promoted one-time Premium entitlement reports Approved at GBP 4.99. Public availability and genuine production purchasing remain unverified. See deliverables/reports/PRODUCTION_027_SUBMISSION.md.
 
 ## Resale accessibility correction
 
@@ -25,6 +25,6 @@ The owner reviewed R2 and requires free subscriptions only. R2 was not activated
 - Local validation is complete: 12 Fire and 11 API 36 native tests, 40 JVM tests, lint with zero errors, 48 server checks, three delivery checks, 230 strings / 22 locale targets, 88 current captures, and final signed LAT/production artifact verification. Hosted CI verifies each resulting push independently of these local checks.
 - Private LAT submission, distributed update/restore/data retention and resale exports are complete for the existing account and recorded fixture. No documents or schedules were present in that distributed snapshot; broader isolated native regressions are documented separately.
 - Approved localized marketing/terminology, successful audio and screen-reader/device coverage, applicable legal/disclosure and brand review. The signing backup/current-account restore gate is complete; the owner retains responsibility for the independent recovery passphrase.
-- Explicit public app submission and paid catalog promotion approval; genuine production purchasing and restore after availability.
+- Amazon production review/public availability and genuine production purchasing/restore after availability. Public submission and the existing Premium entitlement promotion were completed with owner authorization on 3 December.
 
 The full original master brief remains incomplete as recorded in `KNOWN_LIMITATIONS.md`. Passing the stated checks does not certify complete production readiness.
